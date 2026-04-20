@@ -1,0 +1,1021 @@
+﻿id_viaje,fecha_carga,hora_carga,fecha_descarga,hora_descarga,nombre_chofer,apellido_chofer,dni_chofer,edad_chofer,patente_vehiculo,empresa_transportista,cereal_transportado,provincia_origen,destino,kilos_cargados,kilos_descargados
+VJ00668,2023-01-01,10:45:00,2023-01-01,19:45:00,Héctor,Romero,20329373,39,AW248ZN,Cereales del Centro,Maíz,Santa Fe,Planta Córdoba,21459,21263
+VJ00699,2023-01-01,07:30:00,2023-01-01,17:54:00,Pablo,Castro,38778944,62,VR255MA,GranoRuta S.A.,Avena,Buenos Aires,Silo Río Cuarto,1,23639
+VJ00959,2023-01-03,08:15:00,2023-01-03,15:15:00,Carlos,García,31814801,43,KEC968,GranoRuta S.A.,Avena,Santa Fe,Puerto Buenos Aires,20508,20282
+VJ00929,2023-01-03,12:15:00,2023-01-03,14:51:00,Miguel,Suárez,37813640,27,UB720UW,GranoRuta S.A.,TRIGO,La Pampa,Silo Río Cuarto,-100,19951
+VJ00288,2023-01-03,08:30:00,2023-01-03,13:48:00,Diego,Suárez,18019189,55,EKX698,AgroTrans S.A.,Cebada,Buenos Aires,Puerto Rosario,25638,25522
+VJ00599,2023-01-04,12:00:00,2023-01-04,19:36:00,Pablo,Castro,38778944,62,GC805GK,AgroTrans S.A.,Maíz,,Planta Bahía Blanca,26519,26426
+VJ00814,2023-01-04,09:30:00,2023-01-04,16:24:00,Miguel,Sánchez,20148352,36,NM546VP,TransGrano S.R.L.,Maíz,Santiago del Estero,Silo Río Cuarto,26315,26093
+VJ00730,2023-01-05,20:15:00,2023-01-05,05:57:00,Alejandro,,30732411,51,ZF492FU,GranoRuta S.A.,Maíz,Buenos Aires,Silo Venado Tuerto,21969,21856
+VJ00564,2023-01-06,11:45:00,2023-01-06,20:21:00,Mario,Sánchez,37772475,50,KU438JL,TransGrano S.R.L.,Maíz,La Pampa,Planta Bahía Blanca,25769,25480
+VJ00945,2023-01-07,10:30:00,2023-01-07,13:36:00,Nicolás,Ruiz,20220921,39,SMX175,LogiCampo,Girasol,Entre Ríos,Puerto Rosario,25942,25596
+VJ00580,2023-01-10,13:00:00,2023-01-10,02:36:00,Carlos,Pérez,25806804,35,KEC968,GranoRuta S.A.,Trigo,Córdoba,Silo Río Cuarto,26256,26256
+VJ00455,2023-01-11,07:45:00,2023-01-11,21:27:00,Diego,Suárez,18019189,55,UD171GV-,GranoRuta S.A.,Trigo,Santiago del Estero,Silo Venado Tuerto,29421,
+VJ00989,2023-01-12,14:15:00,2023-01-12,16:33:00,Adrián,Medina,31456679,35,KEC968,GranoRuta S.A.,Trigo,La Pampa,Silo Río Cuarto,22849,22666
+VJ00136,2023-01-12,14:15:00,2023-01-12,17:15:00,Mario,Romero,41394432,47,ST775SD,GranoRuta S.A.,Trigo,Buenos Aires,Silo Río Cuarto,23482,23261
+VJ00828,2023-01-12,07:15:00,2023-01-12,18:03:00,Facundo,Martínez,27454171,39,BYL941,AgroTrans S.A.,Sorgo,Entre Ríos,Planta Córdoba,18718,18547
+VJ00003,N/A,10:30:00,2023-01-12,20:42:00,Pablo,Castro,38778944,62,NFN784,Cereales del Centro,Trigo,Santa Fe,Silo Venado Tuerto,22655,22503
+VJ00713,2023-01-13,10:15:00,2023-01-13,23:51:00,Pablo,Castro,24674349,60,UE321TG,GranoRuta S.A.,Sorgo,Entre Ríos,Puerto General San Martín,27765,27534
+VJ00028,2023-01-13,10:45:00,2023-01-13,17:03:00,Mario,Álvarez,31794303,49,VXJ613,LogiCampo,Maíz,Santa Fe,Planta Córdoba,30734,30306
+VJ00216,2023-01-13,13:45:00,2023-01-13,01:57:00,Miguel,Morales,23901777,36,RM552UE,AgroTrans S.A.,Soja,La Pampa,Silo Venado Tuerto,21080,20793
+VJ00607,2023-01-16,17:15:00,2023-01-16,19:57:00,Juan,Ortega,40656373,26,EKH577,Cereales del Centro,Soja,Santa Fe,Puerto General San Martín,21180,20904
+VJ00697,2023-01-18,09:30:00,2023-01-18,17:36:00,Roberto,Fernández,40311329,48,PA334ZW,LogiCampo,Maíz,Córdoba,Puerto General San Martín,28880,28608
+VJ00764,2023-01-19,13:30:00,2023-01-19,20:12:00,Rodrigo,Díaz,29710793,30,BZA131,AgroTrans S.A.,Avena,Santa Fe,Silo Venado Tuerto,21914,21786
+VJ00308,2023-01-21,14:30:00,2023-01-21,16:30:00,Miguel,Sánchez,24382351,34,MPS255,LogiCampo,Girasol,La Pampa,Silo Río Cuarto,26914,27975
+VJ00748,2023-01-21,13:30:00,2023-01-21,02:06:00,Ramiro,Castro,36563180,38,FC678EW,GranoRuta S.A.,Avena,,Puerto Buenos Aires,30547,30430
+VJ00347,2023-01-22,08:30:00,2023-01-22,19:06:00,Carlos,Torres,25052560,40,ZJX760,LogiCampo,Trigo,Santiago del Estero,Puerto General San Martín,24807,24581
+VJ00745,2023-01-22,06:00:00,2023-01-22,11:36:00,Facundo,López,20644095,46,ZK832EP,GranoRuta S.A.,Avena,Entre Ríos,Silo Río Cuarto,27233,27034
+VJ00278,2023-01-23,19:15:00,2023-01-23,07:09:00,Miguel,Suárez,39507109,39,BZA131,AgroTrans S.A.,Sorgo,Tucumán,Silo Venado Tuerto,22030,21811
+VJ00070,2023-01-23,07:15:00,2023-01-23,20:03:00,Mario,Fernández,41148116,56,PUC938,TransGrano S.R.L.,Maíz,La Pampa,Silo Río Cuarto,18242,17988
+VJ00815,2023-01-24,14:30:00,2023-01-24,18:36:00,Héctor,Romero,20329373,39,TC402HK,TransGrano S.R.L.,Cebada,Córdoba,Silo Venado Tuerto,24789,25928
+VJ00009,2023-01-24,10:45:00,2023-01-24,20:39:00,Diego,Suárez,18019189,55,XR836XK,LogiCampo,Avena,Santiago del Estero,Silo Río Cuarto,22757,22463
+VJ00825,2023-01-25,11:45:00,2023-01-25,15:45:00,Juan,Castro,27344146,37,ST775SD,GranoRuta S.A.,Maíz,Buenos Aires,Puerto Rosario,21678,21678
+VJ00454,2023-01-27,15:15:00,2023-01-27,17:45:00,Ezequiel,Pérez,40057783,48,TC402HK,TransGrano S.R.L.,Trigo,Buenos Aires,Planta Bahía Blanca,20607,20409
+VJ00307,2023-01-28,18:30:00,2023-01-28,00:48:00,Luis,Sánchez,38510950,52,CAH920,Cereales del Centro,Avena,Santa Fe,Puerto Rosario,34887,34611
+VJ00793,2023-01-28,12:00:00,2023-01-28,01:30:00,Roberto,Fernández,12-345-678,48,VCS998,Cereales del Centro,Trigo,Buenos Aires,Silo Venado Tuerto,22215,22081
+VJ00577,2023-01-29,11:45:00,2023-01-29,00:03:00,Mario,Fernández,41148116,56,NLP542,TransGrano S.R.L.,Sorgo,Entre Ríos,Silo Río Cuarto,27199,26872
+VJ00496,2023-01-29,09:30:00,2023-01-29,13:00:00,Roberto,Herrera,36754420,55,KSE279,LogiCampo,Maíz,Santa Fe,Puerto Rosario,23966,23891
+VJ00689,2023-01-30,18:00:00,2023-01-30,23:36:00,Mario,Fernández,41148116,56,YZ864CZ,AgroTrans S.A.,soja,Santa Fe,Puerto Buenos Aires,18410,18161
+VJ00294,2023-01-30,17:00:00,2023-01-30,21:18:00,Mario,Ortega,30910648,26,PX995WC,LogiCampo,Avena,,Puerto Rosario,21022,20902
+VJ00650,2023-01-31,08:15:00,2023-01-31,17:33:00,Mario,Romero,41394432,47,CBL470,TransGrano S.R.L.,Girasol,La Pampa,Puerto Buenos Aires,22984,
+VJ00205,2023-01-31,14:30:00,2023-01-31,18:48:00,Adrián,Suárez,26893824,32,WF944YZ,LogiCampo,Sorgo,Buenos Aires,Silo Río Cuarto,26499,26499
+VJ00268,2023-02-02,17:00:00,2023-02-02,22:00:00,Luis,López,31509728,25,EF516MU,Cereales del Centro,Avena,Santiago del Estero,Silo Venado Tuerto,27517,27296
+VJ00079,2023-02-03,08:30:00,2023-02-03,21:30:00,Ramiro,Rodríguez,26361706,57,HAU279 ,GranoRuta S.A.,Soja,Tucumán,Puerto General San Martín,20650,20447
+VJ00305,2023-02-03,08:30:00,2023-02-03,21:06:00,Pablo,Herrera,20434143,42,TV325MG,TransGrano S.R.L.,Girasol,Entre Ríos,Silo Venado Tuerto,24712,24546
+VJ00042,2023-02-03,10:15:00,2023-02-03,18:27:00,Diego,,18019189,55,ZF492FU,GranoRuta S.A.,Avena,La Pampa,Planta Bahía Blanca,23487,23207
+VJ00622,2023-02-04,16:30:00,2023-02-04,02:00:00,Pablo,Sánchez,18794046,36,ZF664DE,TransGrano S.R.L.,Cebada,Entre Ríos,Silo Venado Tuerto,34940,34538
+VJ00321,2023-02-04,10:00:00,2023-02-04,21:48:00,Alejandro,Medina,24389096,48,YC339LR,TransGrano S.R.L.,Sorgo,Córdoba,Planta Córdoba,22076,21899
+VJ00384,2023-02-04,12:30:00,2023-02-04,01:06:00,Luis,Sánchez,20677374,40,"BAN 458,00",TransGrano S.R.L.,Soja,Santiago del Estero,Puerto Rosario,25565,25470
+VJ00606,2023-02-04,10:00:00,2023-02-04,21:42:00,Fernando,García,26907573,59,ZS655LB,LogiCampo,Cebada,Tucumán,Puerto General San Martín,26610,26269
+VJ00781,2023-02-05,20:00:00,2023-02-05,01:18:00,Carlos,Pérez,25806804,35,VR255MA,GranoRuta S.A.,Girasol,Buenos Aires,Puerto Rosario,34021,
+VJ00258,2023-02-07,11:00:00,2023-02-07,16:42:00,Nicolás,Sánchez,31280369,38,NDF810,TransGrano S.R.L.,Sorgo,Buenos Aires,Puerto General San Martín,22866,22740
+VJ00242,2023-02-08,15:45:00,2023-02-08,02:03:00,Facundo,González,25931579,27,UWY529,LogiCampo,Avena,Santa Fe,Silo Río Cuarto,23778,23509
+VJ00111,2023-02-10,19:30:00,2023-02-10,01:30:00,Gustavo,Álvarez,40487347,35,NGZ221,TransGrano S.R.L.,Girasol,La Pampa,Planta Córdoba,21571,21571
+VJ00473,2023-02-12,15:15:00,2023-02-12,19:09:00,Mario,Vargas,41365771,,HMJ364,LogiCampo,Maíz,Buenos Aires,Silo Río Cuarto,17904,17647
+VJ00732,2023-02-12,17:45:00,2023-02-12,20:51:00,Miguel,Suárez,37813640,27,ZWT506,LogiCampo,Maíz,Santiago del Estero,Planta Córdoba,20102,20013
+VJ00043,2023-02-12,18:45:00,2023-02-12,03:03:00,Facundo,González,25931579,27,ZC643EK,Cereales del Centro,Girasol,Tucumán,Puerto Rosario,19228,18978
+VJ00088,2023-02-13,12:00:00,2023-02-13,01:54:00,Miguel,Suárez,39507109,39,EF516MU,Cereales del Centro,Soja,Córdoba,Silo Río Cuarto,34961,34593
+VJ00948,2023-02-13,08:30:00,2023-02-13,14:42:00,Miguel,González,26217207,39,JSV841,TransGrano S.R.L.,Avena,Córdoba,Planta Bahía Blanca,24050,23910
+VJ00416,2023-02-14,07:15:00,2023-02-14,13:51:00,Rodrigo,Ruiz,29111545,56,UF921JR,GranoRuta S.A.,,Córdoba,Silo Venado Tuerto,25594,25212
+VJ00584,2023-02-15,10:15:00,2023-02-15,23:09:00,Gustavo,Sánchez,35096865,30,UF921JR,GranoRuta S.A.,Trigo,Buenos Aires,Silo Río Cuarto,26995,26652
+VJ00497,2023-02-15,15:45:00,2023-02-15,17:51:00,Sergio,Sánchez,29867485,28,EYU882,TransGrano S.R.L.,Maíz,Santiago del Estero,Puerto General San Martín,31276,31179
+VJ00576,2023-02-15,09:15:00,2023-02-15,15:27:00,Mario,Suárez,23194119,53,CE754PA,AgroTrans S.A.,Avena,Santa Fe,Planta Bahía Blanca,26015,25731
+VJ00434,2023-02-16,18:30:00,2023-02-16,04:30:00,Carlos,Pérez,25806804,35,WKA985,GranoRuta S.A.,Girasol,Santiago del Estero,Planta Bahía Blanca,25402,25099
+VJ00475,2023-02-16,15:00:00,2023-02-16,02:24:00,Nicolás,Ruiz,20220921,39,ZF492FU,GranoRuta S.A.,Abena,Entre Ríos,Silo Río Cuarto,26888,26678
+VJ00909,2023-02-17,09:15:00,2023-02-17,18:51:00,Nicolás,Fernández,31275203,53,YC339LR,TransGrano S.R.L.,Sorgo,Santiago del Estero,Puerto Rosario,18190,18190
+VJ00061,2023-02-17,13:30:00,2023-02-17,19:48:00,Miguel,Suárez,37813640,27,FCU985,LogiCampo,Cebada,Santa Fe,Planta Córdoba,34036,33583
+VJ00121,2023-02-19,14:45:00,2023-02-19,02:45:00,Miguel,González,26217207,39,RR126RS,GranoRuta S.A.,Trigo,La Pampa,Silo Río Cuarto,22493,22175
+VJ00728,2023-02-19,14:00:00,2023-02-19,16:06:00,Rodrigo,López,37347084,46,HSN424,GranoRuta S.A.,Sorgo,Tucumán,Puerto Buenos Aires,18908,18631
+VJ00538,2023-02-20,16:45:00,2023-02-20,03:27:00,Adrián,Medina,31456679,35,ZRW824,TransGrano S.R.L.,Cebada,Córdoba,Puerto General San Martín,22963,22783
+VJ00325,2023-02-20,12:45:00,2023-02-20,21:45:00,Carlos,Torres,25052560,40,MPS255,LogiCampo,Soja,Buenos Aires,Puerto General San Martín,34412,35588
+VJ00907,2023-02-23,19:45:00,2023-02-23,03:39:00,Miguel,Sánchez,24382351,34,PPZ402,Cereales del Centro,Avena,Santa Fe,Planta Córdoba,26522,26288
+VJ00025,2023-02-24,07:45:00,2023-02-24,12:09:00,Facundo,Martínez,27454171,39,LG659DL,Cereales del Centro,Maíz,Santa Fe,Silo Venado Tuerto,25262,24999
+VJ00634,2023-02-25,07:30:00,2023-02-25,18:54:00,Nicolás,Ruiz,20220921,999,KSE279,LogiCampo,Trigo,Córdoba,Puerto Buenos Aires,25845,25643
+VJ00778,2023-02-25,16:15:00,2023-02-25,00:51:00,Facundo,González,25931579,27,HEB859,GranoRuta S.A.,Girasol,Santiago del Estero,Silo Río Cuarto,24532,24308
+VJ00306,2023-99-01,12:30:00,2023-02-27,20:12:00,Gustavo,Sánchez,35096865,30,KUJ233,GranoRuta S.A.,Avena,Santa Fe,Planta Córdoba,25403,25220
+VJ00571,2023-03-01,09:15:00,2023-03-01,11:51:00,Miguel,Sánchez,24382351,34,zjx760,Logicampo,Soja,Córdoba,Puerto Rosario,24487,
+VJ00065,2023-03-03,08:30:00,2023-03-03,11:12:00,Juan,Ortega,40656373,26,VCS998,Cereales del Centro,Abena,Entre Ríos,Puerto Rosario,33562,33253
+VJ00066,32/13/2023,12:15:00,2023-03-05,16:45:00,Alejandro,Díaz,41530991,32,HAU279,GranoRuta S.A.,Soja,Buenos Aires,Puerto Buenos Aires,21780,21505
+VJ00506,2023-03-05,20:30:00,2023-03-05,07:54:00,Roberto,Herrera,36754420,55,TC402HK,TransGrano S.R.L.,Maíz,Córdoba,Puerto Buenos Aires,21931,21810
+VJ00854,2023-03-06,08:15:00,2023-03-06,14:03:00,Ramiro,Rodríguez,26361706,57,FT408WP,LogiCampo,Girasol,Tucumán,Planta Bahía Blanca,28025,27876
+VJ00301,2023-03-08,11:15:00,2023-03-08,16:57:00,Luis,Sánchez,38510950,52,MPS255,Logicampo,Avena,Tucumán,Puerto General San Martín,34869,34712
+VJ00690,2023-03-09,07:45:00,2023-03-09,15:03:00,Héctor,Díaz,39330030,51,CF650DL,LogiCampo,Trigo,Buenos Aires,Planta Córdoba,30696,30441
+VJ00843,2023-03-09,06:00:00,2023-03-09,18:00:00,Miguel,Suárez,39507109,39,LG659DL,Cereales del Centro,Cebada,Santiago del Estero,Silo Río Cuarto,22674,22383
+VJ00823,2023-03-10,12:15:00,2023-03-10,,Héctor,Sánchez,40013653,31,JSV841,TransGrano S.R.L.,Trigo,Tucumán,Silo Venado Tuerto,25746,25460
+VJ00791,2023-03-10,10:45:00,2023-03-10,00:09:00,Roberto,Herrera,ABCDE,55,YLF477,TransGrano S.R.L.,Girasol,,Silo Venado Tuerto,26005,25802
+VJ00560,2023-03-11,20:45:00,2023-03-11,02:57:00,Juan,,27344146,37,XVL177,GranoRuta S.A.,Trigo,La Pampa,Silo Venado Tuerto,27634,27360
+VJ00981,2023-03-11,18:00:00,2023-03-11,20:06:00,Alejandro,Díaz,41530991,32,EKX698,AgroTrans S.A.,Avena,Santiago del Estero,Silo Venado Tuerto,25998,27439
+VJ00406,2023-03-12,12:15:00,2023-03-12,15:21:00,Juan,Ortega,40656373,26,SMX175,LogiCampo,Sorgo,Santiago del Estero,Puerto General San Martín,24732,24447
+VJ00949,2023-03-12,09:00:00,2023-03-12,14:30:00,Mario,Álvarez,31794303,49,XM654AB,Cereales del Centro,Sorgo,Entre Ríos,Silo Río Cuarto,24261,24003
+VJ00254,2023-03-14,15:30:00,2023-03-14,02:42:00,,Sánchez,ABCDE,50,YLF477,TransGrano S.R.L.,Trigo,,Silo Venado Tuerto,27967,27664
+VJ00885,2023-03-15,12:00:00,2023-03-15,22:42:00,Rodrigo,,29111545,56,CE754PA,AgroTrans S.A.,Cebada,Córdoba,Puerto Rosario,21307,21430
+VJ00180,2023-03-15,14:45:00,2023-03-15,18:33:00,Roberto,Herrera,36754420,55,XVL177,GranoRuta S.A.,Girasol,Buenos Aires,Puerto General San Martín,22401,22230
+VJ00399,2023-03-15,11:00:00,2023-03-15,19:18:00,,Álvarez,40487347,35,HMJ364,LogiCampo,Avena,Tucumán,Puerto General San Martín,24361,24214
+VJ00259,2023-03-15,06:15:00,2023-03-15,13:51:00,Carlos,García,31814801,43,RM193LK,GranoRuta S.A.,Soja,Entre Ríos,Silo Venado Tuerto,33700,33349
+VJ00328,2023-03-16,07:00:00,2023-03-16,09:12:00,Luis,Medina,24696552,36,YL815MA,TransGrano S.R.L.,Abena,Córdoba,Puerto Rosario,25227,25042
+VJ00007,2023-03-16,06:45:00,2023-03-16,12:33:00,Pablo,Castro,24674349,60,HKK755,TransGrano S.R.L.,Cebada,Santiago del Estero,Silo Río Cuarto,27934,
+VJ00849,2023-03-19,18:30:00,2023-03-19,02:42:00,Ezequiel,Pérez,40057783,48,PS185RD,GranoRuta S.A.,Girasol,La Pampa,Puerto Buenos Aires,27327,27239
+VJ00141,2023-03-19,20:00:00,2023-03-19,08:06:00,Fernando,García,26907573,59,PUC938,TransGrano S.R.L.,Cebada,Tucumán,Puerto Buenos Aires,25901,25644
+VJ00459,2023-03-20,17:15:00,2023-03-20,06:33:00,Héctor,Díaz,39330030,51,HPY689,GranoRuta S.A.,Cebada,Buenos Aires,Silo Río Cuarto,19934,19696
+VJ00904,2023-03-20,07:30:00,2023-03-20,20:42:00,Miguel,Sánchez,24382351,34,CF650DL,,Cebada,Córdoba,Planta Bahía Blanca,30173,29976
+VJ00024,2023-03-20,10:15:00,2023-03-20,18:45:00,Sergio,Castro,23693898,52,ZWT506,LogiCampo,Cebada,Santiago del Estero,Puerto Rosario,30072,30072
+VJ00617,2023-03-21,15:15:00,2023-03-21,18:03:00,Rodrigo,López,37347084,46,GVP923,AgroTrans S.A.,Sorgo,Santa Fe,Planta Bahía Blanca,21482,21271
+VJ00758,2023-03-23,16:45:00,2023-03-23,18:21:00,Rodrigo,Ruiz,29111545,56,JLY975,AgroTrans S.A.,Soja,La Pampa,Planta Córdoba,17788,17608
+VJ00837,2023-03-26,18:00:00,2023-03-26,21:24:00,Gustavo,Álvarez,40487347,35,ZK832EP,GranoRuta S.A.,TRIGO,Tucumán,Planta Córdoba,26841,26459
+VJ00639,2023-03-26,11:00:00,2023-03-26,20:42:00,Juan,Ortega,23742460,62,CBL470,TransGrano S.R.L.,Girasol,Tucumán,Puerto Rosario,27682,27546
+VJ00610,2023-03-27,08:45:00,2023-03-27,17:57:00,Pablo,Ortega,18262499,55,ZS655LB,LogiCampo,Trigo,Tucumán,Puerto Buenos Aires,31122,30817
+VJ00667,2023-03-27,13:15:00,2023-03-27,15:57:00,Alejandro,García,30732411,51,CE754PA,AgroTrans S.A.,Sorgo,Tucumán,Puerto General San Martín,26858,26680
+VJ00173,2023-03-28,16:45:00,2023-03-28,22:09:00,Rodrigo,Ruiz,29111545,56,GTC146,LogiCampo,Girasol,Entre Ríos,Planta Bahía Blanca,19982,19772
+VJ00086,2023-03-29,16:30:00,2023-03-29,04:06:00,Carlos,Torres,25052560,40,BR112WV,LogiCampo,Cebada,Tucumán,Silo Río Cuarto,25272,25127
+VJ00799,2023-03-30,15:15:00,2023-03-30,,Carlos,Suárez,39806503,34,AGM448,AgroTrans S.A.,Maíz,Buenos Aires,Puerto Buenos Aires,31955,31715
+VJ00317,2023-04-03,09:00:00,2023-04-03,20:12:00,Adrián,Suárez,26893824,32,KT420KS,LogiCampo,Trigo,Entre Ríos,Silo Río Cuarto,26122,25813
+VJ00711,2023-04-03,17:45:00,2023-04-03,05:57:00,Pablo,Morales,33224441,32,ZVH538,TransGrano S.R.L.,Sorgo,La Pampa,Puerto Rosario,25762,25576
+VJ00976,2023-04-03,13:15:00,2023-04-03,20:03:00,Nicolás,Rodríguez,37601747,25,UD171GV,GranoRuta S.A.,Avena,Santiago del Estero,Puerto Rosario,18157,18080
+VJ00806,2023-04-04,17:45:00,2023-04-04,07:27:00,Rodrigo,Díaz,29710793,30,XRF697,Cereales del Centro,Maíz,,Planta Córdoba,23703,23612
+VJ00027,2023-04-04,06:30:00,2023-04-04,13:36:00,Facundo,González,25931579,27,NM546VP,TransGrano S.R.L.,Sorgo,La Pampa,Planta Bahía Blanca,17944,17872
+VJ00214,2023-04-04,07:45:00,2023-04-04,17:09:00,Sergio,Castro,23693898,52,XTG110,LogiCampo,Soja,Tucumán,Puerto Buenos Aires,28253,27922
+VJ00534,2023-04-05,10:30:00,2023-04-05,20:54:00,Gustavo,Torres,32703034,32,YZ788VP,LogiCampo,Girasol,Córdoba,Puerto Buenos Aires,0,26003
+VJ00965,2023-04-06,15:00:00,2023-04-06,18:18:00,Fernando,Castro,12-345-678,33,KT420KS,LogiCampo,Cebada,Buenos Aires,Puerto Rosario,18490,18401
+VJ00022,32/13/2023,12:45:00,2023-04-06,18:57:00,Luis,Sánchez,20677374,40,UWY529,LogiCampo,Avena,Córdoba,Silo Venado Tuerto,25640,25347
+VJ00291,2023-04-07,15:15:00,2023-04-07,23:33:00,Ramiro,Rodríguez,26361706,57,LWZ412,AgroTrans S.A.,Soja,Buenos Aires,Silo Venado Tuerto,29783,29449
+VJ00021,2023-04-09,14:15:00,2023-04-09,18:45:00,Mario,Ortega,30910648,26,NM546VP,TransGrano S.R.L.,Trigo,Santiago del Estero,Planta Bahía Blanca,19627,19483
+VJ00636,2023-04-09,12:15:00,2023-04-09,17:45:00,Ezequiel,Romero,32823878,51,FCU985,,Sorgo,Córdoba,Planta Córdoba,26598,26414
+VJ00651,2023-04-10,12:15:00,2023-04-10,16:21:00,Héctor,González,26898737,46,XTG110,,Sorgo,Santa Fe,Planta Córdoba,22903,22596
+VJ00361,2023-04-11,08:45:00,2023-04-11,20:39:00,Facundo,González,25931579,27,AW248ZN,Cereales del Centro,Girasol,Tucumán,Planta Córdoba,19996,19722
+VJ00309,2023-04-11,18:45:00,2023-04-11,21:33:00,Mario,Álvarez,31794303,49,NFN784,Cereales del Centro,Avena,Tucumán,Puerto Rosario,25703,25471
+VJ00851,2023-04-12,08:30:00,2023-04-12,12:06:00,Gustavo,Torres,32703034,32,EKH577,Cereales del Centro,Cebada,La Pampa,Puerto General San Martín,19679,19582
+VJ00543,2023-04-13,10:30:00,2023-04-13,17:42:00,Roberto,Herrera,36754420,55,BR112WV,LogiCampo,Avena,Santiago del Estero,Planta Bahía Blanca,27885,27714
+VJ00482,2023-04-13,17:15:00,2023-04-13,03:51:00,Pablo,Herrera,20434143,42,JUG490 ,LogiCampo,Soja,Buenos Aires,Puerto Buenos Aires,26922,26720
+VJ00968,2023-04-13,07:30:00,2023-04-13,09:18:00,Matías,Suárez,37744773,36,KP733FN,,Maíz,Buenos Aires,Silo Venado Tuerto,26526,26279
+VJ00083,2023-04-14,11:15:00,2023-04-14,00:57:00,Gustavo,Sánchez,12-345-678,30,BJE434,LogiCampo,Girasol,Buenos Aires,Puerto Rosario,23006,22681
+VJ00940,2023-04-15,09:00:00,2023-04-15,17:30:00,Roberto,Fernández,40311329,48,UF921JR,GranoRuta S.A.,,Córdoba,Silo Venado Tuerto,23882,23538
+VJ00487,2023-04-17,10:45:00,2023-04-17,20:33:00,Matías,Suárez,37744773,150,PRK356,TransGrano S.R.L.,Avena,Tucumán,Silo Río Cuarto,27728,28132
+VJ00612,2023-04-18,12:00:00,2023-04-18,18:12:00,Alejandro,Torres,24681691,36,HPY689,GranoRuta S.A.,Girasol,Entre Ríos,Puerto Buenos Aires,21274,21018
+VJ00260,2023-04-19,07:45:00,2023-04-19,16:39:00,Luis,López,39053595,,BZA131,AgroTrans S.A.,Soja,Santiago del Estero,Silo Venado Tuerto,18757,18655
+VJ00862,2023-04-20,20:45:00,2023-04-20,22:45:00,Alejandro,Díaz,41530991,32,LD982LF,GranoRuta S.A.,Trigo,Buenos Aires,Puerto Buenos Aires,26683,26568
+VJ00257,2023-04-20,16:30:00,2023-04-20,00:06:00,Juan,Castro,27344146,37,WF944YZ,LogiCampo,,La Pampa,Planta Bahía Blanca,27131,28445
+VJ00633,2023-04-21,12:45:00,2023-04-21,23:57:00,Adrián,González,30179613,29,KUJ233-,GranoRuta S.A.,sorgo,Tucumán,Puerto Buenos Aires,22809,22733
+VJ00340,2023-04-21,14:45:00,2023-04-21,21:27:00,,Morales,27323815,43,YK838BG,GranoRuta S.A.,Cebada,Santiago del Estero,Silo Río Cuarto,28419,28055
+VJ00467,2023-04-21,18:00:00,2023-04-21,21:06:00,Nicolás,Ruiz,20220921,39,FYG561,Transgrano SRL,Trigo,Entre Ríos,Puerto Rosario,16952,16762
+VJ00609,2023-04-21,13:15:00,2023-04-21,21:57:00,Adrián,Medina,31456679,35,JTU681,Cereales del Centro,Sorgo,Buenos Aires,Puerto Buenos Aires,29071,28826
+VJ00839,2023-04-21,10:30:00,2023-04-21,19:42:00,Sergio,Rodríguez,36193052,59,VCS998,Cereales del Centro,Sorgo,,Puerto General San Martín,32645,32436
+VJ00067,2023-04-22,08:00:00,2023-04-22,11:36:00,Roberto,Herrera,12-345-678,55,CAH920,Cereales del Centro,Cebada,Santa Fe,Planta Bahía Blanca,26691,26440
+VJ00379,2023-04-24,19:30:00,2023-04-24,04:06:00,Ezequiel,Morales,28525264,44,ZWT506,LogiCampo,Trigo,La Pampa,Planta Bahía Blanca,26262,25975
+VJ00213,2023-04-26,08:15:00,2023-04-26,14:39:00,Pablo,Castro,38778944,62,DYB951,Cereales del Centro,Cebada,Tucumán,Puerto Buenos Aires,21348,21168
+VJ00544,2023-04-26,10:00:00,2023-04-26,13:18:00,Luis,Medina,24696552,36,HD229GR,AgroTrans S.A.,Girasol,Santa Fe,Puerto Buenos Aires,22019,21690
+VJ00996,2023-04-26,15:15:00,2023-04-26,21:15:00,Ezequiel,Álvarez,24452134,58,GC805GK,AgroTrans S.A.,Maíz,Entre Ríos,Puerto General San Martín,25196,24873
+VJ00747,2023-04-27,16:15:00,2023-04-27,05:09:00,Miguel,Sánchez,20148352,36,ZS655LB,LogiCampo,Girasol,La Pampa,Silo Venado Tuerto,21551,21257
+VJ00555,2023-04-28,07:00:00,2023-04-28,10:24:00,Rodrigo,Ruiz,29111545,56,GVP923,AgroTrans S.A.,Maíz,,Puerto Buenos Aires,25853,26988
+VJ00411,2023-04-28,17:15:00,2023-04-28,22:51:00,Miguel,Suárez,37813640,27,RM552UE,,Maíz,Tucumán,Puerto Rosario,27786,27680
+VJ00908,2023-04-29,09:30:00,2023-04-29,22:12:00,Mario,Vargas,41365771,34,JSV841,TransGrano S.R.L.,Sorgo,Santiago del Estero,Silo Venado Tuerto,22711,22520
+VJ00266,2023-04-29,07:15:00,2023-04-29,17:45:00,Pablo,Ortega,18262499,55,YK838BG,,Soja,Buenos Aires,Puerto General San Martín,23372,23245
+VJ00966,2023-04-29,07:45:00,2023-04-29,14:15:00,Alejandro,García,30732411,51,FT408WP,LogiCampo,Sorgo,Tucumán,Silo Río Cuarto,21513,21416
+VJ00058,2023-04-29,13:00:00,2023-04-29,18:24:00,Héctor,Díaz,39330030,51,ZJX760,LogiCampo,Sorgo,La Pampa,Planta Bahía Blanca,28680,28553
+VJ00466,2023-05-02,12:45:00,2023-05-02,21:09:00,Ezequiel,Romero,28077143,29,DY398MG,TransGrano S.R.L.,Abena,Tucumán,Silo Río Cuarto,31000,30786
+VJ00486,2023-05-02,11:00:00,2023-05-02,23:42:00,Ezequiel,Álvarez,N/D,58,KSE279,LogiCampo,Trigo,La Pampa,Planta Bahía Blanca,23492,23271
+VJ00955,2023-05-04,16:45:00,2023-05-04,20:27:00,Sergio,Castro,23693898,52,KEC968,GranoRuta S.A.,Soja,Santa Fe,Puerto Buenos Aires,19208,19048
+VJ00685,2023-05-04,13:30:00,2023-05-04,00:24:00,Héctor,,40013653,31,BVP944,AgroTrans S.A.,Avena,Entre Ríos,Silo Río Cuarto,21644,21323
+VJ00350,2023-05-04,14:15:00,2023-05-04,21:51:00,Rodrigo,Ruiz,29111545,56,EM552YE,Cereales del Centro,Avena,La Pampa,Silo Venado Tuerto,25590,25277
+VJ00502,2023-05-07,15:45:00,2023-05-07,17:45:00,Rodrigo,Romero,24853801,38,KU438JL,TransGrano S.R.L.,Trigo,Santa Fe,Puerto Rosario,26613,26259
+VJ00696,2023-05-10,19:30:00,2023-05-10,00:48:00,Sergio,Castro,23693898,52,UTV495,Cereales del Centro,Sorgo,Buenos Aires,Puerto Buenos Aires,31799,31671
+VJ00590,2023-05-11,12:15:00,2023-05-11,22:39:00,Miguel,Vargas,37425300,37,GZW209,TransGrano S.R.L.,Cebada,Santa Fe,Silo Río Cuarto,28769,28371
+VJ00715,2023-05-12,07:45:00,2023-05-12,15:57:00,Diego,Herrera,41678270,57,HKK755,TransGrano S.R.L.,Avena,Córdoba,Silo Río Cuarto,26054,25905
+VJ00969,2023-05-12,06:15:00,2023-05-12,16:33:00,Matías,Suárez,37744773,36,RAV134,GranoRuta S.A.,Cebada,La Pampa,Silo Venado Tuerto,34547,34142
+VJ00472,2023-05-14,11:30:00,2023-05-14,22:18:00,Roberto,Fernández,40311329,48,#ML379,LogiCampo,Soja,Buenos Aires,Puerto General San Martín,25522,25284
+VJ00051,2023-05-16,15:15:00,2023-05-16,23:15:00,Gustavo,Torres,32703034,200,PUC938,TransGrano S.R.L.,Abena,Córdoba,Puerto Rosario,16890,16770
+VJ00879,2023-05-16,10:45:00,2023-05-16,13:03:00,Fernando,Castro,--,,TTL803,Cereales del Centro,Girasol,Buenos Aires,Puerto General San Martín,29661,29560
+VJ00004,2023-05-17,13:15:00,2023-05-17,20:27:00,Diego,Suárez,18019189,55,PA334ZW,LogiCampo,Avena,Buenos Aires,Puerto General San Martín,26230,25930
+VJ00209,2023-05-18,14:45:00,2023-05-18,01:09:00,Luis,Sánchez,20677374,40,SMX175,LogiCampo,Girasol,Buenos Aires,Puerto General San Martín,30107,29839
+VJ00240,2023-05-18,06:00:00,2023-05-18,15:36:00,Ezequiel,Romero,28077143,29,#F516MU,Cereales del Centro,Avena,Entre Ríos,Planta Bahía Blanca,33388,33024
+VJ00315,2023-05-20,06:30:00,2023-05-20,17:54:00,Gustavo,Sánchez,35096865,30,ZF664DE,TransGrano S.R.L.,Trigo,Tucumán,Puerto Rosario,28709,28401
+VJ00598,2023-05-21,15:45:00,2023-05-21,04:09:00,Miguel,Suárez,37813640,27,FCU985,LogiCampo,Cevada,Córdoba,Silo Venado Tuerto,23739,23534
+VJ00523,2023-05-22,09:00:00,2023-05-22,19:36:00,Carlos,Suárez,N/D,34,TC270SX,AgroTrans S.A.,Sorgo,Entre Ríos,Puerto Buenos Aires,24746,24528
+VJ00194,2023-05-22,10:30:00,2023-05-22,23:06:00,Juan,Herrera,21285271,57,GTC146,Logicampo,Trigo,Tucumán,Silo Río Cuarto,1,19539
+VJ00433,2023-05-23,06:00:00,2023-05-23,18:24:00,Carlos,Torres,25052560,40,VJ909KG,TransGrano S.R.L.,Cebada,Tucumán,Planta Córdoba,24631,24315
+VJ00660,2023-99-01,08:30:00,2023-05-24,10:18:00,Miguel,Sánchez,20148352,36,TV325MG,TransGrano S.R.L.,Cebada,Entre Ríos,Puerto General San Martín,26413,26106
+VJ00011,2023-05-24,14:30:00,2023-05-24,18:54:00,Roberto,Herrera,36754420,55,XGY531,GranoRuta S.A.,Girasol,Santa Fe,Planta Córdoba,29065,28777
+VJ00687,2023-05-25,19:15:00,2023-05-25,22:57:00,Mario,Álvarez,31794303,49,LCR127,TransGrano S.R.L.,Sorgo,,Planta Bahía Blanca,22608,22501
+VJ00994,2023-05-26,08:30:00,2023-05-26,17:12:00,Juan,Ortega,23742460,62,VXJ613,Logicampo,Trigo,La Pampa,Silo Río Cuarto,27268,28543
+VJ00954,2023-05-26,15:00:00,2023-05-26,22:54:00,Mario,Sánchez,37772475,50,TC270SX,Agrotrans,Sorgo,Tucumán,Puerto Buenos Aires,30376,30120
+VJ00137,2023-05-26,08:15:00,2023-05-26,12:33:00,Rodrigo,López,37347084,46,YK838BG,,Sorgo,Córdoba,Planta Córdoba,21687,21574
+VJ00330,2023-05-26,10:00:00,2023-05-26,15:24:00,Luis,González,22389579,43,JLY975,AgroTrans S.A.,Trigo,La Pampa,Planta Bahía Blanca,22391,22061
+VJ00756,2023-05-28,20:15:00,2023-05-28,06:27:00,Pablo,Morales,33224441,32,ZXL220,TransGrano S.R.L.,Sorgo,Santa Fe,Silo Venado Tuerto,22060,21945
+VJ00950,2023-05-28,13:15:00,2023-05-28,20:03:00,Alejandro,Díaz,41530991,,VCS998,,Avena,La Pampa,Puerto General San Martín,32043,31671
+VJ00769,2023-05-28,10:00:00,2023-05-28,11:54:00,Mario,Fernández,41148116,56,KN763DG,AgroTrans S.A.,Trigo,Córdoba,Planta Córdoba,26899,26699
+VJ00672,32/13/2023,10:30:00,2023-05-29,21:06:00,,,27344146,37,UF921JR,GranoRuta S.A.,Soja,Entre Ríos,Planta Córdoba,23236,23080
+VJ00029,2023-05-30,07:15:00,2023-05-30,14:09:00,Pablo,Ruiz,32700199,45,TE562XK,AgroTrans S.A.,Trigo,Córdoba,Silo Río Cuarto,23810,23717
+VJ00766,2023-06-01,15:30:00,2023-06-01,18:00:00,Gustavo,Álvarez,40487347,35,VXJ613,LogiCampo,Avena,Tucumán,Planta Córdoba,26913,
+VJ00723,2023-06-02,19:45:00,2023-06-02,21:39:00,Mario,Ortega,30910648,26,KUJ233,GranoRuta S.A.,Sorgo,Buenos Aires,Puerto Rosario,24451,24096
+VJ00366,2023-06-02,19:30:00,2023-06-02,22:06:00,Ezequiel,Romero,28077143,29,FC678EW,GranoRuta S.A.,Giras0l,Santiago del Estero,Planta Córdoba,27181,26974
+VJ00150,32/13/2023,15:00:00,2023-06-03,18:42:00,Roberto,Fernández,40311329,48,CF650DL,LogiCampo,Sorgo,La Pampa,Planta Bahía Blanca,26877,26514
+VJ00888,2023-06-04,08:30:00,2023-06-04,16:18:00,Ramiro,Rodríguez,26361706,57,PUC938,TransGrano S.R.L.,Cebada,Santa Fe,Puerto Buenos Aires,20318,20318
+VJ00035,2023-06-04,11:00:00,2023-06-04,18:30:00,Alejandro,Díaz,41530991,32,DYB951,Cereales del Centro,Trigo,Entre Ríos,Puerto Rosario,33887,
+VJ00761,2023-06-04,15:15:00,2023-06-04,19:27:00,Ezequiel,Pérez,40057783,48,NGZ221,TransGrano S.R.L.,Maíz,Entre Ríos,Silo Venado Tuerto,22089,21949
+VJ00831,2023-06-05,12:30:00,2023-06-05,02:24:00,Miguel,Suárez,39507109,39,GK243BA,LogiCampo,Cebada,Entre Ríos,Puerto Rosario,29892,29742
+VJ00208,2023-06-05,18:15:00,2023-06-05,21:03:00,Ezequiel,Morales,28525264,44,UD171GV,GranoRuta S.A.,Cebada,Córdoba,Planta Córdoba,27149,27149
+VJ00698,2023-06-05,14:45:00,2023-06-05,02:57:00,Luis,López,39053595,31,YZ788VP,LogiCampo,Girasol,Santa Fe,Puerto Buenos Aires,27541,27541
+VJ00772,2023-06-05,07:15:00,2023-06-05,20:33:00,Facundo,López,20644095,46,KU438JL,TransGrano S.R.L.,Sorgo,Córdoba,Silo Venado Tuerto,31565,31100
+VJ00370,2023-06-07,10:45:00,2023-06-07,20:45:00,Adrián,Suárez,26893824,32,FT408WP,LogiCampo,Trigo,Santa Fe,Silo Río Cuarto,31502,31338
+VJ00484,2023-06-08,09:00:00,2023-06-08,17:18:00,Luis,López,31509728,25,SMX175,LogiCampo,Girasol,Buenos Aires,Puerto Rosario,26158,26071
+VJ00852,2023-06-09,19:00:00,2023-06-09,07:12:00,Facundo,López,20644095,46,PUC938,TransGrano S.R.L.,Girasol,Santa Fe,Puerto Rosario,19482,19242
+VJ00163,2023-06-09,18:00:00,2023-06-09,21:00:00,Adrián,Pérez,22219822,56,PPZ402,Cereales del Centro,Sorgo,Tucumán,Planta Córdoba,31433,31153
+VJ00743,2023-06-10,16:45:00,2023-06-10,05:57:00,Miguel,Sánchez,24382351,34,SML379,LogiCampo,Cebada,Entre Ríos,Silo Venado Tuerto,27363,27363
+VJ00397,2023-06-10,20:30:00,2023-06-10,01:12:00,Héctor,González,26898737,46,NFN784,Cereales del Centro,Girasol,Entre Ríos,Planta Córdoba,31522,31317
+VJ00352,2023-06-10,17:30:00,2023-06-10,03:54:00,Fernando,Castro,35034970,,WKA985,GranoRuta S.A.,Maíz,Entre Ríos,Silo Río Cuarto,25579,25236
+VJ00262,2023-06-11,06:45:00,2023-06-11,09:15:00,Fernando,García,26907573,59,RAV134,GranoRuta S.A.,Girasol,Santiago del Estero,Puerto Buenos Aires,33965,33574
+VJ00207,2023-06-11,11:00:00,2023-06-11,19:30:00,,Díaz,26275445,30,EYU882,TransGrano S.R.L.,Girasol,Santiago del Estero,Planta Bahía Blanca,20715,20574
+VJ00990,2023-06-11,14:45:00,2023-06-11,00:39:00,Héctor,Díaz,39330030,51,ZK832EP,GranoRuta S.A.,Girasol,,Puerto General San Martín,25664,25402
+VJ00113,2023-06-13,07:45:00,2023-06-13,20:39:00,Nicolás,Ruiz,20220921,39,"BAN 458,00",Transgrano SRL,Maíz,Entre Ríos,Silo Río Cuarto,23172,22979
+VJ00710,2023-06-13,08:30:00,2023-06-13,10:12:00,Rodrigo,Romero,24853801,38,WKA985,GranoRuta S.A.,Sorgo,Santiago del Estero,Puerto Rosario,0,22963
+VJ00082,2023-06-14,17:00:00,2023-06-14,01:18:00,Luis,,39053595,31,RAV134,GranoRuta S.A.,Maíz,La Pampa,Silo Río Cuarto,22303,22077
+VJ00465,2023-06-15,08:30:00,2023-06-15,19:18:00,Sergio,Álvarez,20347931,49,KEC968,GranoRuta S.A.,Cebada,Buenos Aires,Silo Río Cuarto,26696,26388
+VJ00835,2023-06-16,15:45:00,2023-06-16,05:09:00,Luis,Sánchez,20677374,40,FCU985,LogiCampo,Trigo,Córdoba,Planta Córdoba,999999,31399
+VJ00332,2023-06-17,17:45:00,2023-06-17,00:45:00,Rodrigo,Díaz,29710793,30,VT418NN,TransGrano S.R.L.,Avena,Santiago del Estero,Planta Bahía Blanca,31068,30959
+VJ00923,01-01/2024,16:00:00,2023-06-18,18:30:00,Miguel,Suárez,37813640,27,KN763DG,,Trigo,Entre Ríos,Puerto Rosario,26317,26169
+VJ00106,2023-06-18,20:45:00,2023-06-18,22:27:00,Juan,Herrera,21285271,57,"SDD 176,00",GranoRuta S.A.,Abena,Córdoba,Silo Río Cuarto,27830,27676
+VJ00355,2023-06-18,12:00:00,2023-06-18,18:24:00,Alejandro,Medina,24389096,48,VJ909KG,TransGrano S.R.L.,Girasol,Entre Ríos,Puerto General San Martín,27132,27001
+VJ00116,2023-06-19,07:45:00,2023-06-19,13:15:00,Rodrigo,Díaz,29710793,30,TE562XK,AgroTrans S.A.,Girasol,Tucumán,Silo Venado Tuerto,21337,21142
+VJ00367,2023-06-19,17:00:00,2023-06-19,01:36:00,Rodrigo,López,37347084,46,FT408WP,LogiCampo,,La Pampa,Puerto Buenos Aires,28254,27979
+VJ00225,2023-06-19,15:45:00,2023-06-19,19:33:00,Héctor,González,26898737,46,AG880HH,Cereales del Centro,Avena,Santa Fe,Puerto Buenos Aires,29214,29018
+VJ00957,2023-06-20,11:30:00,2023-06-20,21:48:00,Roberto,Díaz,26275445,30,CDK607,TransGrano S.R.L.,Cebada,Santiago del Estero,Silo Río Cuarto,24931,24589
+VJ00589,2023-06-20,07:45:00,2023-06-20,12:33:00,Pablo,Herrera,20434143,42,LTF443,GranoRuta S.A.,Avena,La Pampa,Silo Río Cuarto,27217,26893
+VJ00059,2023-06-20,11:15:00,2023-06-20,22:09:00,Pablo,Castro,38778944,62,VT418NN,TransGrano S.R.L.,Cebada,Córdoba,Silo Río Cuarto,28581,28455
+VJ00132,2023-06-21,18:00:00,2023-06-21,03:18:00,,Sánchez,20677374,,BR112WV,LogiCampo,Cebada,Tucumán,Silo Río Cuarto,23850,
+VJ00816,2023-06-22,18:45:00,2023-06-22,22:51:00,Carlos,Torres,25052560,40,RAV134,GranoRuta S.A.,Soja,Santiago del Estero,Silo Venado Tuerto,26671,26510
+VJ00627,2023-06-23,18:00:00,2023-06-23,,Alejandro,Díaz,41530991,32,EKH577,Cereales del Centro,Maíz,Santa Fe,Puerto Rosario,17710,17502
+VJ00986,2023-06-25,07:00:00,2023-06-25,13:36:00,Pablo,Herrera,20434143,42,ZC643EK,Cereales del Centro,Sorgo,Tucumán,Puerto Rosario,25929,25646
+VJ00540,2023-06-25,18:15:00,2023-06-25,00:03:00,Pablo,López,26874003,30,KN763DG,AgroTrans S.A.,Trigo,Tucumán,Puerto General San Martín,29348,29001
+VJ00688,2023-06-26,08:15:00,2023-06-26,19:03:00,Gustavo,Sánchez,35096865,30,CF650DL,LogiCampo,Cebada,Santa Fe,Planta Bahía Blanca,21524,21233
+VJ00421,2023-06-27,15:15:00,2023-06-27,19:45:00,Nicolás,Ruiz,20220921,39,ZVH538,TransGrano S.R.L.,Cebada,Buenos Aires,Planta Córdoba,31149,30940
+VJ00145,2023-06-28,12:45:00,2023-06-28,18:51:00,Carlos,López,41186770,26,HAU279,GranoRuta S.A.,Girasol,La Pampa,Puerto Rosario,28025,27767
+VJ00287,2023-06-29,14:45:00,2023-06-29,01:09:00,Pablo,Ruiz,32700199,45,GK243BA,LogiCampo,Sorgo,Santiago del Estero,Silo Río Cuarto,19643,19540
+VJ00226,2023-06-29,07:30:00,2023-06-29,18:48:00,Luis,González,22389579,43,PX995WC,LogiCampo,Girasol,Santiago del Estero,Planta Bahía Blanca,30890,30633
+VJ00912,2023-06-29,20:15:00,2023-06-29,,Sergio,Sánchez,29867485,28,KSL133,LogiCampo,Soja,Entre Ríos,Silo Venado Tuerto,29530,29361
+VJ00978,2023-06-29,07:15:00,2023-06-29,09:03:00,Pablo,Morales,33224441,32,VJ909KG,Transgrano SRL,Trigo,Entre Ríos,Puerto Rosario,18835,18657
+VJ00783,2023-06-29,06:00:00,2023-06-29,15:42:00,Ezequiel,Vargas,20458221,28,HR763BV,TransGrano S.R.L.,Cebada,Entre Ríos,Planta Bahía Blanca,28516,28188
+VJ00265,2023-06-30,08:00:00,2023-06-30,10:12:00,Rodrigo,Díaz,29710793,30,KT420KS,LogiCampo,Maíz,Tucumán,Puerto Rosario,19147,19032
+VJ00412,2023-07-01,10:00:00,2023-07-01,18:12:00,,Sánchez,18794046,36,ZRW824,TransGrano S.R.L.,Soja,Santiago del Estero,Silo Venado Tuerto,20193,19946
+VJ00392,2023-07-02,09:00:00,2023-07-02,12:42:00,Luis,Álvarez,36539665,59,FCU985,LogiCampo,Maíz,Santa Fe,Silo Río Cuarto,22416,22124
+VJ00628,2023-07-02,10:15:00,2023-07-02,18:51:00,Héctor,González,N/D,46,HN656JY,TransGrano S.R.L.,Soja,Entre Ríos,Planta Córdoba,29891,29702
+VJ00593,2023-07-02,08:00:00,2023-07-02,19:42:00,Mario,Suárez,23194119,53,XM654AB,Cereales del Centro,TRIGO,Entre Ríos,Silo Río Cuarto,29870,29705
+VJ00253,2023-07-02,13:00:00,2023-07-02,20:36:00,Mario,Fernández,41148116,56,ZXL220,,Cebada,Santa Fe,Puerto Rosario,29544,29393
+VJ00191,2023-07-04,14:45:00,2023-07-04,22:33:00,Juan,Ortega,23742460,62,BYL941,Agrotrans,Cebada,Entre Ríos,Planta Bahía Blanca,24406,24157
+VJ00572,2023-07-04,10:00:00,2023-07-04,15:24:00,Nicolás,Ruiz,20220921,39,KEC968,GranoRuta S.A.,Soja,Santa Fe,Silo Venado Tuerto,26772,26370
+VJ00298,2023-07-05,19:30:00,2023-07-05,09:18:00,Rodrigo,Romero,24853801,38,NM546VP,TransGrano S.R.L.,Girasol,Tucumán,Planta Córdoba,22559,22380
+VJ00280,2023-07-06,08:15:00,2023-07-06,11:45:00,Diego,Herrera,41678270,57,HN656JY,TransGrano S.R.L.,Cebada,Santa Fe,Planta Córdoba,31920,31603
+VJ00471,2023-07-06,06:00:00,2023-07-06,08:12:00,Alejandro,Medina,24389096,48,PS185RD,GranoRuta S.A.,Soja,Santiago del Estero,Puerto Rosario,19174,19007
+VJ00670,2023-99-01,09:00:00,2023-07-07,20:00:00,Miguel,Sánchez,24382351,34,XPK245,TransGrano S.R.L.,Sorgo,Santiago del Estero,Puerto Buenos Aires,22419,22266
+VJ00720,2023-07-07,07:30:00,2023-07-07,13:24:00,Nicolás,Fernández,31275203,53,LFF109,Granoruta SA,Cebada,Córdoba,Planta Córdoba,33306,33006
+VJ00013,2023-07-08,18:45:00,2023-07-08,23:15:00,Juan,Castro,27344146,37,RAV134,Granoruta SA,Trigo,Buenos Aires,Planta Córdoba,33005,32849
+VJ00891,2023-07-09,08:00:00,2023-07-09,10:18:00,Ramiro,Rodríguez,26361706,57,FKN885,LogiCampo,Cebada,Santa Fe,Planta Bahía Blanca,31080,30663
+VJ00481,2023-07-09,19:15:00,2023-07-09,23:09:00,Ramiro,Castro,36563180,38,CW234AV,AgroTrans S.A.,Soja,Entre Ríos,Puerto Buenos Aires,24970,24700
+VJ00026,2023-07-10,16:45:00,2023-07-10,19:21:00,Héctor,González,26898737,46,JLY975,AgroTrans S.A.,Cebada,Entre Ríos,Planta Córdoba,25738,25439
+VJ00939,2023-07-11,14:30:00,2023-07-11,01:00:00,Luis,Sánchez,20677374,40,TC270SX,AgroTrans S.A.,Trigo,La Pampa,Silo Venado Tuerto,23490,23154
+VJ00895,2023-07-11,12:15:00,2023-07-11,22:45:00,Juan,Rodríguez,20261579,36,JSV841,TransGrano S.R.L.,Avena,Santa Fe,Planta Bahía Blanca,22886,22766
+VJ00312,2023-07-11,15:45:00,2023-07-11,19:57:00,Carlos,Pérez,25806804,35,CMD593,Cereales del Centro,Girasol,La Pampa,Puerto General San Martín,26906,26674
+VJ00868,2023-07-12,19:15:00,2023-07-12,02:51:00,,Suárez,23194119,53,GZW209,Transgrano SRL,Cebada,Entre Ríos,Silo Venado Tuerto,23249,23109
+VJ00801,2023-07-13,16:45:00,2023-07-13,,Gustavo,Torres,32703034,32,GC805GK,AgroTrans S.A.,Avena,Córdoba,Silo Río Cuarto,20069,19876
+VJ00722,N/A,16:45:00,2023-07-13,20:33:00,Facundo,López,20644095,46,NGZ221,Transgrano SRL,Cebada,Tucumán,Planta Bahía Blanca,20666,20387
+VJ00389,2023-07-13,16:45:00,2023-07-13,02:57:00,,López,20644095,46,LFF109,GranoRuta S.A.,Avena,Córdoba,Silo Río Cuarto,29396,29190
+VJ00190,2023-07-14,09:15:00,2023-07-14,17:51:00,Diego,Herrera,41678270,57,VXJ613,LogiCampo,Cebada,Santiago del Estero,Silo Río Cuarto,26347,26091
+VJ00120,2023-07-15,17:30:00,2023-07-15,20:18:00,Pablo,Castro,24674349,60,CW234AV,AgroTrans S.A.,Sorgo,Buenos Aires,Silo Río Cuarto,27178,26824
+VJ00807,2023-07-15,11:30:00,2023-07-15,15:24:00,Luis,Sánchez,20642648,58,EYU882,TransGrano S.R.L.,Cevada,Santa Fe,Puerto Buenos Aires,27854,27678
+VJ00344,2023-07-15,07:30:00,2023-07-15,18:36:00,Fernando,García,26907573,59,XPK245,TransGrano S.R.L.,Soja,Tucumán,Silo Río Cuarto,21525,21525
+VJ00671,2023-07-16,18:45:00,2023-07-16,06:03:00,Mario,Álvarez,31794303,200,NT229RU,Agrotrans,Trigo,Entre Ríos,Planta Bahía Blanca,29541,29396
+VJ00378,2023-07-16,07:30:00,2023-07-16,19:06:00,Ezequiel,Romero,32823878,51,PPZ402,,,Buenos Aires,Planta Bahía Blanca,31745,31281
+VJ00545,2023-07-18,20:45:00,2023-07-18,06:15:00,Mario,Vargas,41365771,34,FT408WP,LogiCampo,Trigo,Entre Ríos,Silo Venado Tuerto,30427,30089
+VJ00221,2023-07-18,06:00:00,2023-07-18,07:48:00,Adrián,González,30179613,29,ZF492FU,GranoRuta S.A.,Soja,Santiago del Estero,Puerto Buenos Aires,19415,19158
+VJ00595,2023-07-19,06:45:00,2023-07-19,18:39:00,Carlos,López,41186770,26,XPK245,TransGrano S.R.L.,Cebada,Tucumán,Puerto Rosario,19075,18802
+VJ00514,2023-07-20,19:45:00,2023-07-20,09:09:00,Héctor,González,26898737,46,LRJ129,Cereales del Centro,Trigo,Tucumán,Puerto Buenos Aires,27525,27288
+VJ00882,2023-07-20,12:30:00,2023-07-20,18:42:00,Alejandro,Torres,24681691,36,EKH577,Cereales del Centro,Cebada,La Pampa,Planta Bahía Blanca,27185,26818
+VJ00770,2023-07-22,17:45:00,2023-07-22,22:51:00,Pablo,Herrera,20434143,42,UD171GV,GranoRuta S.A.,Avena,Santiago del Estero,Silo Río Cuarto,21873,21803
+VJ00524,2023-07-22,16:30:00,2023-07-22,06:00:00,Adrián,Suárez,26893824,32,NGZ221,TransGrano S.R.L.,Girasol,Entre Ríos,Silo Venado Tuerto,999999,25423
+VJ00405,2023-07-23,07:45:00,2023-07-23,12:45:00,Carlos,Suárez,39806503,34,BZ201YE,AgroTrans S.A.,Soja,Buenos Aires,Silo Venado Tuerto,30233,30118
+VJ00775,2023-07-24,15:00:00,2023-07-24,19:06:00,Facundo,López,20644095,46,JSV841,TransGrano S.R.L.,Cebada,Santiago del Estero,Silo Venado Tuerto,16880,16687
+VJ00407,2023-07-26,06:15:00,2023-07-26,13:21:00,Pablo,Herrera,20434143,42,UD171GV,GranoRuta S.A.,Cebada,Entre Ríos,Planta Córdoba,25258,25106
+VJ00345,2023-07-26,10:45:00,2023-07-26,12:51:00,Carlos,García,31814801,43,FCU985,LogiCampo,Girasol,Entre Ríos,Silo Río Cuarto,29825,29825
+VJ00371,2023-07-27,09:15:00,2023-07-27,16:57:00,Facundo,,19876966,42,BJE434,LogiCampo,Soja,Santa Fe,Silo Venado Tuerto,21112,21019
+VJ00664,2023-07-27,11:00:00,2023-07-27,17:30:00,Luis,González,22389579,43,EM552YE,Cereales del Centro,Avena,Córdoba,Silo Río Cuarto,20490,20412
+VJ00845,2023-07-27,17:15:00,2023-07-27,23:57:00,Pablo,López,26874003,30,YMV389,AgroTrans S.A.,Maíz,Buenos Aires,Planta Córdoba,25578,25283
+VJ00813,2023-07-28,14:00:00,2023-07-28,03:24:00,Luis,López,39053595,31,VXJ613,LogiCampo,Maíz,Buenos Aires,Puerto Buenos Aires,28677,28255
+VJ00210,2023-07-29,07:15:00,2023-07-29,20:21:00,Ezequiel,Romero,28077143,29,GVP923,AgroTrans S.A.,Soja,La Pampa,Puerto General San Martín,30299,30029
+VJ00476,N/A,08:00:00,2023-07-31,11:30:00,Pablo,Sánchez,18794046,36,ZF664DE,TransGrano S.R.L.,Trigo,Tucumán,Puerto Buenos Aires,30754,30338
+VJ00395,2023-08-03,17:00:00,2023-08-03,04:18:00,Carlos,García,31814801,43,VCS998,Cereales del Centro,Cebada,Santa Fe,Silo Venado Tuerto,29608,29459
+VJ00876,2023-08-03,07:30:00,2023-08-03,20:30:00,Alejandro,Díaz,41530991,32,PV338HD,LogiCampo,Girasol,Santiago del Estero,Planta Córdoba,17847,17739
+VJ00618,2023-08-03,08:00:00,2023-08-03,19:18:00,Luis,Sánchez,38510950,52,ML131BM,GranoRuta S.A.,Soja,Buenos Aires,Silo Venado Tuerto,20369,20112
+VJ00044,2023-08-03,18:30:00,2023-08-03,06:48:00,Roberto,Herrera,36754420,55,CDK607,TransGrano S.R.L.,Sorgo,Santa Fe,Silo Venado Tuerto,23138,22897
+VJ00735,2023-08-04,17:30:00,2023-08-04,19:30:00,Ramiro,Rodríguez,26361706,57,"SDD 176,00",GranoRuta S.A.,Trigo,La Pampa,Puerto Rosario,18510,18263
+VJ00841,2023-08-04,09:45:00,2023-08-04,13:09:00,Sergio,Suárez,37161026,30,TC270SX,AgroTrans S.A.,Cebada,Santa Fe,Silo Venado Tuerto,22112,21888
+VJ00023,2023-08-05,20:45:00,2023-08-05,01:39:00,Diego,Morales,27323815,43,EM552YE,Cereales del Centro,Maíz,Tucumán,Planta Bahía Blanca,24465,24308
+VJ00971,2023-08-06,19:00:00,2023-08-06,23:42:00,Sergio,Suárez,37161026,30,RM911AG,LogiCampo,Sorgo,Entre Ríos,Planta Córdoba,28705,28564
+VJ00155,2023-08-08,14:45:00,2023-08-08,02:03:00,Gustavo,Sánchez,35096865,-10,ZRW824,TransGrano S.R.L.,Sorgo,Entre Ríos,Puerto Rosario,27059,26755
+VJ00894,2023-08-08,07:30:00,2023-08-08,21:00:00,Luis,González,22389579,43,JLY975,AgroTrans S.A.,Avena,Santa Fe,Planta Bahía Blanca,21974,21897
+VJ00068,2023-08-09,19:30:00,2023-08-09,22:54:00,Ezequiel,Romero,32823878,51,JSV841,TransGrano S.R.L.,Girasol,Tucumán,Silo Río Cuarto,27646,27430
+VJ00056,2023-08-09,06:00:00,2023-08-09,19:24:00,Miguel,Suárez,37813640,27,zxl220,TransGrano S.R.L.,Sorgo,La Pampa,Puerto Buenos Aires,25010,24719
+VJ00015,2023-08-11,13:15:00,2023-08-11,01:39:00,Ezequiel,Romero,28077143,29,MS146FZ,LogiCampo,Sorgo,Santiago del Estero,Puerto Buenos Aires,34398,34287
+VJ00162,2023-08-12,20:30:00,2023-08-12,00:18:00,Alejandro,Medina,24389096,48,GZW209,TransGrano S.R.L.,Maíz,Buenos Aires,Planta Bahía Blanca,29163,
+VJ00539,2023-08-13,07:00:00,2023-08-13,19:42:00,Adrián,Pérez,22219822,56,FYG561,TransGrano S.R.L.,Avena,Santiago del Estero,Planta Córdoba,19474,19290
+VJ00480,2023-08-14,11:30:00,2023-08-14,15:30:00,Fernando,Castro,35034970,33,CE754PA,AgroTrans S.A.,Girasol,Córdoba,Silo Río Cuarto,30185,29952
+VJ00637,2023-08-16,20:15:00,2023-08-16,07:21:00,Pablo,Ortega,18262499,0,EKX698-,AgroTrans S.A.,Maíz,Santa Fe,Silo Río Cuarto,22078,21793
+VJ00156,2023-08-16,11:00:00,2023-08-16,20:06:00,Facundo,López,20644095,46,ZXL220,TransGrano S.R.L.,Avena,Tucumán,Puerto Buenos Aires,34029,33763
+VJ00834,2023-08-17,19:15:00,2023-08-17,07:45:00,Roberto,Díaz,26275445,30,MHC794,AgroTrans S.A.,Sorgo,Santa Fe,Planta Córdoba,28862,28862
+VJ00504,2023-08-17,12:45:00,2023-08-17,22:39:00,Nicolás,Rodríguez,37601747,999,YLF477,TransGrano S.R.L.,Girasol,Tucumán,Silo Río Cuarto,27558,27298
+VJ00142,2023-08-17,20:30:00,2023-08-17,23:42:00,Facundo,González,25931579,27,XVL177,GranoRuta S.A.,Cebada,Buenos Aires,Planta Bahía Blanca,20359,20208
+VJ00127,2023-08-19,20:30:00,2023-08-19,07:24:00,Rodrigo,Ruiz,29111545,56,???,AgroTrans S.A.,Sorgo,Córdoba,Silo Río Cuarto,26923,26923
+VJ00442,2023-08-19,17:00:00,2023-08-19,,Sergio,Castro,23693898,52,BVP944,,Soja,La Pampa,Silo Río Cuarto,30166,29813
+VJ00616,2023-08-20,11:00:00,2023-08-20,00:06:00,Ezequiel,Morales,28525264,44,MS146FZ,LogiCampo,Trigo,La Pampa,Silo Venado Tuerto,32490,32054
+VJ00692,2023-08-20,10:15:00,2023-08-20,20:51:00,Juan,Ortega,23742460,62,ZS655LB,LogiCampo,Maíz,Santa Fe,Silo Río Cuarto,30946,30682
+VJ00382,2023-08-20,17:45:00,2023-08-20,07:15:00,Ezequiel,Martínez,23452654,37,EKX698,AgroTrans S.A.,Soja,La Pampa,Planta Bahía Blanca,20362,20219
+VJ00401,2023-08-21,17:15:00,2023-08-21,00:39:00,Sergio,Rodríguez,36193052,59,em552ye,Cereales del Centro,Cevada,Entre Ríos,Puerto Buenos Aires,25602,25292
+VJ00485,2023-08-21,12:45:00,2023-08-21,16:03:00,Diego,Suárez,18019189,55,EKX698,AgroTrans S.A.,Soja,Santa Fe,Planta Córdoba,20710,20430
+VJ00995,2023-08-22,15:00:00,2023-08-22,03:30:00,Diego,Herrera,41678270,57,DYB951,Cereales del Centro,Soja,Córdoba,Planta Córdoba,24619,24402
+VJ00734,2023-08-23,06:45:00,2023-08-23,10:33:00,Juan,Ortega,23742460,62,FYG561,TransGrano S.R.L.,Soja,Santiago del Estero,Silo Venado Tuerto,25831,25678
+VJ00866,2023-08-25,09:00:00,2023-08-25,19:36:00,Sergio,Castro,23693898,52,JSV841,TransGrano S.R.L.,Avena,Santiago del Estero,Puerto Rosario,18289,18186
+VJ00346,2023-08-26,17:00:00,2023-08-26,01:06:00,Nicolás,Fernández,26857829,62,HZ643GM,TransGrano S.R.L.,Cebada,Santa Fe,Silo Río Cuarto,25421,25324
+VJ00499,2023-08-26,20:15:00,2023-08-26,07:51:00,Fernando,García,26907573,59,ZVH538,TransGrano S.R.L.,Avena,Buenos Aires,Planta Córdoba,31763,31607
+VJ00064,2023-08-27,14:30:00,2023-08-27,23:54:00,Rodrigo,García,35039896,25,EKX698,AgroTrans S.A.,Maíz,La Pampa,Puerto Buenos Aires,18115,17988
+VJ00774,2023-08-27,08:15:00,2023-08-27,16:03:00,Diego,Morales,27323815,43,PA334ZW,LogiCampo,Cebada,Entre Ríos,Silo Venado Tuerto,31583,31235
+VJ00179,2023-08-27,07:15:00,2023-08-27,08:57:00,Rodrigo,Romero,24853801,38,RUM741,TransGrano S.R.L.,Maíz,Córdoba,Planta Córdoba,24579,24274
+VJ00418,2023-08-27,06:00:00,2023-08-27,11:24:00,Facundo,Martínez,27454171,39,LTF443,GranoRuta S.A.,Maíz,,Puerto Rosario,0,25018
+VJ00248,2023-08-28,12:45:00,2023-08-28,,Rodrigo,Díaz,29710793,30,AG880HH,Cereales del Centro,Cebada,Córdoba,Puerto Rosario,30339,30244
+VJ00490,2023-08-29,11:00:00,2023-08-29,15:00:00,Carlos,Torres,25052560,40,FT408WP,LogiCampo,Avena,Tucumán,Planta Bahía Blanca,23838,23630
+VJ00782,2023-08-29,13:30:00,2023-08-29,18:24:00,Alejandro,García,30732411,51,FT408WP,LogiCampo,Girasol,Entre Ríos,Planta Bahía Blanca,25340,25040
+VJ00327,2023-08-30,15:45:00,2023-08-30,,Juan,Rodríguez,20261579,36,ZXL220,TransGrano S.R.L.,Cebada,Entre Ríos,Puerto General San Martín,30579,30319
+VJ00962,2023-08-31,16:45:00,2023-08-31,05:51:00,Juan,Herrera,21285271,57,BZ201YE,AgroTrans S.A.,Maíz,Entre Ríos,Puerto General San Martín,33915,33915
+VJ00529,2023-08-31,15:00:00,2023-08-31,20:06:00,Alejandro,,41530991,32,VXJ613,LogiCampo,Soja,Santa Fe,Puerto General San Martín,30158,29708
+VJ00126,2023-09-01,14:30:00,2023-09-01,00:42:00,Roberto,Rodríguez,30235674,41,wf944yz,LogiCampo,Cebada,Santa Fe,Puerto Buenos Aires,26342,26131
+VJ00271,2023-09-04,07:00:00,2023-09-04,17:12:00,Nicolás,Sánchez,31280369,38,TE562XK,AgroTrans S.A.,Sorgo,Santiago del Estero,Silo Venado Tuerto,20616,20465
+VJ00010,2023-09-04,09:00:00,2023-09-04,11:48:00,Héctor,Romero,20329373,39,NDF810,,Maíz,Tucumán,Planta Bahía Blanca,25173,24886
+VJ00753,2023-09-06,07:15:00,2023-09-06,13:27:00,Nicolás,Ruiz,20220921,39,NM546VP,TransGrano S.R.L.,Sorgo,Santiago del Estero,Planta Bahía Blanca,25776,25903
+VJ00446,2023-09-08,06:00:00,2023-09-08,10:30:00,Facundo,Díaz,32375853,-5,JUG490,LogiCampo,Cebada,Córdoba,Planta Bahía Blanca,28006,27599
+VJ00353,2023-09-09,19:45:00,2023-09-09,01:33:00,Ramiro,Rodríguez,26361706,57,LD982LF,GranoRuta S.A.,Maíz,Buenos Aires,Planta Bahía Blanca,22193,22026
+VJ00858,2023-09-09,10:45:00,2023-09-09,15:57:00,Ezequiel,Morales,28525264,44,XM654AB,Cereales del Centro,Maíz,Santa Fe,Planta Córdoba,18658,18534
+VJ00372,2023-09-10,18:15:00,2023-09-10,23:33:00,Alejandro,Díaz,41530991,32,ZRW824,Transgrano SRL,Avena,Buenos Aires,Silo Venado Tuerto,20274,20059
+VJ00468,2023-09-11,15:15:00,2023-09-11,01:51:00,Miguel,Morales,23901777,36,SW730KY,TransGrano S.R.L.,Girasol,Santiago del Estero,Planta Bahía Blanca,19948,19860
+VJ00665,2023-09-11,09:30:00,2023-09-11,21:00:00,Sergio,Sánchez,29867485,28,CWJ880,TransGrano S.R.L.,Cebada,Buenos Aires,Puerto General San Martín,31185,30770
+VJ00719,2023-09-12,15:15:00,2023-09-12,03:09:00,Alejandro,Torres,24681691,36,ksl133,LogiCampo,Girasol,Santiago del Estero,Silo Río Cuarto,31088,30724
+VJ00796,2023-09-13,06:45:00,2023-09-13,17:57:00,Gustavo,Torres,32703034,32,HZ643GM,TransGrano S.R.L.,Avena,Entre Ríos,Puerto Buenos Aires,33675,33260
+VJ00046,2023-09-13,08:30:00,2023-09-13,20:24:00,Carlos,Torres,25052560,40,RM911AG,LogiCampo,Cebada,Tucumán,Planta Bahía Blanca,27855,27607
+VJ00069,sin fecha,07:45:00,2023-09-13,10:33:00,Roberto,Rodríguez,30235674,41,XD872RS,GranoRuta S.A.,Soja,,Silo Venado Tuerto,18160,18092
+VJ00675,2023-09-13,10:45:00,2023-09-13,12:57:00,Ezequiel,Romero,32823878,51,HZ643GM,TransGrano S.R.L.,Cebada,Entre Ríos,Planta Bahía Blanca,25797,25551
+VJ00383,2023-09-14,09:00:00,2023-09-14,16:24:00,Fernando,García,26907573,59,KSE279,LogiCampo,Girasol,La Pampa,Puerto Rosario,32655,32233
+VJ00138,2023-09-14,07:15:00,2023-09-14,17:51:00,Ezequiel,Romero,28077143,29,EA256FL,TransGrano S.R.L.,Trigo,Entre Ríos,Silo Río Cuarto,21970,21871
+VJ00050,2023-09-14,07:30:00,2023-09-14,17:18:00,Luis,Morales,35445631,22,WKA985,GranoRuta S.A.,Soja,Córdoba,Puerto Buenos Aires,19862,19653
+VJ00975,2023-09-15,13:45:00,2023-09-15,15:15:00,Juan,Ortega,23742460,62,ku438jl,TransGrano S.R.L.,Maíz,Córdoba,Silo Río Cuarto,21831,21831
+VJ00824,N/A,14:45:00,2023-09-15,18:21:00,Ezequiel,Martínez,23452654,37,JUG490,LogiCampo,Girasol,Entre Ríos,Silo Río Cuarto,20815,20744
+VJ00566,2023-09-15,12:30:00,2023-09-15,14:48:00,Diego,Suárez,18019189,55,ZF492FU,GranoRuta S.A.,Girasol,La Pampa,Puerto Rosario,29617,
+VJ00826,2023-09-16,13:45:00,2023-09-16,21:03:00,Adrián,González,30179613,29,KEC968,GranoRuta S.A.,Soja,Santa Fe,Planta Córdoba,26682,
+VJ00222,2023-09-18,18:00:00,2023-09-18,23:18:00,Diego,,28098202,58,WP775MD,GranoRuta S.A.,Soja,Tucumán,Puerto Buenos Aires,25534,25454
+VJ00202,2023-09-19,08:00:00,2023-09-19,13:06:00,Luis,González,22389579,43,LCR127,TransGrano S.R.L.,Cebada,Santa Fe,Planta Bahía Blanca,23721,24616
+VJ00314,2023-09-20,16:15:00,2023-09-20,22:51:00,Rodrigo,López,N/D,46,AGM448,AgroTrans S.A.,Cebada,Córdoba,Puerto Buenos Aires,21656,21528
+VJ00437,2023-09-21,16:45:00,2023-09-21,06:09:00,Miguel,Sánchez,20148352,36,PA334ZW,LogiCampo,sorgo,Córdoba,Puerto General San Martín,30316,29888
+VJ00640,2023-09-22,17:00:00,2023-09-22,02:00:00,Juan,Castro,27344146,37,UY529PT,Cereales del Centro,Avena,Buenos Aires,Silo Río Cuarto,27303,27098
+VJ00582,2023-09-23,10:00:00,2023-09-23,20:00:00,Adrián,González,30179613,29,"BAN 458,00",TransGrano S.R.L.,Sorgo,Córdoba,Puerto Buenos Aires,20757,20516
+VJ00457,2023-09-23,06:15:00,2023-09-23,15:57:00,Gustavo,Torres,32703034,32,EF516MU,Cereales del Centro,Girasol,Buenos Aires,Silo Río Cuarto,28945,28765
+VJ00532,2023-09-23,20:00:00,2023-09-23,22:54:00,Miguel,González,26217207,39,BJE434,LogiCampo,Maíz,La Pampa,Silo Río Cuarto,1,17516
+VJ00884,2023-09-23,10:30:00,2023-09-23,18:54:00,Diego,Herrera,41678270,57,ZVH538,TransGrano S.R.L.,Soja,La Pampa,Puerto Buenos Aires,21616,21423
+VJ00752,2023-09-25,14:15:00,2023-09-25,21:51:00,Nicolás,Ruiz,20220921,39,LG659DL,Cereales del Centro,Soja,Córdoba,Planta Bahía Blanca,28960,28554
+VJ00426,2023-09-25,15:45:00,2023-09-25,05:03:00,Carlos,Suárez,39806503,34,UE321TG,GranoRuta S.A.,Cebada,Entre Ríos,Silo Río Cuarto,24463,24220
+VJ00973,2023-09-25,19:15:00,2023-09-25,07:03:00,Miguel,Sánchez,24382351,34,XM654AB,Cereales del Centro,Girasol,Entre Ríos,Silo Venado Tuerto,25704,25557
+VJ00400,2023-09-25,06:30:00,2023-09-25,11:30:00,Luis,Sánchez,38510950,52,JTU681,Cereales del Centro,Avena,Buenos Aires,Planta Bahía Blanca,31959,31501
+VJ00098,2023-09-25,16:30:00,2023-09-25,20:24:00,Mario,Álvarez,31794303,49,UD171GV,GranoRuta S.A.,Maíz,Santiago del Estero,Puerto Rosario,20883,20805
+VJ00177,2023-09-27,07:45:00,2023-09-27,17:03:00,Héctor,González,26898737,46,PA334ZW,LogiCampo,Soja,Buenos Aires,Puerto Buenos Aires,32199,31864
+VJ00714,2023-09-27,12:30:00,2023-09-27,18:36:00,Mario,Fernández,41148116,56,UB720UW,GranoRuta S.A.,Cebada,Buenos Aires,Planta Bahía Blanca,20816,20618
+VJ00961,2023-09-29,18:45:00,2023-09-29,03:51:00,Mario,Sánchez,--,50,LCR127 ,TransGrano S.R.L.,,Santiago del Estero,Silo Venado Tuerto,26710,26464
+VJ00848,2023-09-29,10:00:00,2023-09-29,21:42:00,Diego,Suárez,18019189,55,PV338HD,LogiCampo,Maíz,Entre Ríos,Puerto Rosario,23291,23111
+VJ00881,2023-09-30,17:30:00,2023-09-30,06:06:00,Adrián,González,30179613,29,BYL941,AgroTrans S.A.,Trigo,La Pampa,Puerto Buenos Aires,29966,29684
+VJ00074,2023-09-30,14:00:00,2023-09-30,01:06:00,Adrián,Pérez,22219822,56,YVN565,AgroTrans S.A.,Maíz,La Pampa,Planta Córdoba,26568,26174
+VJ00326,2023-09-30,10:45:00,2023-09-30,17:03:00,Fernando,Castro,35034970,,"SDD 176,00",GranoRuta S.A.,Avena,Buenos Aires,Puerto Rosario,19113,19005
+VJ00431,2023-09-30,18:00:00,2023-09-30,03:48:00,Miguel,Suárez,37813640,27,"BAN 458,00",TransGrano S.R.L.,Avena,Santa Fe,Silo Venado Tuerto,17268,17173
+VJ00991,sin fecha,06:30:00,2023-10-01,10:54:00,Gustavo,Torres,32703034,32,PS185RD,GranoRuta S.A.,Girasol,Santa Fe,Puerto General San Martín,26932,26821
+VJ00483,2023-10-02,08:00:00,2023-10-02,19:24:00,Ramiro,Rodríguez,26361706,57,ZK832EP,GranoRuta S.A.,Avena,Buenos Aires,Planta Córdoba,25666,25422
+VJ00515,2023-10-02,20:30:00,2023-10-02,01:48:00,Facundo,Martínez,27454171,39,WP775MD,GranoRuta S.A.,Sorgo,Tucumán,Puerto General San Martín,33730,33355
+VJ00870,2023-10-04,08:45:00,2023-10-04,13:03:00,Gustavo,,32703034,32,WF944YZ,LogiCampo,Maíz,Córdoba,Planta Córdoba,21240,21116
+VJ00456,2023-10-05,15:00:00,2023-10-05,03:42:00,Matías,Suárez,37744773,36,SML379,LogiCampo,Sorgo,Tucumán,Silo Río Cuarto,27400,27189
+VJ00702,2023-10-06,06:45:00,2023-10-06,18:45:00,Héctor,Sánchez,40013653,31,LFF109,GranoRuta S.A.,Trigo,Buenos Aires,Silo Venado Tuerto,29776,29776
+VJ00398,2023-10-07,12:00:00,2023-10-07,15:42:00,Pablo,López,26874003,30,XM654AB,Cereales del Centro,Avena,Santa Fe,Puerto Buenos Aires,25744,25556
+VJ00001,2023-10-07,09:00:00,2023-10-07,14:36:00,Facundo,Martínez,27454171,39,CBL470,TransGrano S.R.L.,Cebada,Entre Ríos,Planta Bahía Blanca,25779,25479
+VJ00380,2023-10-08,09:00:00,2023-10-08,22:54:00,Adrián,González,30179613,29,CWJ880,TransGrano S.R.L.,Cebada,Córdoba,Planta Bahía Blanca,26021,25864
+VJ00122,2023-10-08,12:30:00,2023-10-08,02:06:00,Juan,Ortega,40656373,26,ZS655LB,LogiCampo,Avena,Santa Fe,Puerto General San Martín,22867,22684
+VJ00846,2023-10-08,14:45:00,2023-10-08,03:21:00,Roberto,Fernández,40311329,48,KUJ233,GranoRuta S.A.,Cevada,La Pampa,Silo Venado Tuerto,25349,25087
+VJ00447,2023-10-09,16:45:00,2023-10-09,22:51:00,Ezequiel,Vargas,20458221,28,TC402HK,TransGrano S.R.L.,Cebada,Córdoba,Planta Bahía Blanca,20257,
+VJ00581,2023-10-10,10:45:00,2023-10-10,13:51:00,Ramiro,Castro,36563180,38,VT418NN,TransGrano S.R.L.,Soja,La Pampa,Puerto General San Martín,21080,20860
+VJ00277,2023-10-10,07:15:00,2023-10-10,14:57:00,Juan,Ortega,23742460,62,BYL941,AgroTrans S.A.,Cebada,Córdoba,Planta Córdoba,24248,
+VJ00128,2023-10-13,14:30:00,2023-10-13,17:36:00,,Morales,27323815,43,SW730KY,TransGrano S.R.L.,Soja,Tucumán,Puerto General San Martín,19656,19518
+VJ00479,2023-10-14,08:30:00,2023-10-14,22:06:00,Juan,Herrera,21285271,57,PA334ZW,LogiCampo,Cebada,La Pampa,Silo Venado Tuerto,34702,34275
+VJ00937,2023-10-14,20:15:00,2023-10-14,07:27:00,Facundo,Sánchez,19876966,42,BYL941,AgroTrans S.A.,Trigo,Buenos Aires,Puerto General San Martín,22494,22359
+VJ00072,2023-10-14,12:15:00,2023-10-14,18:57:00,Gustavo,Ortega,19457954,38,FT408WP,LogiCampo,Cebada,Santa Fe,Silo Río Cuarto,29404,29227
+VJ00679,2023-10-17,15:30:00,2023-10-17,00:54:00,Diego,Herrera,41678270,57,VCS998,Cereales del Centro,Sorgo,Santiago del Estero,Puerto Buenos Aires,28914,
+VJ00944,2023-10-18,18:00:00,2023-10-18,19:54:00,Rodrigo,López,37347084,46,NM546VP,TransGrano S.R.L.,Soja,La Pampa,Puerto General San Martín,21914,21686
+VJ00925,2023-10-19,06:15:00,2023-10-19,13:21:00,Ezequiel,Pérez,--,-10,UD171GV,GranoRuta S.A.,Maíz,Córdoba,Puerto Rosario,27984,27765
+VJ00829,2023-10-19,11:00:00,2023-10-19,22:30:00,,Ruiz,29111545,56,TC270SX,AgroTrans S.A.,Maíz,Tucumán,Silo Río Cuarto,33369,32965
+VJ00812,2023-10-19,12:15:00,2023-10-19,16:39:00,Miguel,Sánchez,24382351,34,UD171GV,GranoRuta S.A.,Trigo,,Puerto Buenos Aires,24847,24692
+VJ00095,32/13/2023,06:45:00,2023-10-19,08:51:00,Diego,Ortega,28098202,58,ZVH538,TransGrano S.R.L.,Avena,Santiago del Estero,Puerto Rosario,31917,31738
+VJ00733,2023-10-19,14:30:00,2023-10-19,,,Fernández,40311329,48,ZWT506,LogiCampo,Soja,Entre Ríos,Silo Río Cuarto,20588,20497
+VJ00090,2023-10-20,19:30:00,2023-10-20,08:00:00,Roberto,Herrera,36754420,55,ZRW824,TransGrano S.R.L.,Cebada,Santiago del Estero,Silo Río Cuarto,27581,27307
+VJ00125,2023-10-21,16:30:00,2023-10-21,19:48:00,Pablo,Ruiz,32700199,45,AGM448,AgroTrans S.A.,Maíz,Santiago del Estero,Puerto General San Martín,29239,29081
+VJ00984,2023-10-21,06:45:00,2023-10-21,14:15:00,Pablo,Castro,24674349,60,HZ643GM,TransGrano S.R.L.,Cebada,La Pampa,Silo Venado Tuerto,24266,
+VJ00310,2023-10-22,10:00:00,2023-10-22,15:12:00,Diego,Herrera,41678270,57,GC805GK,AgroTrans S.A.,Trigo,Córdoba,Silo Venado Tuerto,27655,27364
+VJ00850,2023-10-22,18:00:00,2023-10-22,06:12:00,,Herrera,41678270,57,SML379,LogiCampo,Trigo,Santiago del Estero,Puerto Buenos Aires,21157,20909
+VJ00594,2023-10-23,20:30:00,2023-10-23,10:24:00,Diego,Suárez,18019189,55,MPS255,LogiCampo,Soja,La Pampa,Puerto Rosario,33943,33569
+VJ00820,2023-10-23,14:45:00,2023-10-23,04:03:00,Luis,Sánchez,38510950,52,KP733FN,AgroTrans S.A.,Avena,Tucumán,Puerto Buenos Aires,24307,23998
+VJ00746,2023-10-24,10:00:00,2023-10-24,21:30:00,Miguel,Sánchez,24382351,34,NGZ221,TransGrano S.R.L.,Cebada,Entre Ríos,Puerto General San Martín,26662,26528
+VJ00032,2023-10-26,19:00:00,2023-10-26,06:42:00,Fernando,Castro,35034970,33,KEC968,GranoRuta S.A.,Avena,Entre Ríos,Puerto Rosario,21382,21189
+VJ00388,2023-10-26,11:00:00,2023-10-26,19:00:00,Pablo,Sánchez,18794046,36,LFF109,GranoRuta S.A.,Maíz,Santiago del Estero,Puerto Buenos Aires,23024,22890
+VJ00203,2023-10-27,19:45:00,2023-10-27,00:09:00,Juan,Ortega,23742460,62,NDF810,TransGrano S.R.L.,Cebada,Córdoba,Puerto Rosario,29719,29594
+VJ00219,2023-10-27,13:15:00,2023-10-27,16:15:00,Luis,Álvarez,36539665,59,BZA131,Agrotrans,Soja,Entre Ríos,Puerto General San Martín,21950,21774
+VJ00749,2023-10-27,17:00:00,2023-10-27,22:54:00,Ezequiel,Morales,28525264,44,YZ864CZ,AgroTrans S.A.,soja,Entre Ríos,Planta Córdoba,23936,23684
+VJ00130,2023-10-28,09:45:00,2023-10-28,23:45:00,Luis,López,31509728,25,WKA985,GranoRuta S.A.,Sorgo,Buenos Aires,Puerto Rosario,31758,31659
+VJ00385,2023-10-29,19:45:00,2023-10-29,02:15:00,Roberto,Rodríguez,30235674,41,BJE434,LogiCampo,Soja,Santa Fe,Puerto General San Martín,21404,21117
+VJ00099,2023-10-30,10:45:00,2023-10-30,17:21:00,Luis,Morales,35445631,22,KT420KS,LogiCampo,Cebada,Santa Fe,Silo Venado Tuerto,23329,
+VJ00102,2023-11-02,12:00:00,2023-11-02,00:24:00,Héctor,González,26898737,46,RR126RS,GranoRuta S.A.,Avena,Santiago del Estero,Puerto Buenos Aires,-500,27715
+VJ00403,2023-11-03,11:00:00,2023-11-03,19:36:00,Nicolás,Rodríguez,37601747,25,XPK245,TransGrano S.R.L.,Girasol,Buenos Aires,Silo Río Cuarto,18358,18088
+VJ00052,2023-11-03,08:45:00,2023-11-03,19:57:00,Alejandro,Medina,24389096,48,UF921JR,GranoRuta S.A.,Girasol,Santa Fe,Puerto General San Martín,20904,20592
+VJ00740,2023-11-04,08:00:00,2023-11-04,15:12:00,Carlos,,25806804,35,JLY975,AgroTrans S.A.,Girasol,Entre Ríos,Silo Río Cuarto,22864,22733
+VJ00108,2023-11-05,12:00:00,2023-11-05,21:48:00,Fernando,García,26907573,59,RUM741,TransGrano S.R.L.,,Tucumán,Puerto Rosario,26952,26828
+VJ00193,2023-11-06,06:30:00,2023-11-06,20:18:00,Fernando,Rodríguez,39283054,27,FSJ666,GranoRuta S.A.,Soja,Córdoba,Silo Río Cuarto,21778,21510
+VJ00364,2023-11-07,10:45:00,2023-11-07,12:33:00,Sergio,Suárez,37161026,30,ST775SD,GranoRuta S.A.,Cebada,,Puerto Rosario,25578,25370
+VJ00780,2023-11-07,13:45:00,2023-11-07,00:21:00,Miguel,Sánchez,20148352,36,XR836XK,LogiCampo,Trigo,Entre Ríos,Puerto General San Martín,17889,17756
+VJ00805,2023-11-07,19:30:00,2023-11-07,08:30:00,Luis,Morales,35445631,22,LFF109,GranoRuta S.A.,Avena,La Pampa,Puerto Buenos Aires,27578,27332
+VJ00279,2023-11-08,15:15:00,2023-11-08,03:57:00,Rodrigo,Romero,24853801,38,CW234AV,,Sorgo,Buenos Aires,Puerto General San Martín,25639,25492
+VJ00356,2023-11-08,17:30:00,2023-11-08,06:24:00,Carlos,Torres,25052560,-10,SML379,,Sorgo,La Pampa,Planta Bahía Blanca,19933,19747
+VJ00204,2023-11-09,11:45:00,2023-11-09,18:09:00,Adrián,Pérez,22219822,56,RR126RS,GranoRuta S.A.,Avena,Córdoba,Puerto General San Martín,20683,20534
+VJ00873,2023-11-10,17:45:00,2023-11-10,22:21:00,Ramiro,Castro,36563180,38,NM546VP,TransGrano S.R.L.,Maíz,Santa Fe,Puerto Rosario,23365,23119
+VJ00101,2023-11-11,12:30:00,2023-11-11,18:36:00,Juan,Herrera,21285271,57,YZ788VP,LogiCampo,Soja,Tucumán,Puerto General San Martín,21994,21897
+VJ00546,2023-11-13,09:00:00,2023-11-13,17:42:00,Juan,Ortega,40656373,26,UD171GV,GranoRuta S.A.,Soja,Córdoba,Silo Río Cuarto,28010,27883
+VJ00501,2023-11-13,14:00:00,2023-11-13,21:42:00,Miguel,Suárez,37813640,27,FTH860,TransGrano S.R.L.,Girasol,Santa Fe,Planta Bahía Blanca,18700,
+VJ00057,2023-11-14,07:15:00,2023-11-14,20:57:00,Miguel,Sánchez,20148352,36,ZK832EP,GranoRuta S.A.,Maíz,Córdoba,Puerto Buenos Aires,20459,20254
+VJ00230,2023-11-15,15:30:00,2023-11-15,23:48:00,Luis,López,39053595,31,YLF477,TransGrano S.R.L.,Cebada,La Pampa,Silo Venado Tuerto,-500,21109
+VJ00626,2023-11-15,10:30:00,2023-11-15,13:30:00,Mario,Ortega,30910648,26,XR836XK,LogiCampo,Soja,Buenos Aires,Planta Córdoba,26164,26059
+VJ00093,32/13/2023,17:45:00,2023-11-15,20:57:00,Gustavo,Sánchez,35096865,30,BZA131,AgroTrans S.A.,Cebada,Buenos Aires,Planta Córdoba,28551,28456
+VJ00105,2023-11-16,08:00:00,2023-11-16,14:18:00,Diego,Suárez,18019189,55,LG659DL,Cereales del Centro,Maíz,,Silo Río Cuarto,20004,19745
+VJ00171,2023-11-18,11:30:00,2023-11-18,21:54:00,Miguel,Sánchez,24382351,34,EM552YE,Cereales del Centro,Avena,Córdoba,Puerto Buenos Aires,21229,20938
+VJ00541,2023-11-19,16:00:00,2023-11-19,,,Sánchez,20642648,58,MPS255,Logicampo,Avena,Tucumán,Puerto Rosario,27373,26976
+VJ00517,2023-11-22,14:15:00,2023-11-22,21:15:00,Mario,Ortega,30910648,26,JUG490,LogiCampo,Trigo,Buenos Aires,Puerto Rosario,29455,29186
+VJ00615,2023-11-22,12:15:00,2023-11-22,15:39:00,Rodrigo,Díaz,29710793,30,RUM741,TransGrano S.R.L.,Maíz,Córdoba,Planta Córdoba,31705,31492
+VJ00533,2023-11-23,19:15:00,2023-11-23,06:09:00,Facundo,Sánchez,19876966,42,EF516MU,Cereales del Centro,Trigo,Tucumán,Puerto General San Martín,34521,34244
+VJ00525,2023-11-23,15:00:00,2023-11-23,00:06:00,Mario,,41365771,34,ZF664DE,TransGrano S.R.L.,Trigo,,Planta Bahía Blanca,28939,28721
+VJ00036,2023-11-23,07:30:00,2023-11-23,09:36:00,Rodrigo,Romero,24853801,38,PV338HD,LogiCampo,Sorgo,Buenos Aires,Silo Venado Tuerto,17052,16930
+VJ00092,2023-11-25,10:45:00,2023-11-25,19:51:00,Juan,Castro,27344146,37,CE754PA-,AgroTrans S.A.,Soja,La Pampa,Planta Bahía Blanca,24853,24505
+VJ00856,2023-11-26,16:30:00,2023-11-26,20:30:00,Pablo,Herrera,20434143,42,WF944YZ,LogiCampo,Girasol,Santiago del Estero,Planta Bahía Blanca,27340,27257
+VJ00261,2023-11-26,19:15:00,2023-11-26,06:21:00,Carlos,López,41186770,26,KU438JL,TransGrano S.R.L.,Soja,Buenos Aires,Puerto Rosario,25697,25583
+VJ00919,2023-11-26,06:45:00,2023-11-26,13:21:00,Juan,Rodríguez,20261579,36,YLF477,TransGrano S.R.L.,TRIGO,Santa Fe,Puerto Rosario,29813,29652
+VJ00794,2023-11-27,10:45:00,2023-11-27,14:57:00,Rodrigo,Díaz,29710793,200,UWY529,LogiCampo,Sorgo,Buenos Aires,Silo Río Cuarto,18123,18041
+VJ00336,2023-11-27,18:00:00,2023-11-27,04:48:00,Rodrigo,López,37347084,46,WP775MD,GranoRuta S.A.,Soja,Tucumán,Puerto Buenos Aires,29432,29311
+VJ00045,2023-11-28,17:30:00,2023-11-28,22:36:00,Diego,Herrera,41678270,57,MPS255,LogiCampo,Avena,Santiago del Estero,Puerto Buenos Aires,33012,32523
+VJ00509,2023-11-28,16:30:00,2023-11-28,18:12:00,Héctor,Romero,20329373,39,UE321TG,GranoRuta S.A.,Avena,Tucumán,Puerto Buenos Aires,34073,33766
+VJ00322,2023-12-01,13:00:00,2023-12-01,00:00:00,Juan,Ortega,40656373,26,XD872RS,GranoRuta S.A.,soja,Córdoba,Puerto Buenos Aires,18857,19366
+VJ00002,2023-12-02,07:45:00,2023-12-02,17:39:00,Miguel,Vargas,37425300,37,YK838BG,GranoRuta S.A.,TRIGO,Santa Fe,Silo Venado Tuerto,20999,20854
+VJ00227,2023-12-02,08:00:00,2023-12-02,19:48:00,Luis,González,22389579,43,ZHS765,LogiCampo,Cebada,Tucumán,Silo Venado Tuerto,26120,26120
+VJ00505,2023-12-03,07:30:00,2023-12-03,,Pablo,Morales,33224441,32,VJ909KG,TransGrano S.R.L.,Sorgo,Córdoba,Silo Venado Tuerto,19181,18952
+VJ00419,2023-12-03,08:30:00,2023-12-03,14:00:00,Luis,Sánchez,20642648,58,CE754PA,AgroTrans S.A.,Maíz,La Pampa,Puerto Rosario,19706,19459
+VJ00527,2023-12-03,09:45:00,2023-12-03,18:21:00,Alejandro,Medina,24389096,48,RUM741,TransGrano S.R.L.,Avena,Tucumán,Puerto General San Martín,22177,22092
+VJ00030,2023-12-04,13:30:00,2023-12-04,20:24:00,Luis,López,31509728,25,TC402HK,TransGrano S.R.L.,Maíz,Entre Ríos,Planta Córdoba,27533,27254
+VJ00091,2023-12-06,17:15:00,2023-12-06,19:21:00,Mario,Sánchez,37772475,,ZWT506,LogiCampo,Avena,Buenos Aires,Puerto Buenos Aires,22637,22467
+VJ00034,2023-12-06,18:45:00,2023-12-06,21:33:00,Sergio,Sánchez,29867485,28,VJ909KG,TransGrano S.R.L.,,Tucumán,Puerto General San Martín,19286,19054
+VJ00765,2023-12-06,17:15:00,2023-12-06,06:03:00,Miguel,Sánchez,24382351,34,BW143LL,TransGrano S.R.L.,Soja,Santa Fe,Silo Venado Tuerto,-100,
+VJ00860,2023-12-08,11:00:00,2023-12-08,14:48:00,Gustavo,Álvarez,40487347,35,ZXL220,TransGrano S.R.L.,Avena,Córdoba,Planta Bahía Blanca,32205,32018
+VJ00516,2023-12-10,08:45:00,2023-12-10,13:15:00,Luis,Medina,24696552,36,XM654AB,Cereales del Centro,Cevada,Entre Ríos,Puerto General San Martín,20311,20093
+VJ00223,2023-12-13,20:45:00,2023-12-13,09:45:00,Miguel,Suárez,39507109,39,VGJ249,GranoRuta S.A.,Cebada,Córdoba,Planta Bahía Blanca,25747,25520
+VJ00915,2023-12-16,06:15:00,2023-12-16,12:51:00,Sergio,Sánchez,29867485,28,ZJX760,LogiCampo,Avena,Buenos Aires,Puerto Rosario,26169,26043
+VJ00118,2023-12-16,11:00:00,2023-12-16,22:42:00,Fernando,Castro,35034970,33,AW248ZN,Cereales del Centro,Soja,Tucumán,Puerto General San Martín,23449,23162
+VJ00997,2023-12-16,08:15:00,2023-12-16,10:15:00,Rodrigo,García,35039896,25,XR836XK,LogiCampo,Trigo,Entre Ríos,Puerto Buenos Aires,23030,22935
+VJ00119,2023-12-16,11:30:00,2023-12-16,19:48:00,Diego,Suárez,18019189,55,XR836XK,LogiCampo,Soja,Tucumán,Silo Río Cuarto,17990,17741
+VJ00867,2023-12-16,09:45:00,2023-12-16,13:03:00,Rodrigo,García,35039896,25,NM546VP,TransGrano S.R.L.,Cebada,Buenos Aires,Puerto Buenos Aires,25598,25254
+VJ00832,2023-12-17,15:30:00,2023-12-17,03:36:00,Luis,Sánchez,20677374,40,CW234AV,AgroTrans S.A.,Sorgo,Buenos Aires,Puerto General San Martín,19690,19499
+VJ00663,2023-12-17,09:30:00,2023-12-17,13:36:00,Ezequiel,Romero,28077143,29,BZA131,AgroTrans S.A.,Cebada,Tucumán,Planta Bahía Blanca,25303,25006
+VJ00662,2023-12-19,16:15:00,2023-12-19,01:03:00,Gustavo,Torres,32703034,32,MPS255,LogiCampo,Girasol,Entre Ríos,Puerto Rosario,28326,28113
+VJ00169,2023-12-19,06:45:00,2023-12-19,09:45:00,Roberto,Rodríguez,30235674,41,YL815MA,TransGrano S.R.L.,Girasol,Tucumán,Puerto General San Martín,31527,31356
+VJ00428,2023-12-19,19:15:00,2023-12-19,00:09:00,Juan,Ortega,23742460,62,NFN784,Cereales del Centro,Avena,Santiago del Estero,Silo Río Cuarto,31476,31117
+VJ00073,2023-12-19,20:30:00,2023-12-19,02:54:00,Carlos,López,41186770,26,HZ643GM,TransGrano S.R.L.,Maíz,Buenos Aires,Puerto Rosario,25464,25321
+VJ00739,2023-12-20,16:45:00,2023-12-20,00:15:00,Héctor,Romero,20329373,39,RM552UE,AgroTrans S.A.,Maíz,Santa Fe,Puerto General San Martín,27359,26986
+VJ00365,N/A,07:00:00,2023-12-24,13:42:00,Facundo,Sánchez,19876966,42,XD872RS,GranoRuta S.A.,Girasol,Tucumán,Silo Río Cuarto,23136,22816
+VJ00333,2023-12-24,07:15:00,2023-12-24,19:39:00,Roberto,Díaz,26275445,30,XTG110,LogiCampo,Sorgo,Buenos Aires,Silo Río Cuarto,21354,21159
+VJ00629,2023-12-24,18:45:00,2023-12-24,06:39:00,Carlos,,31814801,43,UB720UW,GranoRuta S.A.,Cebada,Tucumán,Planta Córdoba,20045,19756
+VJ00360,2023-12-25,10:30:00,2023-12-25,20:18:00,Luis,Medina,24696552,,RM193LK,GranoRuta S.A.,Maíz,Tucumán,Planta Bahía Blanca,29018,28881
+VJ00709,2023-99-01,15:15:00,2023-12-27,20:45:00,Héctor,Díaz,39330030,51,KSE279,LogiCampo,Girasol,Santa Fe,Planta Córdoba,33798,33659
+VJ00526,2023-12-27,12:00:00,2023-12-27,14:54:00,Rodrigo,López,37347084,46,RR126RS,GranoRuta S.A.,Trigo,Córdoba,Puerto Rosario,21609,21496
+VJ00565,2023-12-27,11:15:00,2023-12-27,22:45:00,Rodrigo,Díaz,29710793,30,DYB951,Cereales del Centro,Sorgo,Santa Fe,Puerto Rosario,29756,29354
+VJ00980,2023-12-28,15:00:00,2023-12-28,23:06:00,Facundo,Díaz,32375853,59,HPY689,GranoRuta S.A.,Trigo,Santa Fe,Puerto General San Martín,28153,27908
+VJ00377,2023-12-28,19:45:00,2023-12-28,07:33:00,Rodrigo,Romero,24853801,38,XTG110,LogiCampo,Avena,Santa Fe,Puerto General San Martín,21467,22514
+VJ00887,2023-12-28,11:45:00,2023-12-28,21:39:00,Pablo,Castro,38778944,62,UP202WG,LogiCampo,Trigo,Entre Ríos,Silo Venado Tuerto,-100,23891
+VJ00359,2023-12-29,07:00:00,2023-12-29,18:00:00,Mario,,41148116,56,KUJ233,GranoRuta S.A.,Cebada,Santiago del Estero,Silo Venado Tuerto,23384,23152
+VJ00643,2024-01-01,17:00:00,2024-01-01,01:06:00,Mario,Sánchez,37772475,50,FYG561,TransGrano S.R.L.,Sorgo,Buenos Aires,Planta Bahía Blanca,18762,18585
+VJ00391,2024-01-02,06:00:00,2024-01-02,09:18:00,Miguel,Suárez,37813640,27,YLF477,TransGrano S.R.L.,Maíz,Santa Fe,Planta Bahía Blanca,29838,29420
+VJ00041,2024-01-03,06:45:00,2024-01-03,09:57:00,Rodrigo,Ruiz,29111545,56,BJE434,LogiCampo,Soja,Tucumán,Planta Bahía Blanca,27594,27342
+VJ00060,2024-01-04,06:45:00,2024-01-04,18:57:00,Pablo,Herrera,20434143,42,PN437SK,TransGrano S.R.L.,Soja,Córdoba,Planta Bahía Blanca,23202,22916
+VJ00422,2024-01-04,12:45:00,2024-01-04,16:21:00,Gustavo,Torres,32703034,32,HPY689,GranoRuta S.A.,Girasol,,Planta Bahía Blanca,25667,25364
+VJ00686,2024-01-05,10:00:00,2024-01-05,16:54:00,Gustavo,Álvarez,40487347,35,GZW209,Transgrano SRL,Trigo,Santiago del Estero,Puerto General San Martín,21608,21283
+VJ00182,01-01/2024,20:00:00,2024-01-05,08:18:00,Juan,Castro,27344146,37,TTL803,Cereales del Centro,,Buenos Aires,Puerto Rosario,22580,22340
+VJ00144,2024-01-05,12:45:00,2024-01-05,01:45:00,Fernando,Castro,35034970,150,CMD593,Cereales del Centro,Cebada,Santa Fe,Silo Venado Tuerto,18478,18278
+VJ00677,2024-01-05,20:45:00,2024-01-05,07:33:00,Facundo,López,20644095,46,HSN424,GranoRuta S.A.,Maiz,Córdoba,Puerto General San Martín,20398,20281
+VJ00811,sin fecha,18:00:00,2024-01-06,20:00:00,Ramiro,Castro,36563180,38,XTG110,LogiCampo,Soja,Córdoba,Puerto Rosario,20575,20381
+VJ00947,2024-01-08,18:30:00,2024-01-08,05:48:00,Miguel,Sánchez,24382351,34,UY529PT,Cereales del Centro,Soja,Buenos Aires,Planta Bahía Blanca,25032,24806
+VJ00511,2024-01-08,06:30:00,2024-01-08,19:12:00,Miguel,Suárez,37813640,27,UF921JR,GranoRuta S.A.,Avena,Santa Fe,Puerto Rosario,30307,29961
+VJ00767,2024-01-08,19:00:00,2024-01-08,02:24:00,Sergio,Castro,23693898,52,FTH860,TransGrano S.R.L.,Sorgo,Buenos Aires,Planta Bahía Blanca,16834,16711
+VJ00943,2024-01-10,15:15:00,2024-01-10,02:57:00,Pablo,Castro,24674349,60,NGZ221,TransGrano S.R.L.,Avena,Buenos Aires,Puerto General San Martín,26273,26028
+VJ00691,2024-01-10,15:00:00,2024-01-10,22:30:00,Sergio,Álvarez,20347931,49,ZC643EK,Cereales del Centro,Girasol,Santa Fe,Silo Venado Tuerto,28223,28070
+VJ00951,2024-01-13,10:15:00,2024-01-13,23:39:00,Ezequiel,Romero,32823878,51,BYL941,AgroTrans S.A.,sorgo,Buenos Aires,Planta Bahía Blanca,20621,20357
+VJ00063,2024-01-13,09:30:00,2024-01-13,18:00:00,Pablo,Herrera,20434143,42,RUM741,TransGrano S.R.L.,Maíz,Buenos Aires,Puerto Rosario,27170,26936
+VJ00936,2024-01-13,06:30:00,2024-01-13,19:00:00,Ramiro,Castro,36563180,38,CDK607,TransGrano S.R.L.,Soja,Córdoba,Puerto General San Martín,28413,28069
+VJ00974,2024-01-13,12:30:00,2024-01-13,21:48:00,Ramiro,Rodríguez,26361706,57,PV338HD,LogiCampo,Trigo,Entre Ríos,Planta Bahía Blanca,23409,23121
+VJ00432,2024-01-15,16:30:00,2024-01-15,06:30:00,Miguel,Vargas,37425300,37,XRF697,Cereales del Centro,Soja,Córdoba,Silo Río Cuarto,27339,27038
+VJ00017,2024-01-15,11:45:00,2024-01-15,13:51:00,,Medina,24389096,48,KN763DG,AgroTrans S.A.,Sorgo,Tucumán,Puerto Buenos Aires,31377,31276
+VJ00285,2024-01-17,06:30:00,2024-01-17,12:18:00,Adrián,Medina,31456679,35,VXJ613,LogiCampo,Cebada,Entre Ríos,Puerto General San Martín,24903,24661
+VJ00112,2024-01-17,19:30:00,2024-01-17,23:18:00,Alejandro,Torres,24681691,36,ZVH538,TransGrano S.R.L.,Avena,Buenos Aires,Puerto Rosario,34472,34254
+VJ00393,2024-01-17,16:15:00,2024-01-17,05:33:00,Luis,Sánchez,20642648,58,UF921JR ,GranoRuta S.A.,Girasol,Santiago del Estero,Planta Córdoba,31970,31535
+VJ00062,sin fecha,07:00:00,2024-01-17,10:42:00,Ezequiel,Álvarez,24452134,58,NFN784,Cereales del Centro,Trigo,Córdoba,Silo Venado Tuerto,34739,34238
+VJ00605,2024-01-18,11:45:00,2024-01-18,15:57:00,Juan,Rodríguez,20261579,36,AGM448,AgroTrans S.A.,Trigo,Córdoba,Puerto Buenos Aires,31232,31125
+VJ00531,2024-01-18,15:00:00,2024-01-18,16:54:00,Rodrigo,López,37347084,46,XTG110,LogiCampo,Trigo,Tucumán,Silo Venado Tuerto,19333,19333
+VJ00742,2024-01-19,16:30:00,2024-01-19,20:42:00,Luis,Álvarez,36539665,59,YC339LR,TransGrano S.R.L.,Soja,Buenos Aires,Puerto Buenos Aires,18016,17821
+VJ00809,2024-01-19,09:45:00,2024-01-19,17:21:00,Ramiro,Castro,36563180,38,KT420KS,LogiCampo,Soja,Córdoba,Puerto Buenos Aires,23163,22945
+VJ00646,2024-01-19,15:45:00,2024-01-19,19:57:00,Adrián,Pérez,22219822,56,PS185RD,GranoRuta S.A.,Maíz,Santiago del Estero,Planta Córdoba,19877,19652
+VJ00267,2024-01-20,20:15:00,2024-01-20,22:39:00,Rodrigo,García,35039896,25,GVP923,,Trigo,Santa Fe,Puerto Buenos Aires,19895,19731
+VJ00608,2024-01-21,10:45:00,2024-01-21,13:27:00,Ezequiel,Martínez,23452654,37,CM729AV,GranoRuta S.A.,Girasol,Santiago del Estero,Silo Río Cuarto,28853,28599
+VJ00563,2024-01-22,08:15:00,2024-01-22,12:09:00,Juan,Ortega,23742460,62,PV338HD,LogiCampo,Cebada,Córdoba,Puerto Buenos Aires,0,
+VJ00684,2024-01-25,06:45:00,2024-01-25,13:45:00,Mario,Vargas,41365771,34,BVP944,AgroTrans S.A.,sorgo,Córdoba,Puerto Buenos Aires,29068,28774
+VJ00439,2024-01-25,15:00:00,2024-01-25,20:24:00,Nicolás,Ruiz,20220921,0,HSN424,GranoRuta S.A.,sorgo,Buenos Aires,Puerto Rosario,18926,18780
+VJ00131,2024-01-26,20:00:00,2024-01-26,02:18:00,Roberto,Fernández,40311329,48,YZ864CZ,Agrotrans,Maíz,Santa Fe,Silo Venado Tuerto,21393,21095
+VJ00170,2024-01-26,15:30:00,2024-01-26,22:48:00,Nicolás,Sánchez,31280369,38,HPY689,GranoRuta S.A.,Soja,Córdoba,Puerto Buenos Aires,30313,29988
+VJ00438,2024-01-26,16:45:00,2024-01-26,04:21:00,Miguel,Sánchez,24382351,34,RAV134,GranoRuta S.A.,Soja,La Pampa,Planta Córdoba,22619,22526
+VJ00448,2024-01-29,13:45:00,2024-01-29,18:57:00,Alejandro,Díaz,41530991,32,LWZ412,AgroTrans S.A.,Girasol,La Pampa,Planta Bahía Blanca,23362,23091
+VJ00562,2024-01-29,18:45:00,2024-01-29,07:45:00,Juan,Ortega,23742460,62,NGZ221,TransGrano S.R.L.,Soja,Buenos Aires,Planta Córdoba,19605,19538
+VJ00638,2024-01-29,16:15:00,2024-01-29,23:03:00,Héctor,Díaz,39330030,51,XRF697,Cereales del Centro,Cebada,La Pampa,Planta Bahía Blanca,21132,20859
+VJ00435,2024-01-30,10:15:00,2024-01-30,20:39:00,Carlos,Torres,25052560,40,ZRW824,TransGrano S.R.L.,Avena,Entre Ríos,Puerto Buenos Aires,30415,30037
+VJ00536,2024-01-30,13:15:00,2024-01-30,00:33:00,Diego,Suárez,18019189,55,UB720UW,GranoRuta S.A.,Soja,Santiago del Estero,Puerto Rosario,1,21227
+VJ00404,2024-01-31,09:45:00,2024-01-31,12:39:00,Facundo,López,20644095,46,AG880HH,Cereales del Centro,Cebada,La Pampa,Silo Río Cuarto,24979,24636
+VJ00755,2024-02-01,11:15:00,2024-02-01,18:45:00,Nicolás,López,ABCDE,27,HPY689,GranoRuta S.A.,Soja,Córdoba,Puerto Buenos Aires,31845,31516
+VJ00795,2024-02-02,18:00:00,2024-02-02,22:42:00,Miguel,Sánchez,20148352,36,EYU882,TransGrano S.R.L.,Avena,Córdoba,Puerto Buenos Aires,25814,25682
+VJ00134,2024-02-03,16:00:00,2024-02-03,00:12:00,Alejandro,Medina,24389096,48,NDF810,TransGrano S.R.L.,Soja,Santa Fe,Planta Bahía Blanca,25420,25112
+VJ00900,2024-02-03,07:45:00,2024-02-03,21:15:00,Miguel,Morales,23901777,36,TC270SX,Agrotrans,Avena,Córdoba,Silo Venado Tuerto,31904,32382
+VJ00906,2024-02-04,12:00:00,2024-02-04,23:42:00,Fernando,Castro,35034970,33,WKA985,GranoRuta S.A.,Avena,Buenos Aires,Planta Córdoba,24144,23873
+VJ00408,2024-02-05,15:15:00,2024-02-05,21:57:00,Carlos,Torres,25052560,40,VR255MA,GranoRuta S.A.,Cebada,Córdoba,Puerto Buenos Aires,29648,29404
+VJ00700,2024-02-05,15:15:00,2024-02-05,19:51:00,Gustavo,Sánchez,35096865,,CF650DL,LogiCampo,Cebada,Buenos Aires,Puerto Buenos Aires,22096,21777
+VJ00902,2024-02-06,11:30:00,2024-02-06,14:42:00,Rodrigo,Ruiz,29111545,56,GC805GK,AgroTrans S.A.,Sorgo,Santa Fe,Puerto Buenos Aires,21734,21649
+VJ00958,2024-02-07,10:15:00,2024-02-07,23:33:00,Diego,Suárez,18019189,55,AGM448,AgroTrans S.A.,Maíz,Entre Ríos,Silo Venado Tuerto,22541,22405
+VJ00341,2024-02-07,06:00:00,2024-02-07,12:42:00,Mario,Ortega,30910648,26,LWZ412,AgroTrans S.A.,Maíz,Buenos Aires,Puerto Rosario,0,22946
+VJ00840,N/A,19:30:00,2024-02-07,05:18:00,Matías,Suárez,37744773,36,UWY529,LogiCampo,Avena,,Planta Bahía Blanca,27723,27520
+VJ00324,2024-02-07,20:45:00,2024-02-07,10:03:00,Adrián,Medina,31456679,35,LWZ412,Agrotrans,Girasol,Buenos Aires,Planta Córdoba,22073,21755
+VJ00211,2024-02-08,15:00:00,2024-02-08,23:00:00,Héctor,González,26898737,46,HSN424,Granoruta SA,Cebada,Córdoba,Puerto Buenos Aires,26062,25970
+VJ00706,2024-02-08,17:00:00,2024-02-08,22:48:00,Mario,Romero,41394432,47,CF650DL,LogiCampo,Avena,Entre Ríos,Puerto General San Martín,30108,29809
+VJ00898,2024-02-09,17:15:00,2024-02-09,04:51:00,Ezequiel,Romero,32823878,51,XTG110,LogiCampo,Soja,La Pampa,Puerto Buenos Aires,20352,20117
+VJ00983,2024-02-09,18:45:00,2024-02-09,04:15:00,Luis,Medina,24696552,36,KT420KS,LogiCampo,Girasol,Córdoba,Puerto Buenos Aires,19025,18832
+VJ00678,2024-02-10,18:45:00,2024-02-10,06:15:00,Rodrigo,,35039896,25,SW730KY,TransGrano S.R.L.,Avena,Tucumán,Planta Córdoba,17475,17214
+VJ00048,2024-02-12,09:45:00,2024-02-12,21:33:00,Facundo,López,20644095,46,AG880HH,Cereales del Centro,Cebada,Tucumán,Puerto Rosario,23332,23182
+VJ00212,2024-02-12,20:30:00,2024-02-12,07:42:00,,Rodríguez,20261579,36,KEC968,GranoRuta S.A.,Cebada,Entre Ríos,Puerto Rosario,999999,999999
+VJ00988,01-01/2024,20:30:00,2024-02-13,01:48:00,Ezequiel,Álvarez,24452134,58,JTU681,Cereales del Centro,Sorgo,Entre Ríos,Silo Venado Tuerto,-500,28657
+VJ00158,2024-02-14,11:45:00,2024-02-14,18:21:00,Héctor,Díaz,39330030,51,UD171GV,GranoRuta S.A.,Sorgo,Santa Fe,Planta Córdoba,18184,17976
+VJ00256,2024-02-15,06:00:00,2024-02-15,12:06:00,Roberto,Fernández,40311329,200,PX995WC,LogiCampo,Girasol,Santiago del Estero,Puerto Buenos Aires,23552,23243
+VJ00369,2024-02-16,15:00:00,2024-02-16,22:36:00,Diego,,41678270,57,YZ864CZ,AgroTrans S.A.,Trigo,Buenos Aires,Puerto Buenos Aires,22079,
+VJ00681,2024-02-16,15:30:00,2024-02-16,17:06:00,Ezequiel,Pérez,40057783,48,EKH577,Cereales del Centro,Cebada,Buenos Aires,Planta Bahía Blanca,17011,16914
+VJ00337,2024-02-17,10:15:00,2024-02-17,13:15:00,Gustavo,Sánchez,35096865,30,WF944YZ,LogiCampo,Girasol,Entre Ríos,Silo Río Cuarto,27053,26709
+VJ00725,2024-02-18,06:30:00,2024-02-18,08:42:00,Pablo,Ortega,18262499,55,"SDD 176,00",GranoRuta S.A.,Sorgo,La Pampa,Silo Venado Tuerto,22180,21889
+VJ00953,2024-02-18,14:00:00,2024-02-18,23:48:00,,López,39053595,31,CM729AV,GranoRuta S.A.,Maíz,Tucumán,Silo Venado Tuerto,23529,23359
+VJ00238,2024-02-18,19:15:00,2024-02-18,07:27:00,Miguel,Suárez,37813640,27,PN437SK,TransGrano S.R.L.,Trigo,Tucumán,Puerto Rosario,33615,33124
+VJ00930,2024-02-19,15:15:00,2024-02-19,01:57:00,Juan,Ortega,23742460,62,ZXL220,TransGrano S.R.L.,Avena,La Pampa,Puerto Rosario,31781,31618
+VJ00507,2024-02-19,07:30:00,2024-02-19,19:54:00,Facundo,López,20644095,46,UD171GV,GranoRuta S.A.,Trigo,Buenos Aires,Puerto Buenos Aires,23036,22906
+VJ00148,2024-02-20,15:00:00,2024-02-20,03:30:00,Ramiro,Castro,36563180,38,CMD593,Cereales del Centro,Maíz,Tucumán,Silo Río Cuarto,27855,27453
+VJ00777,2024-02-20,09:15:00,2024-02-20,12:09:00,Luis,Morales,35445631,22,YK838BG,Granoruta SA,Sorgo,Tucumán,Planta Córdoba,20566,20273
+VJ00381,2024-02-21,10:00:00,2024-02-21,20:00:00,Mario,Álvarez,31794303,49,JLY975,AgroTrans S.A.,Maíz,Santa Fe,Puerto Rosario,20848,20595
+VJ00647,2024-02-21,09:00:00,2024-02-21,20:18:00,Pablo,Ruiz,--,45,LD982LF,GranoRuta S.A.,,Santa Fe,Puerto General San Martín,24846,24634
+VJ00786,2024-02-22,11:45:00,2024-02-22,14:21:00,Mario,Romero,41394432,47,ZC643EK,Cereales del Centro,Soja,Santa Fe,Silo Venado Tuerto,19651,19373
+VJ00498,2024-02-22,20:00:00,2024-02-22,03:48:00,Gustavo,Álvarez,40487347,35,VGJ249,GranoRuta S.A.,Cebada,Entre Ríos,Puerto Rosario,18284,18053
+VJ00654,2024-02-23,06:30:00,2024-02-23,15:36:00,Luis,Sánchez,20677374,40,NFN784,Cereales del Centro,Sorgo,La Pampa,Planta Bahía Blanca,29756,31087
+VJ00153,2024-02-23,11:00:00,2024-02-23,14:24:00,Fernando,Castro,35034970,33,HSN424,GranoRuta S.A.,Avena,La Pampa,Silo Río Cuarto,19640,19378
+VJ00430,2024-02-23,13:00:00,2024-02-23,01:24:00,Miguel,Suárez,39507109,39,VT418NN,TransGrano S.R.L.,Cebada,Tucumán,Puerto Rosario,22952,22779
+VJ00737,2024-02-24,14:00:00,2024-02-24,23:12:00,Roberto,Fernández,40311329,48,BZA131,AgroTrans S.A.,Avena,La Pampa,Puerto Rosario,29193,28976
+VJ00354,2024-02-24,20:45:00,2024-02-24,10:09:00,Miguel,Vargas,37425300,37,HR763BV,TransGrano S.R.L.,Soja,Córdoba,Planta Córdoba,26186,25811
+VJ00464,2024-02-25,07:45:00,2024-02-25,09:21:00,Nicolás,Fernández,26857829,62,GTC146,LogiCampo,Trigo,Córdoba,Silo Río Cuarto,19601,19432
+VJ00574,2024-02-25,17:45:00,2024-02-25,22:45:00,Nicolás,López,30748244,27,LG659DL,Cereales del Centro,Avena,Tucumán,Puerto Buenos Aires,19645,19356
+VJ00744,2024-02-26,11:45:00,2024-02-26,16:21:00,Pablo,Morales,33224441,32,UP202WG,LogiCampo,Soja,Santiago del Estero,Puerto Rosario,27151,26912
+VJ00053,2024-02-26,15:45:00,2024-02-26,03:57:00,Pablo,Castro,24674349,60,???,LogiCampo,Soja,Buenos Aires,Silo Venado Tuerto,19205,18974
+VJ00247,2024-02-27,18:45:00,2024-02-27,23:15:00,Facundo,Díaz,32375853,59,TE562XK,AgroTrans S.A.,Girasol,Entre Ríos,Planta Córdoba,25650,25508
+VJ00869,2024-02-28,07:30:00,2024-02-28,10:48:00,Juan,,20261579,36,KN763DG,AgroTrans S.A.,Cebada,Tucumán,Planta Córdoba,26966,26879
+VJ00901,2024-02-29,07:15:00,2024-02-29,19:15:00,Juan,Ortega,23742460,62,KSE279,LogiCampo,Cebada,Entre Ríos,Puerto Rosario,21183,20943
+VJ00349,2024-03-01,13:30:00,2024-03-01,17:54:00,Pablo,Ortega,18262499,55,ZRW824,TransGrano S.R.L.,Trigo,Entre Ríos,Puerto Rosario,-100,31756
+VJ00657,2024-03-03,10:00:00,2024-03-03,20:24:00,Mario,Suárez,23194119,53,YLF477,,Soja,Santa Fe,Silo Río Cuarto,34848,34443
+VJ00798,sin fecha,13:00:00,2024-03-04,18:00:00,Carlos,López,41186770,26,NM546VP,TransGrano S.R.L.,Maíz,Buenos Aires,Puerto Rosario,21529,21447
+VJ00645,2024-03-08,12:00:00,2024-03-08,15:48:00,Mario,Vargas,41365771,34,PX995WC,LogiCampo,Sorgo,La Pampa,Silo Venado Tuerto,28436,28097
+VJ00731,2024-03-08,16:30:00,2024-03-08,20:36:00,Adrián,Pérez,22219822,56,VT418NN,TransGrano S.R.L.,Girasol,Santa Fe,Silo Venado Tuerto,28628,28447
+VJ00621,2024-03-10,09:15:00,2024-03-10,15:33:00,Ramiro,Rodríguez,26361706,57,LG659DL,Cereales Del Centro,Trigo,La Pampa,Puerto Rosario,26971,26887
+VJ00166,2024-03-10,09:45:00,2024-03-10,20:03:00,Ramiro,Castro,36563180,38,KT420KS,LogiCampo,Soja,Santiago del Estero,Planta Córdoba,26368,26199
+VJ00273,2024-03-12,18:30:00,2024-03-12,04:42:00,Mario,,37772475,50,UTV495,Cereales del Centro,Trigo,Córdoba,Puerto Rosario,26562,26415
+VJ00916,2024-03-12,07:15:00,2024-03-12,18:21:00,Roberto,Rodríguez,30235674,41,HD229GR,AgroTrans S.A.,Girasol,La Pampa,Puerto Buenos Aires,23215,23052
+VJ00927,2024-03-12,19:15:00,2024-03-12,07:39:00,Rodrigo,Romero,24853801,38,RM193LK,GranoRuta S.A.,Cebada,Córdoba,Silo Río Cuarto,33273,32833
+VJ00311,2024-03-13,09:30:00,2024-03-13,20:54:00,Luis,González,22389579,43,ML131BM,GranoRuta S.A.,Avena,La Pampa,Puerto Buenos Aires,23063,22772
+VJ00220,2024-03-13,15:30:00,2024-03-13,20:12:00,Diego,Ortega,28098202,58,HN656JY,TransGrano S.R.L.,Avena,Buenos Aires,Silo Venado Tuerto,27177,26793
+VJ00084,2024-03-13,07:30:00,2024-03-13,19:18:00,Facundo,González,25931579,27,XR836XK,LogiCampo,Soja,Santa Fe,Planta Bahía Blanca,22179,22085
+VJ00512,2023-99-01,11:15:00,2024-03-14,19:39:00,Mario,Ortega,30910648,26,CW234AV,AgroTrans S.A.,Abena,Córdoba,Puerto Rosario,21681,21542
+VJ00176,2024-03-16,18:30:00,2024-03-16,03:30:00,Juan,Castro,27344146,37,RUM741,TransGrano S.R.L.,Cebada,Entre Ríos,Planta Bahía Blanca,26217,26078
+VJ00548,2024-03-16,11:00:00,2024-03-16,13:06:00,Sergio,Suárez,37161026,30,LD982LF,GranoRuta S.A.,Cebada,Santa Fe,Puerto Buenos Aires,33302,32889
+VJ00295,2024-03-17,06:15:00,2024-03-17,09:03:00,Carlos,Pérez,25806804,35,HD229GR,AgroTrans S.A.,Sorgo,Buenos Aires,Silo Venado Tuerto,25772,25676
+VJ00167,2024-03-18,19:45:00,2024-03-18,23:45:00,Luis,Sánchez,20642648,58,MHC794,AgroTrans S.A.,Trigo,Tucumán,Silo Río Cuarto,26862,26628
+VJ00249,2024-03-18,15:30:00,2024-03-18,21:12:00,Diego,Herrera,41678270,57,GZW209,TransGrano S.R.L.,Trigo,Santiago del Estero,Puerto General San Martín,19179,19179
+VJ00549,2024-03-18,15:00:00,2024-03-18,20:06:00,Alejandro,Torres,24681691,36,TTL803,Cereales del Centro,Sorgo,Santa Fe,Puerto Buenos Aires,34061,33856
+VJ00932,2024-03-19,17:30:00,2024-03-19,01:18:00,Adrián,González,30179613,29,ZC643EK,Cereales del Centro,Cevada,Córdoba,Planta Córdoba,19559,19292
+VJ00762,2024-03-19,12:15:00,2024-03-19,19:51:00,Pablo,Castro,38778944,62,KT420KS,LogiCampo,Sorgo,Entre Ríos,Planta Bahía Blanca,20757,20667
+VJ00842,2024-03-21,12:00:00,2024-03-21,01:06:00,Luis,Sánchez,20642648,58,HD229GR,AgroTrans S.A.,Trigo,Buenos Aires,Silo Río Cuarto,27797,27468
+VJ00425,2024-03-22,10:30:00,2024-03-22,18:24:00,Gustavo,Sánchez,35096865,30,KSL133,LogiCampo,Cebada,Santiago del Estero,Puerto General San Martín,28012,27692
+VJ00935,2024-03-22,14:45:00,2024-03-22,01:15:00,Rodrigo,Ruiz,29111545,56,BW143LL,TransGrano S.R.L.,Soja,Entre Ríos,Puerto General San Martín,28009,27818
+VJ00591,2024-03-22,10:45:00,2024-03-22,21:03:00,Rodrigo,García,35039896,25,PV338HD,LogiCampo,Girasol,Entre Ríos,Planta Córdoba,24905,24653
+VJ00635,2024-03-23,07:15:00,2024-03-23,10:39:00,Luis,Sánchez,20642648,58,KN763DG,AgroTrans S.A.,Girasol,Tucumán,Silo Río Cuarto,31858,
+VJ00518,2024-03-23,06:15:00,2024-03-23,08:03:00,Héctor,Díaz,39330030,51,EKX698,AgroTrans S.A.,Cebada,Tucumán,Planta Córdoba,29047,28933
+VJ00551,2024-03-23,07:15:00,2024-03-23,15:21:00,Ramiro,Castro,36563180,38,RAV134,GranoRuta S.A.,Soja,Tucumán,Silo Río Cuarto,28053,27738
+VJ00632,2024-03-25,18:45:00,2024-03-25,03:39:00,,Castro,36563180,38,EKH577,Cereales del Centro,Giras0l,Santa Fe,Puerto Rosario,24986,24768
+VJ00157,2024-03-25,06:15:00,2024-03-25,18:21:00,Ezequiel,Morales,28525264,44,TE562XK,AgroTrans S.A.,Cebada,Córdoba,Puerto Buenos Aires,24217,24088
+VJ00146,2024-03-26,08:15:00,2024-03-26,10:45:00,Facundo,Martínez,27454171,39,KU438JL,TransGrano S.R.L.,Avena,Santa Fe,Puerto General San Martín,23961,23836
+VJ00674,2024-03-26,19:30:00,2024-03-26,22:18:00,Rodrigo,Ruiz,29111545,56,DYB951,Cereales del Centro,Cebada,Entre Ríos,Puerto General San Martín,25556,25331
+VJ00114,2024-03-27,06:00:00,2024-03-27,10:48:00,Alejandro,García,30732411,51,HR763BV,TransGrano S.R.L.,Cebada,Tucumán,Planta Córdoba,26454,26160
+VJ00712,2024-03-29,19:00:00,2024-03-29,23:36:00,Mario,Álvarez,31794303,49,YZ788VP,LogiCampo,Girasol,Santiago del Estero,Planta Bahía Blanca,27917,27824
+VJ00920,2024-03-29,15:30:00,2024-03-29,21:54:00,Pablo,López,26874003,30,KEC968,GranoRuta S.A.,Maíz,Santa Fe,Puerto Rosario,27360,26987
+VJ00320,2024-03-29,12:00:00,2024-03-29,00:54:00,Diego,Herrera,41678270,,CDK607,TransGrano S.R.L.,Maíz,Entre Ríos,Puerto General San Martín,29735,29553
+VJ00741,2024-03-30,12:45:00,2024-03-30,18:45:00,Alejandro,Torres,24681691,36,PV338HD,LogiCampo,Sorgo,Santa Fe,Silo Río Cuarto,21267,21018
+VJ00624,2024-03-30,16:00:00,2024-03-30,21:24:00,Facundo,Sánchez,19876966,42,XGY531,GranoRuta S.A.,Trigo,Santiago del Estero,Puerto Buenos Aires,24884,24555
+VJ00587,2024-03-31,17:45:00,2024-03-31,23:45:00,Diego,Ortega,28098202,58,YVN565,AgroTrans S.A.,Maíz,La Pampa,Puerto Buenos Aires,25672,25312
+VJ00451,2024-03-31,08:45:00,2024-03-31,18:57:00,,Rodríguez,20261579,36,AG880HH,Cereales del Centro,Trigo,Tucumán,Planta Bahía Blanca,31821,31591
+VJ00197,2024-04-01,18:00:00,2024-04-01,22:18:00,Alejandro,Torres,24681691,36,XVL177,GranoRuta S.A.,,Santiago del Estero,Puerto Buenos Aires,24247,24135
+VJ00143,2024-04-01,08:15:00,2024-04-01,16:51:00,Nicolás,Fernández,26857829,62,KU438JL,TransGrano S.R.L.,Maíz,Córdoba,Puerto General San Martín,33210,33050
+VJ00284,2024-04-01,16:00:00,2024-04-01,05:42:00,Luis,Sánchez,20677374,40,XPK245,TransGrano S.R.L.,Cebada,Tucumán,Silo Río Cuarto,22293,22065
+VJ00080,2024-04-02,06:30:00,2024-04-02,10:36:00,Ezequiel,Romero,28077143,29,KSE279,LogiCampo,Maíz,Entre Ríos,Silo Río Cuarto,25906,25584
+VJ00924,2024-04-03,07:30:00,2024-04-03,12:48:00,Miguel,Suárez,39507109,0,NLP542,TransGrano S.R.L.,Soja,Tucumán,Puerto Rosario,24931,24806
+VJ00206,2024-04-04,14:15:00,2024-04-04,18:21:00,Sergio,Suárez,37161026,30,VGJ249,GranoRuta S.A.,Maíz,Entre Ríos,Planta Bahía Blanca,24496,24187
+VJ00008,2024-04-04,19:45:00,2024-04-04,01:57:00,Adrián,Medina,31456679,,TC402HK,TransGrano S.R.L.,Sorgo,Buenos Aires,Puerto General San Martín,27670,27407
+VJ00281,2024-04-04,14:15:00,2024-04-04,22:27:00,Roberto,Díaz,26275445,30,ST775SD ,GranoRuta S.A.,Sorgo,Santa Fe,Puerto General San Martín,17079,16836
+VJ00014,2024-04-05,19:30:00,2024-04-05,22:12:00,Rodrigo,López,0,46,HPY689,,Avena,La Pampa,Puerto General San Martín,21638,21503
+VJ00201,2024-04-05,13:00:00,2024-04-05,18:36:00,Alejandro,García,30732411,51,AD991SD,AgroTrans S.A.,Girasol,La Pampa,Puerto General San Martín,20542,20344
+VJ00410,2024-04-06,08:30:00,2024-04-06,12:36:00,Mario,Álvarez,31794303,49,YC339LR,TransGrano S.R.L.,Maíz,Entre Ríos,Puerto Rosario,17099,16916
+VJ00759,2024-04-06,11:45:00,2024-04-06,17:51:00,Alejandro,Torres,ABCDE,999,XM654AB,Cereales del Centro,Trigo,Tucumán,Planta Bahía Blanca,23869,23639
+VJ00373,2024-04-07,06:00:00,2024-04-07,17:42:00,Miguel,Vargas,37425300,37,MHC794,Agrotrans,TRIGO,Tucumán,Puerto General San Martín,25448,25173
+VJ00276,2024-04-07,15:30:00,2024-04-07,03:00:00,,Herrera,41678270,57,ZF492FU,GranoRuta S.A.,Maíz,Santa Fe,Puerto Rosario,27705,27308
+VJ00819,2024-04-08,08:30:00,2024-04-08,11:48:00,Luis,González,22389579,43,YL815MA,TransGrano S.R.L.,Avena,Tucumán,Planta Bahía Blanca,30348,30190
+VJ00817,2024-04-08,17:00:00,2024-04-08,23:24:00,Adrián,Pérez,0,56,BZA131,AgroTrans S.A.,Trigo,Entre Ríos,Puerto Buenos Aires,22571,22370
+VJ00597,2024-04-09,16:00:00,2024-04-09,02:18:00,Luis,López,31509728,25,UD171GV,GranoRuta S.A.,Soja,Santiago del Estero,Puerto General San Martín,29096,28857
+VJ00186,2024-04-09,06:45:00,2024-04-09,17:27:00,Carlos,López,41186770,26,UB720UW,GranoRuta S.A.,Avena,Entre Ríos,Puerto Buenos Aires,25436,25247
+VJ00335,2024-04-09,16:30:00,2024-04-09,01:24:00,Pablo,Herrera,20434143,42,SMX175,LogiCampo,Maíz,,Puerto Rosario,31613,31268
+VJ00386,2024-04-09,14:30:00,2024-04-09,23:18:00,Mario,Romero,41394432,-10,EKX698,AgroTrans S.A.,Sorgo,Santa Fe,Planta Córdoba,18147,17936
+VJ00922,2024-04-09,09:00:00,2024-04-09,22:12:00,Pablo,Morales,33224441,32,GVP923,AgroTrans S.A.,Sorgo,Córdoba,Silo Río Cuarto,23221,22951
+VJ00810,2024-04-10,20:30:00,2024-04-10,04:24:00,Adrián,Suárez,26893824,32,TE562XK,AgroTrans S.A.,Trigo,Córdoba,Puerto Buenos Aires,21188,20874
+VJ00673,2024-04-12,18:30:00,2024-04-12,20:12:00,Rodrigo,López,37347084,46,KU438JL,TransGrano S.R.L.,Maíz,Tucumán,Puerto Buenos Aires,23920,23642
+VJ00847,2024-04-12,06:30:00,2024-04-12,12:12:00,Juan,Rodríguez,20261579,36,XPK245,TransGrano S.R.L.,Trigo,Tucumán,Silo Venado Tuerto,23822,23524
+VJ00039,2024-04-13,15:15:00,2024-04-13,02:57:00,,Morales,27346424,33,GZW209,TransGrano S.R.L.,Sorgo,Entre Ríos,Silo Río Cuarto,21569,21344
+VJ00779,2024-04-13,12:15:00,2024-04-13,01:15:00,Pablo,Castro,38778944,62,TC270SX,AgroTrans S.A.,Soja,Tucumán,Puerto Rosario,29354,28987
+VJ00444,2023-99-01,16:15:00,2024-04-13,00:57:00,Nicolás,López,30748244,27,PX995WC,LogiCampo,Trigo,Santiago del Estero,Planta Bahía Blanca,25375,25024
+VJ00655,2024-04-13,11:15:00,2024-04-13,14:57:00,Miguel,Suárez,39507109,39,AGM448,AgroTrans S.A.,Maíz,Tucumán,Puerto Buenos Aires,999999,30779
+VJ00708,2024-04-14,17:30:00,2024-04-14,04:36:00,Nicolás,López,30748244,27,TC270SX,AgroTrans S.A.,Maíz,Tucumán,Silo Río Cuarto,28818,28818
+VJ00520,2024-04-15,20:00:00,2024-04-15,22:48:00,Juan,Ortega,23742460,62,FYG561,TransGrano S.R.L.,Girasol,Tucumán,Puerto Rosario,26819,26709
+VJ00491,2024-04-16,08:45:00,2024-04-16,13:15:00,Nicolás,Fernández,31275203,53,UTV495,Cereales del Centro,Cevada,Córdoba,Puerto General San Martín,19915,19821
+VJ00537,2024-04-16,08:30:00,2024-04-16,10:24:00,Luis,Sánchez,20642648,58,NDF810,TransGrano S.R.L.,Soja,Entre Ríos,Planta Córdoba,23431,23285
+VJ00181,2024-04-16,17:00:00,2024-04-16,01:00:00,Mario,Sánchez,37772475,50,TTL803,Cereales del Centro,Trigo,Entre Ríos,Puerto General San Martín,27619,27309
+VJ00290,2024-04-17,20:15:00,2024-04-17,02:15:00,Roberto,Díaz,26275445,30,XM654AB,Cereales del Centro,Soja,,Puerto Buenos Aires,22333,22096
+VJ00140,2024-04-18,13:30:00,2024-04-18,00:42:00,Luis,López,31509728,25,SMX175,LogiCampo,Maíz,Santa Fe,Puerto General San Martín,20593,20372
+VJ00821,2024-04-18,14:30:00,2024-04-18,01:00:00,Diego,Herrera,41678270,57,XTG110,LogiCampo,Soja,Entre Ríos,Puerto Buenos Aires,31131,30947
+VJ00977,2024-04-19,07:15:00,2024-04-19,15:09:00,Miguel,Sánchez,24382351,34,"BAN 458,00",TransGrano S.R.L.,Trigo,Entre Ríos,Planta Córdoba,17938,17873
+VJ00857,2024-04-19,07:15:00,2024-04-19,19:15:00,Miguel,González,26217207,39,HSN424,GranoRuta S.A.,Soja,Tucumán,Planta Bahía Blanca,23087,22985
+VJ00272,2024-04-19,18:15:00,2024-04-19,06:39:00,Carlos,Suárez,39806503,34,AW248ZN,Cereales del Centro,Cebada,Santa Fe,Silo Venado Tuerto,29310,29093
+VJ00760,2024-04-20,13:15:00,2024-04-20,16:33:00,Nicolás,Rodríguez,37601747,25,HEB859,GranoRuta S.A.,Girasol,Santa Fe,Puerto Rosario,26874,26785
+VJ00274,2024-04-21,15:00:00,2024-04-21,21:06:00,Mario,Suárez,23194119,53,UB720UW,GranoRuta S.A.,Soja,Santiago del Estero,Silo Río Cuarto,24705,24611
+VJ00827,2024-04-21,20:45:00,2024-04-21,09:21:00,Nicolás,López,30748244,27,PRK356,TransGrano S.R.L.,,Buenos Aires,Planta Córdoba,18937,18813
+VJ00853,2024-04-21,14:00:00,2024-04-21,21:30:00,Facundo,Martínez,27454171,39,AG880HH,Cereales del Centro,Sorgo,Tucumán,Planta Bahía Blanca,29254,29040
+VJ00547,2024-04-22,16:15:00,2024-04-22,00:15:00,Roberto,Fernández,40311329,48,UE321TG,GranoRuta S.A.,Soja,Córdoba,Silo Río Cuarto,28813,28668
+VJ00228,2024-04-23,20:00:00,2024-04-23,22:48:00,Héctor,Díaz,39330030,51,KSE279,LogiCampo,Trigo,Santa Fe,Silo Venado Tuerto,31437,31333
+VJ00535,2024-04-24,19:45:00,2024-04-24,23:33:00,Miguel,Suárez,37813640,27,NLP542,TransGrano S.R.L.,sorgo,Córdoba,Puerto Buenos Aires,19137,18943
+VJ00822,2024-04-25,08:15:00,2024-04-25,12:45:00,Luis,López,39053595,31,PS185RD,GranoRuta S.A.,Maíz,Santiago del Estero,Silo Venado Tuerto,20912,20652
+VJ00530,2024-04-26,07:45:00,2024-04-26,18:15:00,Carlos,Pérez,25806804,35,EA256FL,TransGrano S.R.L.,Cebada,Entre Ríos,Silo Río Cuarto,27044,26833
+VJ00493,2024-04-26,12:30:00,2024-04-26,19:30:00,Luis,González,12-345-678,43,VR255MA,GranoRuta S.A.,Girasol,Santiago del Estero,Silo Río Cuarto,21184,21092
+VJ00874,2024-04-27,18:15:00,2024-04-27,02:27:00,Miguel,Sánchez,24382351,34,PPZ402,Cereales del Centro,Avena,Córdoba,Puerto Buenos Aires,24714,24474
+VJ00542,2024-04-30,15:00:00,2024-04-30,22:36:00,Luis,Medina,24696552,36,GZW209,TransGrano S.R.L.,Maíz,Tucumán,Puerto Buenos Aires,19312,19064
+VJ00282,2024-04-30,20:30:00,2024-04-30,10:06:00,Ezequiel,Romero,32823878,51,UTV495,Cereales del Centro,Soja,Santiago del Estero,Silo Río Cuarto,31924,31572
+VJ00880,2024-04-30,12:00:00,2024-04-30,15:36:00,Facundo,López,20644095,46,NT229RU,AgroTrans S.A.,Girasol,Córdoba,Silo Río Cuarto,23451,23143
+VJ00302,2024-05-02,16:45:00,2024-05-02,06:33:00,Nicolás,Rodríguez,37601747,25,PPZ402,Cereales Del Centro,Soja,Córdoba,Puerto General San Martín,21086,20906
+VJ00087,2024-05-02,10:00:00,2024-05-02,16:24:00,Ezequiel,Martínez,23452654,37,CDK607,TransGrano S.R.L.,Maíz,Buenos Aires,Planta Bahía Blanca,18416,18233
+VJ00492,2024-05-03,19:15:00,2024-05-03,,Carlos,García,31814801,43,YLF477,TransGrano S.R.L.,Cebada,Buenos Aires,Puerto General San Martín,22105,22018
+VJ00152,sin fecha,18:15:00,2024-05-03,,Nicolás,Fernández,31275203,53,YL815MA,TransGrano S.R.L.,Soja,Entre Ríos,Puerto General San Martín,26858,26972
+VJ00104,2024-05-03,12:00:00,2024-05-03,14:00:00,Nicolás,Rodríguez,37601747,25,SW730KY,TransGrano S.R.L.,Cebada,Santiago del Estero,Puerto Buenos Aires,20978,20910
+VJ00076,2024-05-04,06:30:00,2024-05-04,19:30:00,Carlos,Pérez,25806804,35,FKN885,LogiCampo,Sorgo,Santiago del Estero,Puerto Buenos Aires,1,20627
+VJ00883,2024-05-05,12:15:00,2024-05-05,14:27:00,Alejandro,García,30732411,51,MS146FZ,LogiCampo,Soja,Santa Fe,Silo Venado Tuerto,33261,32841
+VJ00124,2024-05-06,15:45:00,2024-05-06,01:39:00,Juan,Herrera,21285271,150,MS146FZ,LogiCampo,Cebada,Córdoba,Puerto Buenos Aires,28474,28792
+VJ00557,2024-05-06,10:30:00,2024-05-06,20:18:00,Pablo,Morales,33224441,32,ML131BM,GranoRuta S.A.,Girasol,Córdoba,Silo Venado Tuerto,25509,25228
+VJ00198,2024-05-07,14:15:00,2024-05-07,21:51:00,Miguel,,23901777,,FSJ666,GranoRuta S.A.,Trigo,Santiago del Estero,Silo Venado Tuerto,20353,20141
+VJ00436,2024-05-08,16:15:00,2024-05-08,20:45:00,Nicolás,Sánchez,31280369,38,LRJ129,Cereales del Centro,Trigo,Entre Ríos,Planta Bahía Blanca,29330,28995
+VJ00570,2024-05-08,06:45:00,2024-05-08,17:51:00,Carlos,Pérez,25806804,35,SML379,LogiCampo,Trigo,Santa Fe,Puerto Buenos Aires,21612,21612
+VJ00508,2024-05-08,13:15:00,2024-05-08,02:51:00,Roberto,Morales,27346424,33,CF650DL-,LogiCampo,Cebada,Santiago del Estero,Silo Venado Tuerto,30881,30578
+VJ00659,2023-99-01,09:30:00,2024-05-09,12:12:00,Roberto,Díaz,26275445,30,FCU985,LogiCampo,Cebada,Santa Fe,Silo Venado Tuerto,22036,21731
+VJ00522,2024-05-10,15:00:00,2024-05-10,18:30:00,Miguel,Sánchez,24382351,34,LG659DL,Cereales del Centro,Trigo,Córdoba,Puerto Buenos Aires,29118,30266
+VJ00292,2024-05-11,12:30:00,2024-05-11,01:30:00,Matías,Suárez,37744773,-10,ST775SD,GranoRuta S.A.,Sorgo,Tucumán,Silo Venado Tuerto,19240,19066
+VJ00521,2024-05-13,16:00:00,2024-05-13,20:06:00,Rodrigo,García,35039896,25,YLF477,TransGrano S.R.L.,Avena,Córdoba,Puerto Rosario,33455,33100
+VJ00613,2024-05-13,08:45:00,2024-05-13,15:15:00,Fernando,García,26907573,59,FKN885,LogiCampo,Maíz,Santa Fe,Silo Venado Tuerto,24774,24612
+VJ00233,2024-05-14,06:00:00,2024-05-14,13:24:00,Mario,Álvarez,31794303,49,AW248ZN,Cereales del Centro,Trigo,La Pampa,Puerto General San Martín,25103,24977
+VJ00184,2024-05-14,09:30:00,2024-05-14,23:18:00,Juan,Ortega,23742460,62,EF516MU,Cereales del Centro,Maíz,Santa Fe,Puerto Rosario,31593,31191
+VJ00103,2024-05-14,11:15:00,2024-05-14,16:39:00,Roberto,Herrera,36754420,55,HPY689,GranoRuta S.A.,Girasol,Santiago del Estero,Silo Río Cuarto,24986,24986
+VJ00449,2024-05-15,07:00:00,2024-05-15,17:54:00,Diego,Herrera,41678270,57,RR126RS,Granoruta SA,Sorgo,Buenos Aires,Puerto General San Martín,-500,24069
+VJ00085,2024-05-15,20:30:00,2024-05-15,23:06:00,Sergio,Rodríguez,36193052,59,CM729AV,GranoRuta S.A.,Soja,Buenos Aires,Planta Bahía Blanca,23588,23267
+VJ00129,2024-05-17,18:30:00,2024-05-17,,Héctor,Romero,20329373,39,PX995WC,LogiCampo,Maíz,Santiago del Estero,Planta Córdoba,25925,25549
+VJ00623,2024-05-17,08:45:00,2024-05-17,19:39:00,Fernando,García,26907573,59,AW248ZN,Cereales del Centro,Soja,Entre Ríos,Planta Bahía Blanca,26183,26073
+VJ00318,2024-05-17,14:30:00,2024-05-17,00:42:00,Adrián,Suárez,26893824,32,XGY531,GranoRuta S.A.,Girasol,Santiago del Estero,Planta Córdoba,28640,28390
+VJ00763,2024-05-17,06:30:00,2024-05-17,15:54:00,Pablo,,24674349,60,GK243BA,LogiCampo,Maíz,Santa Fe,Silo Venado Tuerto,21727,21501
+VJ00424,2024-05-18,12:45:00,2024-05-18,02:03:00,Facundo,Martínez,N/D,200,ST775SD,GranoRuta S.A.,Soja,Entre Ríos,Silo Venado Tuerto,20979,
+VJ00921,2024-05-18,17:45:00,2024-05-18,06:45:00,Roberto,Rodríguez,30235674,41,ZVH538,TransGrano S.R.L.,Trigo,Córdoba,Puerto Buenos Aires,34747,34406
+VJ00926,2024-05-18,20:15:00,2024-05-18,23:03:00,Gustavo,Sánchez,35096865,30,ZVH538,TransGrano S.R.L.,Cebada,Santiago del Estero,Silo Venado Tuerto,28271,27855
+VJ00836,2024-05-18,20:45:00,2024-05-18,05:39:00,Luis,Sánchez,20642648,58,HZ643GM,TransGrano S.R.L.,Girasol,Tucumán,Puerto Rosario,32892,32681
+VJ00905,2024-05-19,20:45:00,2024-05-19,03:39:00,Miguel,Sánchez,24382351,34,CDK607,TransGrano S.R.L.,Avena,Córdoba,Silo Venado Tuerto,26925,26677
+VJ00864,2024-05-19,14:15:00,2024-05-19,16:27:00,Alejandro,Torres,24681691,36,"SDD 176,00-",GranoRuta S.A.,Sorgo,Santa Fe,Planta Córdoba,24269,24140
+VJ00289,2024-05-19,07:30:00,2024-05-19,16:18:00,,Sánchez,19876966,42,UD171GV,GranoRuta S.A.,Maíz,,Puerto Rosario,28420,28121
+VJ00596,2024-05-20,10:00:00,2024-05-20,22:18:00,Rodrigo,Romero,24853801,0,JLY975,AgroTrans S.A.,Trigo,Buenos Aires,Silo Venado Tuerto,24994,24884
+VJ00396,2024-05-21,13:30:00,2024-05-21,22:18:00,Diego,Ortega,28098202,58,HD229GR,Agrotrans,Maíz,Santa Fe,Silo Río Cuarto,29319,29002
+VJ00339,2024-05-22,14:00:00,2024-05-22,19:06:00,Roberto,Fernández,40311329,48,GTC146,Logicampo,Soja,La Pampa,Puerto Rosario,26960,26725
+VJ00071,2024-05-23,06:45:00,2024-05-23,,Pablo,Castro,38778944,62,ZWT506,LogiCampo,Girasol,La Pampa,Silo Río Cuarto,21948,21833
+VJ00804,2024-05-24,18:00:00,2024-05-24,00:54:00,Fernando,Rodríguez,39283054,27,HN656JY,TransGrano S.R.L.,Girasol,Santa Fe,Silo Río Cuarto,20049,19968
+VJ00716,2024-05-24,15:45:00,2024-05-24,18:03:00,Rodrigo,Ruiz,29111545,56,KEC968,GranoRuta S.A.,Soja,Santiago del Estero,Planta Córdoba,17047,16903
+VJ00117,2024-05-25,13:30:00,2024-05-25,16:30:00,Nicolás,Sánchez,31280369,38,FT408WP,LogiCampo,Trigo,La Pampa,Silo Venado Tuerto,27563,27447
+VJ00303,2024-05-25,16:00:00,2024-05-25,05:42:00,Nicolás,López,30748244,27,EA256FL,TransGrano S.R.L.,Maíz,Santa Fe,Puerto General San Martín,26150,26024
+VJ00334,2024-05-25,16:00:00,2024-05-25,04:36:00,Ezequiel,Álvarez,24452134,58,ZS655LB,LogiCampo,Maíz,Córdoba,Puerto Rosario,30538,30195
+VJ00368,2024-05-29,20:00:00,2024-05-29,23:00:00,Héctor,Sánchez,40013653,31,ML131BM,GranoRuta S.A.,Girasol,Córdoba,Planta Bahía Blanca,21500,21431
+VJ00458,2024-05-29,10:30:00,2024-05-29,23:54:00,Juan,Herrera,21285271,57,CBL470,TransGrano S.R.L.,,Santa Fe,Planta Bahía Blanca,26621,26245
+VJ00918,2024-05-30,09:00:00,2024-05-30,11:30:00,Miguel,Morales,23901777,36,WF944YZ,LogiCampo,Cebada,Santa Fe,Puerto Rosario,29566,29801
+VJ00559,2024-05-30,09:30:00,2024-05-30,22:18:00,Juan,Herrera,21285271,57,DYB951,Cereales del Centro,Avena,Tucumán,Puerto General San Martín,28182,28038
+VJ00669,2024-05-30,10:45:00,2024-05-30,13:39:00,Mario,Romero,41394432,47,MS146FZ,LogiCampo,Soja,Tucumán,Silo Río Cuarto,23550,23476
+VJ00304,2024-05-31,10:30:00,2024-05-31,22:06:00,Pablo,López,26874003,30,VCS998,Cereales del Centro,Avena,Entre Ríos,Silo Río Cuarto,21247,20987
+VJ00094,01-01/2024,12:00:00,2024-06-01,22:00:00,Adrián,Medina,31456679,35,HEB859,GranoRuta S.A.,Avena,Santa Fe,Puerto General San Martín,27843,27609
+VJ00946,2024-06-02,12:45:00,2024-06-02,20:57:00,,Álvarez,31794303,49,CAH920,Cereales del Centro,Trigo,La Pampa,Puerto General San Martín,33076,32920
+VJ00503,2024-06-02,13:30:00,2024-06-02,02:00:00,Roberto,Fernández,40311329,48,HR763BV,TransGrano S.R.L.,Girasol,Buenos Aires,Silo Venado Tuerto,18512,18239
+VJ00602,2024-06-03,09:45:00,2024-06-03,12:03:00,Juan,Rodríguez,20261579,36,DY398MG,TransGrano S.R.L.,Trigo,Entre Ríos,Puerto General San Martín,24662,24494
+VJ00569,2024-06-03,09:30:00,2024-06-03,16:24:00,Mario,Sánchez,37772475,50,KT420KS,LogiCampo,Cebada,Santiago del Estero,Puerto General San Martín,26318,25931
+VJ00592,2024-06-04,17:30:00,2024-06-04,06:48:00,Rodrigo,Romero,24853801,38,KP733FN,Agrotrans,Girasol,Santa Fe,Planta Córdoba,25162,24983
+VJ00917,2024-06-05,10:00:00,2024-06-05,22:12:00,Luis,Sánchez,20642648,58,ZHS765,LogiCampo,Soja,Córdoba,Planta Bahía Blanca,19970,19730
+VJ00006,2024-06-06,13:00:00,2024-06-06,20:12:00,Pablo,Ortega,18262499,55,ZVH538,TransGrano S.R.L.,Avena,Córdoba,Puerto General San Martín,27395,27293
+VJ00374,2024-06-06,10:00:00,2024-06-06,13:30:00,Pablo,Castro,24674349,60,CAH920,Cereales del Centro,Girasol,Buenos Aires,Silo Venado Tuerto,21979,21888
+VJ00164,2024-06-07,10:45:00,2024-06-07,15:03:00,Pablo,Ortega,18262499,55,LWZ412,AgroTrans S.A.,Cebada,Tucumán,Puerto Buenos Aires,19893,19642
+VJ00855,2024-06-08,18:45:00,2024-06-08,22:57:00,Ezequiel,Pérez,40057783,48,ENR730,Cereales del Centro,Girasol,La Pampa,Planta Bahía Blanca,29924,29555
+VJ00047,2024-06-11,17:30:00,2024-06-11,03:42:00,Héctor,Díaz,39330030,51,JUG490,LogiCampo,Cebada,Santa Fe,Planta Bahía Blanca,25020,24797
+VJ00625,2024-06-12,06:45:00,2024-06-12,,Alejandro,Díaz,41530991,32,UB720UW,GranoRuta S.A.,Cebada,La Pampa,Silo Río Cuarto,18737,18637
+VJ00999,2024-06-12,08:30:00,2024-06-12,17:24:00,Mario,Vargas,41365771,34,BZA131,AgroTrans S.A.,Trigo,Córdoba,Silo Río Cuarto,24559,24473
+VJ01000,2024-06-13,19:00:00,2024-06-13,06:18:00,Pablo,Ruiz,32700199,45,HR763BV,TransGrano S.R.L.,Sorgo,La Pampa,Planta Bahía Blanca,25470,25113
+VJ00331,2024-06-13,11:45:00,2024-06-13,00:27:00,Miguel,Morales,23901777,36,ZXL220,TransGrano S.R.L.,Maíz,Buenos Aires,Puerto Rosario,34923,34496
+VJ00553,N/A,13:00:00,2024-06-14,15:36:00,Miguel,González,26217207,,HEB859,GranoRuta S.A.,sorgo,Santiago del Estero,Silo Venado Tuerto,34806,34656
+VJ00427,2024-06-14,20:15:00,2024-06-14,08:45:00,Ezequiel,,32823878,51,HPY689,GranoRuta S.A.,Cebada,Tucumán,Puerto Rosario,24663,24384
+VJ00960,2024-06-15,09:15:00,2024-06-15,12:39:00,Carlos,García,12-345-678,43,MHC794,AgroTrans S.A.,Sorgo,Buenos Aires,Puerto Buenos Aires,27032,26918
+VJ00578,2024-06-15,10:15:00,2024-06-15,23:45:00,Ezequiel,Martínez,23452654,37,HAU279,GranoRuta S.A.,,Tucumán,Silo Venado Tuerto,29911,29734
+VJ00726,2024-06-18,12:15:00,2024-06-18,17:15:00,Carlos,Torres,25052560,40,AG880HH,Cereales del Centro,Girasol,Córdoba,Planta Córdoba,28973,28784
+VJ00871,2024-06-18,10:00:00,2024-06-18,,Pablo,Castro,38778944,62,UF921JR,GranoRuta S.A.,Avena,Santiago del Estero,Silo Venado Tuerto,29433,29079
+VJ00313,2024-06-18,09:30:00,2024-06-18,,Fernando,García,26907573,59,"BAN 458,00",TransGrano S.R.L.,Trigo,Tucumán,Planta Córdoba,25160,
+VJ00151,2024-06-18,12:30:00,2024-06-18,00:54:00,,González,26217207,39,JLY975,AgroTrans S.A.,Sorgo,Córdoba,Silo Río Cuarto,21604,21295
+VJ00243,2024-06-19,20:00:00,2024-06-19,00:36:00,Fernando,Rodríguez,39283054,27,HPY689,GranoRuta S.A.,Soja,Entre Ríos,Silo Río Cuarto,27695,27390
+VJ00666,2024-06-19,10:00:00,2024-06-19,14:06:00,Facundo,López,20644095,46,RM911AG,LogiCampo,Soja,Buenos Aires,Silo Río Cuarto,28949,28697
+VJ00721,2024-06-20,10:00:00,2024-06-20,22:30:00,Nicolás,Sánchez,0,38,BR112WV,LogiCampo,Sorgo,La Pampa,Planta Córdoba,23039,24222
+VJ00470,2024-06-21,10:15:00,2024-06-21,14:33:00,Héctor,González,26898737,46,YC339LR,TransGrano S.R.L.,Cebada,Entre Ríos,Puerto Buenos Aires,17487,17487
+VJ00077,2024-06-22,19:30:00,2024-06-22,09:00:00,Roberto,Herrera,36754420,55,FYG561,TransGrano S.R.L.,Girasol,Santiago del Estero,Planta Córdoba,27349,27138
+VJ00005,2024-06-22,13:30:00,2024-06-22,16:00:00,Héctor,Sánchez,40013653,31,HPY689,GranoRuta S.A.,Maíz,Santiago del Estero,Silo Venado Tuerto,19990,19798
+VJ00055,2024-06-24,20:00:00,2024-06-24,09:48:00,,López,26874003,30,YLF477,TransGrano S.R.L.,Soja,La Pampa,Puerto Rosario,22847,22543
+VJ00903,2024-06-26,13:30:00,2024-06-26,01:30:00,Adrián,González,30179613,29,ZWT506,LogiCampo,Girasol,Santa Fe,Planta Córdoba,28883,28654
+VJ00872,2024-06-26,20:15:00,2024-06-26,05:33:00,Héctor,Romero,20329373,39,BW143LL,TransGrano S.R.L.,Soja,Entre Ríos,Puerto Buenos Aires,18040,17778
+VJ00264,2024-06-26,07:30:00,2024-06-26,19:48:00,Miguel,Suárez,39507109,39,HMJ364,LogiCampo,Maíz,Santiago del Estero,Planta Bahía Blanca,22484,22290
+VJ00859,2024-06-27,11:00:00,2024-06-27,18:42:00,Rodrigo,García,35039896,25,PUC938,TransGrano S.R.L.,Soja,Santa Fe,Puerto Rosario,21356,21285
+VJ00237,2024-06-28,10:45:00,2024-06-28,19:57:00,Facundo,Díaz,32375853,59,PV338HD,LogiCampo,TRIGO,Córdoba,Silo Venado Tuerto,19103,18845
+VJ00234,2024-06-29,13:45:00,2024-06-29,22:39:00,Ezequiel,Álvarez,24452134,58,PX995WC,LogiCampo,Girasol,Tucumán,Silo Río Cuarto,22319,22209
+VJ00653,2024-06-29,19:30:00,2024-06-29,06:30:00,Matías,Suárez,37744773,36,XR836XK,LogiCampo,Sorgo,La Pampa,Silo Venado Tuerto,24453,24350
+VJ00875,2024-07-01,17:00:00,2024-07-01,19:48:00,Ezequiel,Vargas,20458221,28,HR763BV,TransGrano S.R.L.,Soja,Santa Fe,Puerto General San Martín,24582,24296
+VJ00107,2024-07-01,15:00:00,2024-07-01,23:54:00,Ezequiel,Morales,28525264,44,YL815MA,Transgrano SRL,Maíz,Santiago del Estero,Puerto General San Martín,20583,20315
+VJ00440,2024-07-05,19:45:00,2024-07-05,01:09:00,Sergio,Rodríguez,36193052,59,RUM741,TransGrano S.R.L.,,Tucumán,Planta Bahía Blanca,999999,22870
+VJ00462,2024-07-06,19:00:00,2024-07-06,00:06:00,Mario,Romero,41394432,47,ZS655LB,LogiCampo,Cebada,La Pampa,Planta Bahía Blanca,24706,24631
+VJ00175,2024-07-06,09:00:00,2024-07-06,16:00:00,Roberto,Morales,27346424,33,HD229GR,AgroTrans S.A.,Girasol,Tucumán,Silo Río Cuarto,22525,22376
+VJ00718,2024-07-06,16:30:00,2024-07-06,04:48:00,Rodrigo,García,35039896,25,FTH860,TransGrano S.R.L.,Girasol,Santiago del Estero,Puerto Buenos Aires,17393,17182
+VJ00235,2024-07-11,17:15:00,2024-07-11,20:57:00,Sergio,Sánchez,29867485,28,LFF109,GranoRuta S.A.,Trigo,Entre Ríos,Puerto Rosario,31351,30990
+VJ00081,2024-07-13,12:00:00,2024-07-13,23:54:00,Héctor,González,0,46,PRK356,TransGrano S.R.L.,Soja,Córdoba,Planta Córdoba,24936,24634
+VJ00892,2024-07-14,13:45:00,2024-07-14,02:15:00,Rodrigo,López,37347084,46,KP733FN,AgroTrans S.A.,Cebada,Córdoba,Puerto Buenos Aires,23713,23437
+VJ00217,2024-07-14,10:15:00,2024-07-14,12:21:00,Miguel,González,26217207,39,FCU985,LogiCampo,Girasol,Buenos Aires,Puerto Buenos Aires,30145,30042
+VJ00250,2024-07-14,06:00:00,2024-07-14,17:54:00,Ramiro,Castro,36563180,38,HSN424,GranoRuta S.A.,Soja,La Pampa,Puerto Rosario,17894,17818
+VJ00174,2024-07-15,13:15:00,2024-07-15,02:51:00,Carlos,López,41186770,,ZF664DE,TransGrano S.R.L.,Cebada,La Pampa,Planta Córdoba,-500,23238
+VJ00695,2024-07-16,13:00:00,2024-07-16,22:54:00,Miguel,Sánchez,24382351,34,HZ643GM,TransGrano S.R.L.,Soja,Córdoba,Silo Venado Tuerto,-100,28159
+VJ00788,2024-07-17,16:15:00,2024-07-17,02:57:00,Miguel,González,26217207,39,YL815MA,TransGrano S.R.L.,Sorgo,Santiago del Estero,Planta Bahía Blanca,29282,29021
+VJ00187,2024-07-18,08:30:00,2024-07-18,14:00:00,Luis,González,22389579,43,KT420KS,LogiCampo,Soja,Córdoba,Silo Venado Tuerto,18037,17869
+VJ00016,2024-07-19,11:30:00,2024-07-19,,Sergio,Rodríguez,36193052,59,YVN565,AgroTrans S.A.,Girasol,Tucumán,Planta Bahía Blanca,23798,23652
+VJ00089,2024-07-19,11:30:00,2024-07-19,19:30:00,Roberto,Rodríguez,30235674,41,ZWT506,LogiCampo,Soja,Córdoba,Silo Venado Tuerto,19358,19137
+VJ00477,2024-07-19,07:15:00,2024-07-19,11:33:00,Juan,Rodríguez,20261579,36,DY398MG,TransGrano S.R.L.,Avena,Buenos Aires,Silo Venado Tuerto,25085,24816
+VJ00269,2024-07-20,19:15:00,2024-07-20,21:51:00,Luis,López,39053595,31,BW143LL,TransGrano S.R.L.,Trigo,Entre Ríos,Silo Venado Tuerto,23870,23514
+VJ00878,2024-07-23,17:15:00,2024-07-23,19:03:00,Héctor,Sánchez,40013653,31,PV338HD,LogiCampo,Cebada,Buenos Aires,Puerto Buenos Aires,23824,23745
+VJ00776,2024-07-23,11:45:00,2024-07-23,15:15:00,Matías,Suárez,37744773,36,DY398MG,TransGrano S.R.L.,Soja,Entre Ríos,Silo Venado Tuerto,29506,29299
+VJ00299,2024-07-24,17:00:00,2024-07-24,19:30:00,Ezequiel,Romero,32823878,51,HN656JY,TransGrano S.R.L.,Girasol,Buenos Aires,Planta Bahía Blanca,24125,23919
+VJ00402,2024-07-25,06:30:00,2024-07-25,09:42:00,Rodrigo,Romero,24853801,38,PV338HD,LogiCampo,Girasol,Santiago del Estero,Planta Bahía Blanca,20222,19981
+VJ00189,2024-07-25,17:45:00,2024-07-25,05:33:00,Gustavo,Ortega,N/D,38,WKA985,GranoRuta S.A.,Soja,Santiago del Estero,Puerto Buenos Aires,19946,19738
+VJ00992,2024-07-25,09:30:00,2024-07-25,20:00:00,,Ortega,0,58,SML379,LogiCampo,Trigo,Santiago del Estero,Puerto Rosario,25525,25308
+VJ00913,2024-07-25,13:15:00,2024-07-25,19:45:00,Carlos,Torres,25052560,40,EKH577,Cereales del Centro,Sorgo,La Pampa,Puerto Buenos Aires,25354,24981
+VJ00185,2024-07-26,10:45:00,2024-07-26,14:39:00,Pablo,Ortega,18262499,55,KEC968,GranoRuta S.A.,Trigo,Tucumán,Planta Córdoba,20693,20448
+VJ00495,2024-07-26,15:00:00,2024-07-26,02:42:00,Sergio,Rodríguez,36193052,59,BZ201YE,AgroTrans S.A.,Soja,Santa Fe,Silo Venado Tuerto,25384,25112
+VJ00154,2024-07-26,14:45:00,2024-07-26,,Mario,Ortega,30910648,26,UF921JR,GranoRuta S.A.,,Tucumán,Puerto General San Martín,23607,23335
+VJ00037,2024-07-27,12:45:00,2024-07-27,17:09:00,Gustavo,Sánchez,35096865,30,VGJ249,GranoRuta S.A.,Maíz,Buenos Aires,Planta Córdoba,20213,21570
+VJ00474,2024-07-27,11:30:00,2024-07-27,18:36:00,Luis,Álvarez,36539665,59,RM552UE,AgroTrans S.A.,Sorgo,Santa Fe,Puerto General San Martín,33751,33622
+VJ00979,2024-07-28,06:30:00,2024-07-28,10:30:00,Fernando,Castro,35034970,33,HMJ364,Logicampo,Girasol,Entre Ríos,Planta Bahía Blanca,26568,26424
+VJ00705,2024-07-28,15:45:00,2024-07-28,00:51:00,Ezequiel,Romero,32823878,51,HZ643GM,TransGrano S.R.L.,Maíz,Santa Fe,Silo Venado Tuerto,30345,30238
+VJ00450,2024-07-29,10:00:00,2024-07-29,12:36:00,Gustavo,Sánchez,35096865,30,FT408WP,LogiCampo,Soja,La Pampa,Planta Bahía Blanca,23021,22684
+VJ00168,2024-07-29,19:00:00,2024-07-29,01:30:00,Juan,Castro,27344146,37,RM552UE,AgroTrans S.A.,Trigo,Santa Fe,Silo Venado Tuerto,21840,21560
+VJ00784,2024-07-30,19:45:00,2024-07-30,04:15:00,Miguel,González,26217207,39,LCR127,,Avena,Entre Ríos,Silo Venado Tuerto,25669,
+VJ00338,2024-07-30,15:45:00,2024-07-30,18:21:00,Rodrigo,Díaz,29710793,30,DY398MG,TransGrano S.R.L.,Cebada,Buenos Aires,Puerto General San Martín,26155,26018
+VJ00738,2024-07-31,14:00:00,2024-07-31,15:42:00,Diego,Suárez,ABCDE,55,TV325MG,TransGrano S.R.L.,Maíz,Santiago del Estero,Silo Río Cuarto,25298,25047
+VJ00631,2024-07-31,12:00:00,2024-07-31,17:30:00,Mario,Álvarez,31794303,49,ST775SD,GranoRuta S.A.,Maíz,Entre Ríos,Silo Venado Tuerto,20819,20531
+VJ00224,2024-08-01,17:30:00,2024-08-01,01:54:00,Fernando,,39283054,27,VR255MA,GranoRuta S.A.,Avena,Córdoba,Planta Córdoba,29083,28879
+VJ00802,2024-08-02,08:15:00,2024-08-02,17:33:00,Nicolás,Fernández,26857829,62,YLF477,TransGrano S.R.L.,Trigo,Tucumán,Silo Río Cuarto,29758,29332
+VJ00844,2024-08-03,19:15:00,2024-08-03,20:51:00,Sergio,Álvarez,20347931,49,HSN424,GranoRuta S.A.,Maíz,La Pampa,Silo Venado Tuerto,27488,27268
+VJ00707,2024-08-03,08:00:00,2024-08-03,17:24:00,Carlos,Suárez,39806503,34,NLP542,TransGrano S.R.L.,Maíz,Santa Fe,Silo Río Cuarto,20073,19914
+VJ00644,2024-08-05,13:00:00,2024-08-05,15:30:00,Alejandro,Torres,24681691,36,FKN885,LogiCampo,,Santa Fe,Puerto General San Martín,21078,20768
+VJ00985,2024-08-05,20:00:00,2024-08-05,09:54:00,Juan,Rodríguez,20261579,36,CAH920,Cereales del Centro,Girasol,Córdoba,Silo Venado Tuerto,21205,20961
+VJ00717,2024-08-06,10:00:00,2024-08-06,20:24:00,Facundo,López,20644095,46,UD171GV,GranoRuta S.A.,Sorgo,Tucumán,Silo Venado Tuerto,26450,26071
+VJ00579,2024-08-07,12:00:00,2024-08-07,21:12:00,Juan,Rodríguez,20261579,36,XRF697,Cereales del Centro,Maíz,Entre Ríos,Silo Río Cuarto,24183,23883
+VJ00583,2024-08-07,11:45:00,2024-08-07,14:09:00,Fernando,Castro,12-345-678,33,TC270SX,AgroTrans S.A.,Trigo,La Pampa,Puerto Rosario,24963,24880
+VJ00494,2024-08-08,14:30:00,2024-08-08,00:54:00,Luis,Álvarez,36539665,59,VT418NN,TransGrano S.R.L.,Sorgo,Córdoba,Puerto Buenos Aires,21207,20895
+VJ00982,2024-08-10,06:30:00,2024-08-10,11:06:00,Héctor,Sánchez,40013653,31,ZF664DE,TransGrano S.R.L.,Trigo,Santiago del Estero,Planta Bahía Blanca,1,21648
+VJ00270,2024-08-10,20:00:00,2024-08-10,02:42:00,Diego,Suárez,18019189,55,UP202WG,LogiCampo,Cebada,Tucumán,Puerto Rosario,29895,29542
+VJ00963,2024-08-10,11:00:00,2024-08-10,18:18:00,Luis,Sánchez,20677374,40,NFN784,Cereales del Centro,Maíz,Tucumán,Puerto General San Martín,33205,32726
+VJ00244,2024-08-10,17:30:00,2024-08-10,00:18:00,Nicolás,Fernández,26857829,62,CM729AV,GranoRuta S.A.,Sorgo,,Puerto Rosario,32175,31965
+VJ00751,2024-08-10,06:30:00,2024-08-10,12:48:00,,Ruiz,29111545,200,RUM741,TransGrano S.R.L.,Girasol,Santiago del Estero,Planta Córdoba,24064,23982
+VJ00910,2024-08-10,08:00:00,2024-08-10,18:24:00,Juan,Rodríguez,20261579,36,HN656JY,TransGrano S.R.L.,Girasol,Tucumán,Silo Venado Tuerto,22467,22181
+VJ00040,2024-08-11,12:45:00,2024-08-11,16:33:00,Luis,Medina,24696552,36,KU438JL,TransGrano S.R.L.,Trigo,Tucumán,Silo Río Cuarto,30708,30379
+VJ00896,2024-08-12,19:00:00,2024-08-12,06:12:00,Juan,Rodríguez,20261579,,YK838BG,GranoRuta S.A.,Maíz,Entre Ríos,Silo Venado Tuerto,23915,23683
+VJ00031,2024-08-12,18:15:00,2024-08-12,23:51:00,,Rodríguez,20261579,36,VCS998,Cereales del Centro,Cebada,Entre Ríos,Puerto General San Martín,32002,31765
+VJ00890,2024-08-13,12:00:00,2024-08-13,20:24:00,Sergio,Suárez,37161026,30,MPS255,LogiCampo,Trigo,Tucumán,Puerto Rosario,27576,27576
+VJ00682,2024-08-13,08:15:00,2024-08-13,19:27:00,Ezequiel,Martínez,23452654,37,GZW209,TransGrano S.R.L.,Soja,Santa Fe,Planta Bahía Blanca,20179,20112
+VJ00789,2024-08-13,11:45:00,2024-08-13,21:51:00,Sergio,Rodríguez,36193052,59,PA334ZW,LogiCampo,Avena,Córdoba,Silo Río Cuarto,24161,23902
+VJ00956,2023-99-01,15:15:00,2024-08-13,02:03:00,Mario,Ortega,30910648,26,GTC146,LogiCampo,Maíz,La Pampa,Silo Venado Tuerto,27499,27174
+VJ00038,2024-08-14,07:15:00,2024-08-14,13:21:00,Héctor,Sánchez,40013653,31,BZA131,AgroTrans S.A.,Girasol,La Pampa,Puerto Rosario,19367,19153
+VJ00488,2024-08-14,12:30:00,2024-08-14,15:48:00,Facundo,López,20644095,46,FYG561,,Sorgo,Tucumán,Puerto General San Martín,18228,18005
+VJ00861,2024-08-14,19:30:00,2024-08-14,08:18:00,Sergio,Castro,23693898,52,XD872RS,GranoRuta S.A.,Maíz,Córdoba,Puerto Rosario,17924,17784
+VJ00297,2024-08-15,18:00:00,2024-08-15,02:06:00,Facundo,López,20644095,46,ZRW824,Transgrano SRL,Cebada,La Pampa,Puerto Buenos Aires,31542,31844
+VJ00245,2024-08-15,08:00:00,2024-08-15,17:42:00,Fernando,García,26907573,59,???,GranoRuta S.A.,Trigo,Tucumán,Planta Córdoba,28638,28543
+VJ00693,2024-08-16,17:00:00,2024-08-16,03:48:00,Adrián,Medina,31456679,35,UE321TG,GranoRuta S.A.,Sorgo,Entre Ríos,Silo Río Cuarto,29846,31245
+VJ00558,2024-08-17,10:00:00,2024-08-17,19:36:00,Mario,Suárez,23194119,53,RUM741,TransGrano S.R.L.,Trigo,Córdoba,Puerto Buenos Aires,27134,27039
+VJ00567,2024-08-19,13:30:00,2024-08-19,23:12:00,Carlos,López,41186770,26,FYG561,TransGrano S.R.L.,Soja,Buenos Aires,Silo Río Cuarto,21519,21402
+VJ00033,2024-08-19,12:45:00,2024-08-19,21:03:00,Nicolás,Sánchez,31280369,38,SMX175 ,LogiCampo,Cebada,La Pampa,Puerto Rosario,23801,23474
+VJ00149,2024-08-19,19:15:00,2024-08-19,04:33:00,Luis,Medina,24696552,36,FTH860,TransGrano S.R.L.,Sorgo,Tucumán,Silo Venado Tuerto,-500,18468
+VJ00818,2024-08-22,16:15:00,2024-08-22,04:21:00,Luis,López,39053595,31,PA334ZW,LogiCampo,Soja,Santa Fe,Puerto Rosario,26104,25788
+VJ00286,2024-08-24,15:00:00,2024-08-24,18:18:00,Juan,Ortega,40656373,26,KU438JL,TransGrano S.R.L.,Soja,Entre Ríos,Puerto General San Martín,34837,34513
+VJ00648,2024-08-25,12:30:00,2024-08-25,,Sergio,Castro,23693898,52,CW234AV,AgroTrans S.A.,Girasol,Buenos Aires,Silo Venado Tuerto,23045,22881
+VJ00676,2024-08-26,10:15:00,2024-08-26,18:45:00,Facundo,Díaz,32375853,59,#P202WG,LogiCampo,Maíz,Tucumán,Planta Bahía Blanca,21934,21723
+VJ00075,2024-08-28,06:30:00,2024-08-28,19:48:00,Luis,Sánchez,38510950,52,PPZ402,Cereales del Centro,Maíz,La Pampa,Puerto Buenos Aires,26407,26267
+VJ00012,2024-08-28,20:15:00,2024-08-28,05:33:00,Gustavo,Ortega,19457954,38,MHC794,AgroTrans S.A.,Girasol,Entre Ríos,Puerto Buenos Aires,23947,
+VJ00423,2024-09-01,14:15:00,2024-09-01,22:39:00,Luis,Sánchez,20677374,40,VR255MA,GranoRuta S.A.,Maíz,Córdoba,Puerto Rosario,26326,26149
+VJ00768,2024-09-03,15:00:00,2024-09-03,20:12:00,Rodrigo,López,37347084,46,"SDD 176,00",GranoRuta S.A.,Avena,Córdoba,Planta Córdoba,26709,
+VJ00787,2024-09-05,11:15:00,2024-09-05,23:21:00,Fernando,García,26907573,59,UE321TG,GranoRuta S.A.,Sorgo,Córdoba,Silo Venado Tuerto,34681,34247
+VJ00972,2024-09-05,15:00:00,2024-09-05,22:00:00,Gustavo,Ortega,19457954,38,BYL941,AgroTrans S.A.,Sorgo,Santiago del Estero,Puerto Rosario,19024,18869
+VJ00441,2024-09-05,11:30:00,2024-09-05,19:18:00,Carlos,Torres,25052560,40,UWY529,LogiCampo,Avena,Santa Fe,Puerto Buenos Aires,21281,21000
+VJ00251,2024-09-05,16:00:00,2024-09-05,02:24:00,Gustavo,Ortega,19457954,38,NLP542,TransGrano S.R.L.,Trigo,Santa Fe,Silo Río Cuarto,26392,26270
+VJ00642,2024-09-05,16:30:00,2024-09-05,21:12:00,Facundo,González,25931579,27,PS185RD,GranoRuta S.A.,Trigo,Santa Fe,Puerto General San Martín,20116,19858
+VJ00452,2024-09-08,14:15:00,2024-09-08,23:09:00,Pablo,Castro,24674349,60,FSJ666,GranoRuta S.A.,Girasol,,Planta Córdoba,26749,26532
+VJ00724,2024-09-09,08:30:00,2024-09-09,21:42:00,Pablo,López,26874003,30,KSL133,LogiCampo,Trigo,Buenos Aires,Puerto Buenos Aires,26214,26012
+VJ00703,2024-09-09,15:30:00,2024-09-09,20:00:00,Juan,Ortega,23742460,62,FT408WP,LogiCampo,Trigo,Santiago del Estero,Silo Venado Tuerto,25530,25238
+VJ00246,2024-09-10,08:15:00,2024-09-10,17:57:00,,Suárez,37813640,27,FYG561,TransGrano S.R.L.,Soja,Buenos Aires,Silo Venado Tuerto,18764,
+VJ00159,2024-09-12,09:45:00,2024-09-12,22:51:00,Miguel,Sánchez,20148352,36,YZ788VP,LogiCampo,Sorgo,Tucumán,Planta Bahía Blanca,19724,19568
+VJ00461,2024-09-13,13:15:00,2024-09-13,23:09:00,Luis,González,ABCDE,43,JSV841,TransGrano S.R.L.,,Córdoba,Planta Córdoba,22663,22533
+VJ00586,2024-09-13,13:45:00,2024-09-13,19:15:00,Luis,González,22389579,43,BJE434,LogiCampo,Trigo,Santiago del Estero,Puerto Rosario,23242,22918
+VJ00135,N/A,07:30:00,2024-09-13,18:36:00,Roberto,Fernández,40311329,200,PX995WC,LogiCampo,Cebada,Buenos Aires,Planta Córdoba,24257,23992
+VJ00109,2024-09-15,09:30:00,2024-09-15,21:24:00,Pablo,López,26874003,30,TTL803,Cereales del Centro,Soja,Santiago del Estero,Puerto Rosario,26010,25804
+VJ00192,2024-09-15,09:15:00,2024-09-15,15:27:00,Pablo,Castro,38778944,62,YZ864CZ ,AgroTrans S.A.,Trigo,La Pampa,Puerto Rosario,26934,26737
+VJ00727,2024-09-16,12:30:00,2024-09-16,20:12:00,Roberto,Rodríguez,30235674,41,HD229GR,AgroTrans S.A.,Sorgo,La Pampa,Puerto Buenos Aires,22876,22619
+VJ00568,2024-09-16,17:00:00,2024-09-16,22:48:00,Ezequiel,Álvarez,24452134,58,EYU882,TransGrano S.R.L.,Cebada,Córdoba,Puerto Rosario,24527,24235
+VJ00218,2024-09-17,16:15:00,2024-09-17,05:51:00,Mario,Romero,41394432,47,WP775MD,GranoRuta S.A.,Avena,Entre Ríos,Planta Bahía Blanca,26042,25953
+VJ00469,2024-09-17,08:15:00,2024-09-17,22:09:00,Juan,Ortega,23742460,62,DYB951,Cereales del Centro,Soja,Tucumán,Puerto Rosario,29882,
+VJ00556,2024-09-19,16:45:00,2024-09-19,04:57:00,Carlos,López,41186770,26,VT418NN,TransGrano S.R.L.,Cebada,Santiago del Estero,Silo Venado Tuerto,24734,24471
+VJ00614,2024-09-20,17:30:00,2024-09-20,01:30:00,Roberto,Fernández,40311329,48,KN763DG,AgroTrans S.A.,Sorgo,Santiago del Estero,Planta Bahía Blanca,27480,27089
+VJ00552,2024-09-21,20:30:00,2024-09-21,07:48:00,Héctor,Díaz,39330030,51,KU438JL,TransGrano S.R.L.,Maíz,Entre Ríos,Puerto General San Martín,26223,25947
+VJ00934,2024-09-22,13:30:00,2024-09-22,19:48:00,Ramiro,Castro,36563180,38,EKX698,AgroTrans S.A.,Sorgo,Buenos Aires,Planta Bahía Blanca,25368,25073
+VJ00998,2024-09-23,07:45:00,2024-09-23,13:15:00,Mario,Fernández,41148116,56,XTG110,LogiCampo,Avena,Santiago del Estero,Silo Río Cuarto,21673,21532
+VJ00231,2024-09-23,11:30:00,2024-09-23,17:12:00,Fernando,García,26907573,59,FC678EW,GranoRuta S.A.,Cebada,Entre Ríos,Puerto Rosario,28907,28539
+VJ00561,2024-09-24,19:45:00,2024-09-24,22:03:00,Roberto,Morales,27346424,33,CAH920,Cereales del Centro,Cebada,Tucumán,Puerto Buenos Aires,31260,31078
+VJ00463,2024-09-24,19:45:00,2024-09-24,21:57:00,Mario,Sánchez,37772475,50,HEB859,GranoRuta S.A.,Maíz,Córdoba,Silo Venado Tuerto,27444,27262
+VJ00893,2024-09-25,16:30:00,2024-09-25,03:06:00,Carlos,Torres,25052560,40,VJ909KG,Transgrano SRL,Cebada,Santiago del Estero,Planta Bahía Blanca,24026,23761
+VJ00329,2024-09-26,12:30:00,2024-09-26,02:12:00,Adrián,Suárez,26893824,32,KUJ233,GranoRuta S.A.,Soja,Santa Fe,Puerto General San Martín,19586,19317
+VJ00387,2024-09-27,13:15:00,2024-09-27,17:45:00,Juan,Ortega,40656373,26,HD229GR,AgroTrans S.A.,Maíz,Entre Ríos,Planta Córdoba,19974,19840
+VJ00967,sin fecha,17:15:00,2024-09-29,19:15:00,Adrián,Pérez,22219822,56,TTL803,Cereales del Centro,Soja,Buenos Aires,Planta Bahía Blanca,27040,26850
+VJ00241,2024-09-30,08:45:00,2024-09-30,16:39:00,Carlos,Torres,25052560,40,UY529PT,Cereales del Centro,Girasol,La Pampa,Silo Venado Tuerto,27300,27100
+VJ00500,2024-09-30,19:45:00,2024-09-30,21:45:00,Juan,Rodríguez,20261579,36,???,,Girasol,Córdoba,Planta Bahía Blanca,27940,27775
+VJ00415,2024-10-01,09:45:00,2024-10-01,22:57:00,Fernando,García,26907573,59,"SDD 176,00",GranoRuta S.A.,Avena,Santa Fe,Puerto General San Martín,19194,19053
+VJ00933,2024-10-03,14:45:00,2024-10-03,04:15:00,Roberto,Morales,27346424,33,PV338HD,LogiCampo,Sorgo,Tucumán,Puerto General San Martín,17200,17012
+VJ00952,2024-10-03,10:00:00,2024-10-03,12:12:00,Rodrigo,López,37347084,46,LD982LF,GranoRuta S.A.,Trigo,Córdoba,Silo Venado Tuerto,33396,33088
+VJ00049,2024-10-03,18:45:00,2024-10-03,20:27:00,Diego,,27323815,43,ZRW824,Transgrano SRL,Avena,Santa Fe,Puerto Rosario,21222,21041
+VJ00736,2024-10-04,09:30:00,2024-10-04,19:12:00,Diego,Suárez,18019189,55,BZ201YE,AgroTrans S.A.,Trigo,Córdoba,Puerto Rosario,-500,33071
+VJ00694,2024-10-05,19:45:00,2024-10-05,02:57:00,Roberto,Morales,27346424,33,"SDD 176,00",GranoRuta S.A.,Trigo,Buenos Aires,Planta Córdoba,23758,23529
+VJ00771,2024-10-05,12:30:00,2024-10-05,18:54:00,Luis,Álvarez,36539665,59,EKX698,AgroTrans S.A.,Maíz,Entre Ríos,Puerto Rosario,28032,27936
+VJ00409,2024-10-05,14:30:00,2024-10-05,,Gustavo,Sánchez,35096865,30,UD171GV,GranoRuta S.A.,Sorgo,Tucumán,Planta Bahía Blanca,26718,26349
+VJ00658,2024-10-06,16:45:00,2024-10-06,23:39:00,Sergio,Castro,23693898,52,PN437SK,TransGrano S.R.L.,Giras0l,Santiago del Estero,Planta Córdoba,23043,22902
+VJ00652,2024-10-07,07:30:00,2024-10-07,15:18:00,Ramiro,Rodríguez,26361706,57,WKA985,GranoRuta S.A.,Avena,Buenos Aires,Silo Río Cuarto,22081,21908
+VJ00899,2024-10-08,16:15:00,2024-10-08,23:57:00,Luis,Sánchez,20642648,58,ZVH538,TransGrano S.R.L.,Avena,La Pampa,Silo Río Cuarto,30016,
+VJ00123,2024-10-09,09:15:00,2024-10-09,13:21:00,Luis,Sánchez,38510950,52,SML379,LogiCampo,Cebada,Córdoba,Planta Bahía Blanca,24490,24144
+VJ00358,2024-10-12,08:00:00,2024-10-12,09:48:00,Fernando,Rodríguez,39283054,27,LFF109,GranoRuta S.A.,Soja,Tucumán,Planta Córdoba,29295,29122
+VJ00830,2024-10-12,10:15:00,2024-10-12,13:33:00,Luis,López,31509728,25,KEC968,GranoRuta S.A.,Maíz,Entre Ríos,Silo Venado Tuerto,17843,17707
+VJ00889,2024-10-13,11:00:00,2024-10-13,17:00:00,Héctor,González,26898737,46,LG659DL,Cereales del Centro,Cebada,Córdoba,Planta Córdoba,24360,24167
+VJ00362,2024-10-13,12:45:00,2024-10-13,22:51:00,,García,31814801,43,KT420KS,LogiCampo,Cebada,La Pampa,Planta Bahía Blanca,24995,24795
+VJ00394,2024-10-13,09:00:00,2024-10-13,20:00:00,Alejandro,Medina,24389096,999,SW730KY,TransGrano S.R.L.,Maíz,Tucumán,Silo Venado Tuerto,26369,26197
+VJ00603,2024-10-13,19:00:00,2024-10-13,00:24:00,Diego,Suárez,18019189,55,XRF697,Cereales del Centro,,Santiago del Estero,Puerto Rosario,23212,23095
+VJ00928,2024-10-13,12:45:00,2024-10-13,22:45:00,Carlos,Torres,25052560,40,JTU681,Cereales del Centro,Avena,Tucumán,Puerto Buenos Aires,25005,24719
+VJ00886,2024-10-14,15:00:00,2024-10-14,17:30:00,Mario,Álvarez,31794303,49,BYL941,AgroTrans S.A.,Cebada,La Pampa,Puerto Rosario,29437,29313
+VJ00178,2024-10-14,13:45:00,2024-10-14,18:39:00,Juan,Rodríguez,20261579,36,FYG561,TransGrano S.R.L.,Trigo,Buenos Aires,Puerto General San Martín,18903,18842
+VJ00510,2024-10-16,15:00:00,2024-10-16,17:00:00,Ezequiel,Morales,28525264,44,PV338HD,LogiCampo,Maíz,Santiago del Estero,Silo Venado Tuerto,18901,18685
+VJ00252,2024-10-16,13:30:00,2024-10-16,00:36:00,Sergio,Álvarez,20347931,49,PUC938,TransGrano S.R.L.,Girasol,Santa Fe,Puerto Rosario,24276,23979
+VJ00390,2024-10-16,09:15:00,2024-10-16,16:33:00,Diego,Suárez,18019189,55,XR836XK,LogiCampo,Avena,Córdoba,Planta Córdoba,22184,21913
+VJ00757,2024-10-17,10:15:00,2024-10-17,17:03:00,Rodrigo,García,ABCDE,25,KUJ233,Granoruta SA,Trigo,Santiago del Estero,Puerto Rosario,26825,26572
+VJ00263,2024-10-17,10:45:00,2024-10-17,17:27:00,Fernando,Castro,35034970,33,FTH860,TransGrano S.R.L.,Soja,La Pampa,Puerto Buenos Aires,23638,23555
+VJ00656,2024-10-18,07:30:00,2024-10-18,19:54:00,Ezequiel,Vargas,20458221,28,DYB951,Cereales del Centro,Sorgo,Entre Ríos,Planta Bahía Blanca,24428,24142
+VJ00019,2024-10-19,06:00:00,2024-10-19,18:00:00,Ramiro,Castro,36563180,38,ZC643EK,Cereales del Centro,Girasol,Santa Fe,Puerto Rosario,27815,27714
+VJ00319,2024-10-22,20:00:00,2024-10-22,,Sergio,Suárez,37161026,150,EKH577,Cereales del Centro,Avena,Santiago del Estero,Puerto Rosario,27337,27028
+VJ00528,2024-10-23,12:45:00,2024-10-23,18:15:00,Ezequiel,Álvarez,24452134,58,NFN784,Cereales del Centro,Maíz,La Pampa,Planta Córdoba,23759,23459
+VJ00096,2024-10-24,08:00:00,2024-10-24,12:18:00,Rodrigo,Díaz,29710793,30,RM911AG,LogiCampo,Girasol,Santa Fe,Puerto Buenos Aires,31270,30907
+VJ00750,2024-10-26,09:30:00,2024-10-26,14:18:00,Luis,López,39053595,31,BJE434,LogiCampo,Soja,Buenos Aires,Planta Bahía Blanca,20580,20450
+VJ00478,2024-10-26,11:30:00,2024-10-26,17:06:00,Alejandro,García,30732411,51,XR836XK,LogiCampo,Cebada,Tucumán,Puerto Rosario,26700,26534
+VJ00914,2024-10-27,09:15:00,2024-10-27,18:57:00,Mario,Álvarez,31794303,49,WKA985,GranoRuta S.A.,Soja,Buenos Aires,Puerto General San Martín,19423,
+VJ00513,2024-10-27,06:45:00,2024-10-27,09:33:00,Juan,Ortega,23742460,62,FT408WP,,Abena,Entre Ríos,Silo Venado Tuerto,27184,26925
+VJ00519,2024-10-30,20:15:00,2024-10-30,01:27:00,Ramiro,Castro,36563180,200,YVN565 ,AgroTrans S.A.,Cebada,La Pampa,Planta Bahía Blanca,22339,22061
+VJ00196,2024-10-30,19:00:00,2024-10-30,,Ramiro,Rodríguez,26361706,57,EM552YE,Cereales del Centro,Maíz,Córdoba,Puerto General San Martín,17406,17244
+VJ00489,2024-10-31,20:15:00,2024-10-31,02:33:00,Luis,López,31509728,25,KU438JL,TransGrano S.R.L.,Avena,Santiago del Estero,Puerto Buenos Aires,28542,28287
+VJ00018,2024-11-01,16:30:00,2024-11-01,21:12:00,Pablo,López,26874003,30,XD872RS,GranoRuta S.A.,Cebada,La Pampa,Silo Río Cuarto,27624,27328
+VJ00429,2024-11-01,10:45:00,2024-11-01,14:21:00,Luis,González,22389579,43,GK243BA,LogiCampo,Maíz,Tucumán,Planta Bahía Blanca,26448,26305
+VJ00585,2024-11-03,17:15:00,2024-11-03,23:33:00,Carlos,García,31814801,43,UWY529,LogiCampo,Cebada,Córdoba,Planta Bahía Blanca,18941,18867
+VJ00911,2024-11-03,10:45:00,2024-11-03,13:21:00,Ezequiel,Martínez,23452654,37,RAV134,GranoRuta S.A.,Avena,La Pampa,Planta Córdoba,23032,22746
+VJ00100,2024-11-04,20:15:00,2024-11-04,01:27:00,Juan,Castro,27344146,37,MPS255,LogiCampo,Cebada,Córdoba,Puerto Buenos Aires,31372,31004
+VJ00188,01-01/2024,13:30:00,2024-11-04,15:36:00,Rodrigo,López,37347084,46,WF944YZ,LogiCampo,Girasol,Tucumán,Puerto General San Martín,31049,30949
+VJ00683,32/13/2023,09:15:00,2024-11-04,14:33:00,Alejandro,Medina,24389096,48,EM552YE,Cereales del Centro,Girasol,Córdoba,Silo Río Cuarto,19836,19554
+VJ00877,2024-11-04,18:00:00,2024-11-04,07:06:00,Carlos,López,41186770,26,BYL941,AgroTrans S.A.,Cebada,Santa Fe,Planta Córdoba,29907,29533
+VJ00785,2024-11-05,20:30:00,2024-11-05,07:06:00,Gustavo,Sánchez,35096865,30,ST775SD,GranoRuta S.A.,Cebada,Tucumán,Silo Río Cuarto,20391,20172
+VJ00215,N/A,19:15:00,2024-11-06,22:45:00,Luis,López,31509728,25,EYU882,TransGrano S.R.L.,Maíz,Córdoba,Silo Venado Tuerto,29045,28940
+VJ00020,2024-11-06,13:00:00,2024-11-06,14:36:00,Rodrigo,Ruiz,29111545,56,HD229GR,AgroTrans S.A.,Cebada,Entre Ríos,Planta Bahía Blanca,19351,19169
+VJ00172,2024-11-08,10:00:00,2024-11-08,14:06:00,Alejandro,Torres,24681691,36,CDK607,TransGrano S.R.L.,Soja,Córdoba,Planta Córdoba,19146,18874
+VJ00601,2024-11-09,12:00:00,2024-11-09,15:42:00,Mario,Álvarez,31794303,0,ZS655LB,LogiCampo,Cebada,Buenos Aires,Puerto Rosario,30248,30030
+VJ00964,2024-11-10,06:00:00,2024-11-10,11:18:00,Alejandro,Díaz,41530991,32,PRK356,Transgrano SRL,Girasol,Entre Ríos,Puerto Rosario,25845,25540
+VJ00754,2024-11-11,07:00:00,2024-11-11,09:12:00,Pablo,Herrera,20434143,42,VGJ249,GranoRuta S.A.,Cebada,Buenos Aires,Puerto Buenos Aires,29016,28606
+VJ00619,2024-11-11,13:30:00,2024-11-11,18:48:00,Rodrigo,Romero,24853801,38,UY529PT,Cereales del Centro,Sorgo,Tucumán,Puerto Buenos Aires,24370,24182
+VJ00704,2024-11-13,19:30:00,2024-11-13,09:18:00,Luis,López,31509728,,CF650DL,LogiCampo,Soja,,Planta Bahía Blanca,20494,20494
+VJ00838,2024-11-13,15:00:00,2024-11-13,17:00:00,Mario,Romero,41394432,47,PPZ402,Cereales del Centro,Maíz,Tucumán,Puerto Buenos Aires,23425,23343
+VJ00600,2024-11-15,13:45:00,2024-11-15,01:15:00,,González,30179613,29,ZF492FU,GranoRuta S.A.,Trigo,Entre Ríos,Silo Río Cuarto,22285,22088
+VJ00110,2024-11-16,13:15:00,2024-11-16,02:39:00,Alejandro,García,30732411,51,NFN784,Cereales del Centro,Trigo,Entre Ríos,Puerto Rosario,22050,21792
+VJ00296,2024-11-17,11:00:00,2024-11-17,13:36:00,Pablo,Morales,33224441,32,BZ201YE,AgroTrans S.A.,Maíz,La Pampa,Silo Venado Tuerto,34185,33692
+VJ00199,2024-11-18,12:45:00,2024-11-18,18:51:00,Héctor,Díaz,39330030,51,FYG561,TransGrano S.R.L.,Girasol,Córdoba,Planta Bahía Blanca,20658,20432
+VJ00229,2024-11-18,07:30:00,2024-11-18,10:54:00,Alejandro,Medina,24389096,48,KEC968,Granoruta SA,Trigo,La Pampa,Puerto Buenos Aires,16970,16791
+VJ00803,2024-11-18,17:30:00,2024-11-18,23:54:00,Carlos,Suárez,39806503,150,KSL133,LogiCampo,Maíz,Buenos Aires,Silo Venado Tuerto,30296,29932
+VJ00316,2024-11-18,16:00:00,2024-11-18,,Rodrigo,García,35039896,25,UB720UW,GranoRuta S.A.,Sorgo,Tucumán,Silo Venado Tuerto,28113,27949
+VJ00376,2024-11-19,08:45:00,2024-11-19,17:09:00,Miguel,González,26217207,39,RUM741,TransGrano S.R.L.,Avena,Tucumán,Puerto General San Martín,25458,25261
+VJ00701,2024-11-19,10:30:00,2024-11-19,12:06:00,Rodrigo,Romero,24853801,38,FTH860,TransGrano S.R.L.,Girasol,Buenos Aires,Puerto Rosario,20284,20198
+VJ00342,2024-11-20,07:45:00,2024-11-20,15:57:00,Mario,Vargas,41365771,34,VT418NN,TransGrano S.R.L.,Sorgo,Santiago del Estero,Silo Río Cuarto,20693,20587
+VJ00348,2024-11-20,16:30:00,2024-11-20,03:54:00,Mario,Suárez,23194119,53,GK243BA,LogiCampo,Maíz,Buenos Aires,Silo Venado Tuerto,28134,27838
+VJ00649,sin fecha,12:30:00,2024-11-20,19:00:00,Carlos,Torres,25052560,40,MPS255,LogiCampo,Avena,Santa Fe,Silo Río Cuarto,28998,28884
+VJ00897,2024-11-20,17:30:00,2024-11-20,19:30:00,Carlos,Torres,25052560,40,"BAN 458,00",TransGrano S.R.L.,Trigo,La Pampa,Planta Córdoba,17444,17213
+VJ00641,2024-11-21,07:15:00,2024-11-21,08:51:00,Diego,Herrera,41678270,57,VXJ613,LogiCampo,Avena,Entre Ríos,Silo Río Cuarto,28256,28083
+VJ00588,32/13/2023,15:15:00,2024-11-21,00:21:00,Roberto,Herrera,36754420,55,YC339LR,TransGrano S.R.L.,Avena,Buenos Aires,Puerto Buenos Aires,20625,20534
+VJ00147,2024-11-22,13:45:00,2024-11-22,17:51:00,Alejandro,García,30732411,51,HD229GR,AgroTrans S.A.,soja,Buenos Aires,Planta Córdoba,29867,29768
+VJ00097,2024-11-24,14:45:00,2024-11-24,23:33:00,Ezequiel,Vargas,20458221,28,PX995WC,Logicampo,Trigo,Santa Fe,Puerto General San Martín,31992,31524
+VJ00161,2024-11-24,17:15:00,2024-11-24,04:45:00,Héctor,González,26898737,46,PA334ZW,LogiCampo,Sorgo,Buenos Aires,Silo Río Cuarto,25943,25699
+VJ00445,2024-11-25,18:15:00,2024-11-25,00:27:00,Ezequiel,Martínez,23452654,37,ENR730,Cereales del Centro,Trigo,La Pampa,Silo Río Cuarto,30512,30359
+VJ00443,2024-11-25,13:30:00,2024-11-25,00:30:00,Miguel,Sánchez,24382351,,UY529PT,Cereales del Centro,Sorgo,Tucumán,Planta Bahía Blanca,28389,28207
+VJ00417,2024-11-25,20:15:00,2024-11-25,01:57:00,Mario,Álvarez,31794303,49,WF944YZ,LogiCampo,Cebada,Santiago del Estero,Puerto Buenos Aires,33375,33148
+VJ00283,2024-11-25,14:00:00,2024-11-25,19:24:00,Diego,Morales,27323815,43,KU438JL,TransGrano S.R.L.,,Buenos Aires,Puerto Rosario,32772,32496
+VJ00300,2024-11-26,11:15:00,2024-11-26,12:57:00,Facundo,López,20644095,46,ML131BM,GranoRuta S.A.,Cebada,La Pampa,Puerto Rosario,27802,
+VJ00792,2024-11-26,13:00:00,2024-11-26,20:42:00,Alejandro,Díaz,41530991,32,JSV841,,Sorgo,La Pampa,Planta Córdoba,19664,19492
+VJ00550,2024-11-26,20:30:00,2024-11-26,08:06:00,Sergio,Sánchez,29867485,,ZJX760,LogiCampo,Cebada,Entre Ríos,Silo Venado Tuerto,29026,29026
+VJ00941,2024-11-27,10:30:00,2024-11-27,14:48:00,Mario,Álvarez,31794303,49,HZ643GM,TransGrano S.R.L.,Girasol,Buenos Aires,Puerto Rosario,29793,29661
+VJ00414,2024-11-27,16:00:00,2024-11-27,20:18:00,Miguel,Sánchez,24382351,34,KSL133,LogiCampo,Trigo,Santa Fe,Silo Venado Tuerto,29400,29017
+VJ00729,2024-11-28,17:00:00,2024-11-28,05:54:00,Nicolás,Fernández,26857829,62,UF921JR,GranoRuta S.A.,Girasol,Buenos Aires,Puerto General San Martín,31359,30929
+VJ00931,2024-11-29,10:15:00,2024-11-29,17:09:00,Roberto,Rodríguez,30235674,41,AG880HH,Cereales del Centro,Sorgo,Santiago del Estero,Puerto General San Martín,22896,22676
+VJ00833,2024-11-29,10:15:00,2024-11-29,14:33:00,Roberto,Fernández,40311329,-10,CWJ880,TransGrano S.R.L.,Avena,Santa Fe,Puerto Rosario,25387,25211
+VJ00375,2024-11-29,11:30:00,2024-11-29,01:12:00,Facundo,Martínez,27454171,39,XM654AB,Cereales del Centro,Soja,La Pampa,Silo Río Cuarto,21276,21044
+VJ00938,2024-11-30,14:30:00,2024-11-30,01:54:00,Adrián,Pérez,22219822,56,FSJ666,GranoRuta S.A.,Girasol,Buenos Aires,Planta Córdoba,20666,20370
+VJ00987,2024-12-01,17:45:00,2024-12-01,06:33:00,Luis,,20642648,58,UF921JR,GranoRuta S.A.,soja,Tucumán,Planta Bahía Blanca,0,20099
+VJ00680,2024-12-01,12:30:00,2024-12-01,19:48:00,Héctor,Sánchez,40013653,31,YLF477,TransGrano S.R.L.,Avena,Santiago del Estero,Puerto General San Martín,34920,34752
+VJ00232,2024-12-01,16:45:00,2024-12-01,00:09:00,Pablo,Herrera,20434143,42,ZHS765,LogiCampo,Trigo,Tucumán,Planta Bahía Blanca,19724,19453
+VJ00236,2024-12-02,19:45:00,2024-12-02,01:21:00,Luis,Medina,24696552,36,NM546VP,TransGrano S.R.L.,Avena,Buenos Aires,Puerto General San Martín,17488,17390
+VJ00460,2023-99-01,16:00:00,2024-12-02,22:36:00,Pablo,López,26874003,30,YK838BG,GranoRuta S.A.,Cevada,,Planta Bahía Blanca,30859,30488
+VJ00200,2024-12-02,11:15:00,2024-12-02,22:15:00,,González,30179613,29,GVP923,AgroTrans S.A.,Soja,Santa Fe,Puerto General San Martín,20638,20561
+VJ00133,2024-12-03,08:00:00,2024-12-03,15:12:00,Rodrigo,López,37347084,46,YLF477,TransGrano S.R.L.,Cebada,Entre Ríos,Silo Río Cuarto,22225,22142
+VJ00420,2024-12-04,17:15:00,2024-12-04,02:21:00,Ezequiel,Romero,28077143,29,ZS655LB,LogiCampo,Cebada,Buenos Aires,Puerto Buenos Aires,25502,25290
+VJ00115,2024-12-05,17:00:00,2024-12-05,23:54:00,Fernando,Rodríguez,39283054,27,CWJ880,,,La Pampa,Planta Bahía Blanca,25368,25088
+VJ00611,2024-12-06,15:45:00,2024-12-06,04:09:00,Mario,Sánchez,37772475,50,YZ864CZ,AgroTrans S.A.,Sorgo,Tucumán,Puerto General San Martín,20510,20311
+VJ00195,2024-12-07,17:00:00,2024-12-07,01:54:00,Mario,Ortega,30910648,26,HZ643GM,TransGrano S.R.L.,Avena,Córdoba,Planta Bahía Blanca,31231,31231
+VJ00054,2024-12-08,06:30:00,2024-12-08,10:36:00,Luis,Medina,24696552,,WP775MD ,GranoRuta S.A.,Girasol,Córdoba,Puerto Buenos Aires,23641,23458
+VJ00343,2024-12-08,16:45:00,2024-12-08,04:21:00,Juan,Castro,27344146,37,WKA985,GranoRuta S.A.,Maíz,Entre Ríos,Planta Bahía Blanca,20929,20818
+VJ00183,2024-12-08,13:15:00,2024-12-08,19:21:00,Diego,Morales,27323815,43,HKK755,TransGrano S.R.L.,Cebada,La Pampa,Planta Bahía Blanca,18566,18489
+VJ00160,2024-12-11,13:45:00,2024-12-11,22:15:00,Ezequiel,,23452654,37,RM552UE,AgroTrans S.A.,Soja,Santa Fe,Puerto Rosario,31604,31145
+VJ00139,2024-12-11,15:15:00,2024-12-11,23:51:00,Luis,López,31509728,25,AD991SD,AgroTrans S.A.,Maíz,Santiago del Estero,Puerto General San Martín,21795,21618
+VJ00078,2024-12-11,20:30:00,2024-12-11,00:48:00,Mario,Ortega,30910648,26,???,LogiCampo,Sorgo,Entre Ríos,Planta Bahía Blanca,23454,23296
+VJ00970,2024-12-12,15:45:00,2024-12-12,03:33:00,Roberto,Morales,27346424,33,EF516MU,Cereales del Centro,Sorgo,Santa Fe,Silo Río Cuarto,999999,24000
+VJ00773,2024-12-12,08:00:00,2024-12-12,19:42:00,Juan,Ortega,40656373,26,ZWT506,LogiCampo,Maíz,Entre Ríos,Puerto Rosario,20675,20387
+VJ00661,2024-12-12,08:15:00,2024-12-12,17:21:00,Juan,Rodríguez,20261579,36,GTC146,LogiCampo,Avena,La Pampa,Silo Río Cuarto,19681,19568
+VJ00363,2024-12-12,09:45:00,2024-12-12,17:09:00,Luis,González,22389579,,HMJ364,LogiCampo,Maíz,Córdoba,Planta Córdoba,27373,27170
+VJ00453,2024-12-12,08:15:00,2024-12-12,10:39:00,Mario,Romero,41394432,47,UY529PT,Cereales del Centro,Maíz,Santa Fe,Planta Bahía Blanca,34935,34536
+VJ00790,sin fecha,10:15:00,2024-12-12,21:09:00,Roberto,Díaz,26275445,30,YLF477,TransGrano S.R.L.,Maíz,Buenos Aires,Planta Bahía Blanca,23929,23672
+VJ00413,2024-12-14,06:00:00,2024-12-14,12:24:00,Pablo,Castro,24674349,60,CE754PA,AgroTrans S.A.,Girasol,Córdoba,Puerto Rosario,19870,19808
+VJ00357,2024-12-15,11:45:00,2024-12-15,22:57:00,Rodrigo,Ruiz,29111545,56,CE754PA,AgroTrans S.A.,Sorgo,La Pampa,Planta Córdoba,20278,20087
+VJ00575,2024-12-16,13:45:00,2024-12-16,03:09:00,Mario,Sánchez,37772475,50,CDK607,TransGrano S.R.L.,Soja,Tucumán,Silo Río Cuarto,28035,27861
+VJ00165,2024-12-16,14:45:00,2024-12-16,20:09:00,Pablo,Herrera,20434143,42,HMJ364,LogiCampo,Sorgo,Santa Fe,Planta Córdoba,24349,24163
+VJ00630,2024-12-17,14:30:00,2024-12-17,,Fernando,Castro,35034970,33,LFF109,GranoRuta S.A.,Maíz,Entre Ríos,Silo Venado Tuerto,24614,24402
+VJ00797,2024-12-18,20:00:00,2024-12-18,22:48:00,Sergio,Castro,23693898,52,CE754PA,AgroTrans S.A.,Cebada,Santa Fe,Puerto General San Martín,28676,28263
+VJ00863,2024-12-18,19:00:00,2024-12-18,04:24:00,Luis,Morales,35445631,22,HAU279,GranoRuta S.A.,Sorgo,Santa Fe,Silo Venado Tuerto,20621,20383
+VJ00554,2024-12-19,09:15:00,2024-12-19,17:45:00,Luis,Sánchez,38510950,52,BJE434,LogiCampo,Soja,Tucumán,Silo Río Cuarto,18327,18075
+VJ00993,2024-12-19,16:30:00,2024-12-19,,Pablo,Sánchez,18794046,36,CF650DL,LogiCampo,Maíz,La Pampa,Planta Córdoba,26199,25895
+VJ00800,2024-12-19,12:00:00,2024-12-19,18:06:00,Juan,Castro,27344146,37,FSJ666,GranoRuta S.A.,Trigo,Buenos Aires,Planta Bahía Blanca,18145,17976
+VJ00239,2024-12-20,15:45:00,2024-12-20,01:03:00,Luis,Sánchez,20642648,58,JLY975,AgroTrans S.A.,Girasol,Buenos Aires,Planta Córdoba,21347,21171
+VJ00293,2024-12-20,18:00:00,2024-12-20,00:42:00,Sergio,Castro,23693898,52,SML379,LogiCampo,Sorgo,Tucumán,Planta Córdoba,18105,18021
+VJ00275,2024-12-20,09:15:00,2024-12-20,14:45:00,Luis,Sánchez,38510950,52,HKK755,TransGrano S.R.L.,Sorgo,Santiago del Estero,Planta Bahía Blanca,22439,22257
+VJ00604,2024-12-22,11:30:00,2024-12-22,22:36:00,Héctor,González,--,200,ZVH538 ,TransGrano S.R.L.,Avena,Santiago del Estero,Puerto Buenos Aires,30169,29891
+VJ00942,2024-12-22,11:15:00,2024-12-22,16:09:00,Pablo,Morales,33224441,32,CWJ880,TransGrano S.R.L.,Trigo,Buenos Aires,Puerto Rosario,29933,29768
+VJ00573,2024-12-23,17:30:00,2024-12-23,06:12:00,Fernando,Castro,35034970,33,TE562XK,AgroTrans S.A.,Sorgo,La Pampa,Puerto Rosario,23322,23168
+VJ00351,2024-12-24,06:45:00,2024-12-24,18:15:00,Ezequiel,Romero,28077143,29,ENR730,Cereales del Centro,Maíz,Santiago del Estero,Puerto Rosario,31580,31115
+VJ00865,2024-12-24,12:30:00,2024-12-24,22:06:00,Adrián,Pérez,22219822,56,XTG110,LogiCampo,Cebada,Buenos Aires,Puerto Buenos Aires,31716,31465
+VJ00255,2024-12-25,18:45:00,2024-12-25,02:15:00,Miguel,González,26217207,39,YK838BG,GranoRuta S.A.,Sorgo,Santa Fe,Planta Córdoba,28515,28152
+VJ00620,2024-12-29,08:45:00,2024-12-29,17:15:00,Luis,López,39053595,31,YMV389,AgroTrans S.A.,Trigo,Tucumán,Silo Río Cuarto,27467,27159
+VJ00808,2024-12-30,14:30:00,2024-12-30,18:36:00,Roberto,Fernández,40311329,48,WKA985,GranoRuta S.A.,Cebada,Tucumán,Planta Córdoba,25857,25743
+VJ00323,2024-12-31,18:15:00,2024-12-31,06:21:00,Adrián,Pérez,22219822,56,CMD593,Cereales del Centro,Maíz,Córdoba,Silo Río Cuarto,27511,27323
+VJ00965,2023-04-06,15:00:00,2023-04-06,18:18:00,Fernando,Castro,12-345-678,33,KT420KS,LogiCampo,Cebada,Buenos Aires,Puerto Rosario,18490,18401
+VJ00051,2023-05-16,15:15:00,2023-05-16,23:15:00,Gustavo,Torres,32703034,200,PUC938,TransGrano S.R.L.,Abena,Córdoba,Puerto Rosario,16890,16770
+VJ00457,2023-09-23,06:15:00,2023-09-23,15:57:00,Gustavo,Torres,32703034,32,EF516MU,Cereales del Centro,Girasol,Buenos Aires,Silo Río Cuarto,28945,28765
+VJ00594,2023-10-23,20:30:00,2023-10-23,10:24:00,Diego,Suárez,18019189,55,MPS255,LogiCampo,Soja,La Pampa,Puerto Rosario,33943,33569
+VJ00747,2023-04-27,16:15:00,2023-04-27,05:09:00,Miguel,Sánchez,20148352,36,ZS655LB,LogiCampo,Girasol,La Pampa,Silo Venado Tuerto,21551,21257
+VJ00559,2024-05-30,09:30:00,2024-05-30,22:18:00,Juan,Herrera,21285271,57,DYB951,Cereales del Centro,Avena,Tucumán,Puerto General San Martín,28182,28038
+VJ00346,2023-08-26,17:00:00,2023-08-26,01:06:00,Nicolás,Fernández,26857829,62,HZ643GM,TransGrano S.R.L.,Cebada,Santa Fe,Silo Río Cuarto,25421,25324
+VJ00212,2024-02-12,20:30:00,2024-02-12,07:42:00,,Rodríguez,20261579,36,KEC968,GranoRuta S.A.,Cebada,Entre Ríos,Puerto Rosario,999999,999999
+VJ00595,2023-07-19,06:45:00,2023-07-19,18:39:00,Carlos,López,41186770,26,XPK245,TransGrano S.R.L.,Cebada,Tucumán,Puerto Rosario,19075,18802
+VJ00352,2023-06-10,17:30:00,2023-06-10,03:54:00,Fernando,Castro,35034970,,WKA985,GranoRuta S.A.,Maíz,Entre Ríos,Silo Río Cuarto,25579,25236
+VJ00832,2023-12-17,15:30:00,2023-12-17,03:36:00,Luis,Sánchez,20677374,40,CW234AV,AgroTrans S.A.,Sorgo,Buenos Aires,Puerto General San Martín,19690,19499
+VJ00416,2023-02-14,07:15:00,2023-02-14,13:51:00,Rodrigo,Ruiz,29111545,56,UF921JR,GranoRuta S.A.,,Córdoba,Silo Venado Tuerto,25594,25212
+VJ00070,2023-01-23,07:15:00,2023-01-23,20:03:00,Mario,Fernández,41148116,56,PUC938,TransGrano S.R.L.,Maíz,La Pampa,Silo Río Cuarto,18242,17988
+VJ00848,2023-09-29,10:00:00,2023-09-29,21:42:00,Diego,Suárez,18019189,55,PV338HD,LogiCampo,Maíz,Entre Ríos,Puerto Rosario,23291,23111
+VJ00628,2023-07-02,10:15:00,2023-07-02,18:51:00,Héctor,González,N/D,46,HN656JY,TransGrano S.R.L.,Soja,Entre Ríos,Planta Córdoba,29891,29702
+VJ00996,2023-04-26,15:15:00,2023-04-26,21:15:00,Ezequiel,Álvarez,24452134,58,GC805GK,AgroTrans S.A.,Maíz,Entre Ríos,Puerto General San Martín,25196,24873
+VJ00014,2024-04-05,19:30:00,2024-04-05,22:12:00,Rodrigo,López,0,46,HPY689,,Avena,La Pampa,Puerto General San Martín,21638,21503
+VJ00690,2023-03-09,07:45:00,2023-03-09,15:03:00,Héctor,Díaz,39330030,51,CF650DL,LogiCampo,Trigo,Buenos Aires,Planta Córdoba,30696,30441
+VJ00614,2024-09-20,17:30:00,2024-09-20,01:30:00,Roberto,Fernández,40311329,48,KN763DG,AgroTrans S.A.,Sorgo,Santiago del Estero,Planta Bahía Blanca,27480,27089
+VJ00889,2024-10-13,11:00:00,2024-10-13,17:00:00,Héctor,González,26898737,46,LG659DL,Cereales del Centro,Cebada,Córdoba,Planta Córdoba,24360,24167
